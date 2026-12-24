@@ -1,1 +1,52 @@
-bmFtZTog6LWE5rqQ5L+h5oGv5Y+N6aaICmRlc2NyaXB0aW9uOiDmiqXlkYrorqLpmIXlnLDlnYDlpLHmlYjjgIHmqKHlnZfkuIvovb3lvILluLjjgIHku5PlupPov4Hnp7vmiJborrjlj6/or4Hkv6Hmga/pl67popgKdGl0bGU6ICJb5Y+N6aaIXSAiCmxhYmVsczogWyJzb3VyY2UtZmVlZGJhY2siXQpib2R5OgogIC0gdHlwZTogZHJvcGRvd24KICAgIGlkOiBmZWVkYmFja190eXBlCiAgICBhdHRyaWJ1dGVzOgogICAgICBsYWJlbDog5Y+N6aaI57G75Z6LCiAgICAgIG9wdGlvbnM6CiAgICAgICAgLSDorqLpmIXlnLDlnYDlpLHmlYgKICAgICAgICAtIOaooeWdl+S4i+i9veW8guW4uAogICAgICAgIC0g5LuT5bqT6L+B56e75oiW5Yig6ZmkCiAgICAgICAgLSDnu7TmiqTnirbmgIHkuI3lh4bnoa4KICAgICAgICAtIOiuuOWPr+ivgeS/oeaBr+abtOatowogICAgICAgIC0g5o6o6I2Q5paw55qE5Y675bm/5ZGK5qih5Z2X5oiW6KeE5YiZ6K6i6ZiFCiAgICAgICAgLSDlhbbku5YKICAgIHZhbGlkYXRpb25zOgogICAgICByZXF1aXJlZDogdHJ1ZQogIC0gdHlwZTogaW5wdXQKICAgIGlkOiBzb3VyY2VfaWQKICAgIGF0dHJpYnV0ZXM6CiAgICAgIGxhYmVsOiDpobnnm64gSUQg5oiW5LuT5bqT5ZCN56ewCiAgICAgIGRlc2NyaXB0aW9uOiDlj6/loavlhpnor6bmg4XpobXkuK3nmoTpobnnm64gSUTvvIzmiJYgb3duZXIvcmVwb3NpdG9yeeOAggogICAgICBwbGFjZWhvbGRlcjogb3duZXIvcmVwb3NpdG9yeQogICAgdmFsaWRhdGlvbnM6CiAgICAgIHJlcXVpcmVkOiB0cnVlCiAgLSB0eXBlOiB0ZXh0YXJlYQogICAgaWQ6IGRldGFpbHMKICAgIGF0dHJpYnV0ZXM6CiAgICAgIGxhYmVsOiDpl67popjor7TmmI4KICAgICAgZGVzY3JpcHRpb246IOivt+ivtOaYjuinguWvn+WIsOeahOmXrumimOWSjOW7uuiuruS/ruato+WGheWuueOAggogICAgICBwbGFjZWhvbGRlcjog6K+35bC96YeP5o+Q5L6b5Y+v5qC46aqM55qE5L+h5oGv44CCCiAgICB2YWxpZGF0aW9uczoKICAgICAgcmVxdWlyZWQ6IHRydWUKICAtIHR5cGU6IGlucHV0CiAgICBpZDogZXZpZGVuY2UKICAgIGF0dHJpYnV0ZXM6CiAgICAgIGxhYmVsOiDor4Hmja7pk77mjqUKICAgICAgZGVzY3JpcHRpb246IOS9nOiAhSBSRUFETUXjgIFMSUNFTlNF44CB5YWs5ZGK5oiW5Y+v5YWs5byA6K6/6Zeu55qE55u45YWz6aG16Z2i44CCCiAgICAgIHBsYWNlaG9sZGVyOiBodHRwczovLy4uLgogICAgdmFsaWRhdGlvbnM6CiAgICAgIHJlcXVpcmVkOiBmYWxzZQogIC0gdHlwZTogY2hlY2tib3hlcwogICAgaWQ6IHBvbGljeQogICAgYXR0cmlidXRlczoKICAgICAgbGFiZWw6IOaPkOS6pOehruiupAogICAgICBvcHRpb25zOgogICAgICAgIC0gbGFiZWw6IOaIkeayoeacieaPkOS6pOengeacieiuoumYheWcsOWdgOOAgeacquWFrOW8gOaWh+S7tuaIluesrOS4ieaWueinhOWImeWGheWuueOAggogICAgICAgICAgcmVxdWlyZWQ6IHRydWUKICAgICAgICAtIGxhYmVsOiDmiJHnkIbop6Plj43ppojpnIDopoHkurrlt6Xpqozor4HvvIzkuI3kvJroh6rliqjkv67mlLnmraPlvI/nm67lvZXjgIIKICAgICAgICAgIHJlcXVpcmVkOiB0cnVlCg==
+name: 资源信息反馈
+description: 报告订阅地址失效、模块下载异常、仓库迁移或许可证信息问题
+title: "[反馈] "
+labels: ["source-feedback"]
+body:
+  - type: dropdown
+    id: feedback_type
+    attributes:
+      label: 反馈类型
+      options:
+        - 订阅地址失效
+        - 模块下载异常
+        - 仓库迁移或删除
+        - 维护状态不准确
+        - 许可证信息更正
+        - 推荐新的去广告模块或规则订阅
+        - 其他
+    validations:
+      required: true
+  - type: input
+    id: source_id
+    attributes:
+      label: 项目 ID 或仓库名称
+      description: 可填写详情页中的项目 ID，或 owner/repository。
+      placeholder: owner/repository
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 问题说明
+      description: 请说明观察到的问题和建议修正内容。
+      placeholder: 请尽量提供可核验的信息。
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: 证据链接
+      description: 作者 README、LICENSE、公告或可公开访问的相关页面。
+      placeholder: https://...
+    validations:
+      required: false
+  - type: checkboxes
+    id: policy
+    attributes:
+      label: 提交确认
+      options:
+        - label: 我没有提交私有订阅地址、未公开文件或第三方规则内容。
+          required: true
+        - label: 我理解反馈需要人工验证，不会自动修改正式目录。
+          required: true

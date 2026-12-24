@@ -1,1 +1,5 @@
-X19weWNhY2hlX18vCioucHlbY29kXQouRFNfU3RvcmUKCmZlZWQueG1sDQo=
+__pycache__/
+*.py[cod]
+.DS_Store
+
+feed.xml

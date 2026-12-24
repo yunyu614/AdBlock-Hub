@@ -1,1 +1,38 @@
-KGZ1bmN0aW9uKGdsb2JhbCl7CiAgInVzZSBzdHJpY3QiOwogIGNvbnN0IEtFWT0iYWRibG9jay1odWItZmF2b3JpdGVzIjsKICBmdW5jdGlvbiBub3JtYWxpemUodmFsdWVzKXsKICAgIHJldHVybiBbLi4ubmV3IFNldCgoQXJyYXkuaXNBcnJheSh2YWx1ZXMpP3ZhbHVlczpbXSkuZmlsdGVyKHZhbHVlPT50eXBlb2YgdmFsdWU9PT0ic3RyaW5nIiYmdmFsdWUudHJpbSgpKSldOwogIH0KICBmdW5jdGlvbiByZWFkKCl7CiAgICB0cnl7CiAgICAgIGNvbnN0IHJhdz1nbG9iYWwubG9jYWxTdG9yYWdlLmdldEl0ZW0oS0VZKTsKICAgICAgaWYoIXJhdylyZXR1cm4gW107CiAgICAgIGNvbnN0IHZhbHVlPUpTT04ucGFyc2UocmF3KTsKICAgICAgcmV0dXJuIG5vcm1hbGl6ZSh2YWx1ZSk7CiAgICB9Y2F0Y2goZXJyb3IpewogICAgICByZXR1cm4gW107CiAgICB9CiAgfQogIGZ1bmN0aW9uIHdyaXRlKHZhbHVlcyl7CiAgICB0cnl7CiAgICAgIGdsb2JhbC5sb2NhbFN0b3JhZ2Uuc2V0SXRlbShLRVksSlNPTi5zdHJpbmdpZnkobm9ybWFsaXplKHZhbHVlcykpKTsKICAgICAgcmV0dXJuIHRydWU7CiAgICB9Y2F0Y2goZXJyb3IpewogICAgICByZXR1cm4gZmFsc2U7CiAgICB9CiAgfQogIGZ1bmN0aW9uIHRvZ2dsZShpZCl7CiAgICBpZih0eXBlb2YgaWQhPT0ic3RyaW5nInx8IWlkLnRyaW0oKSlyZXR1cm4ge29rOmZhbHNlLGZhdm9yaXRlczpyZWFkKCksYWN0aXZlOmZhbHNlfTsKICAgIGNvbnN0IHZhbHVlcz1uZXcgU2V0KHJlYWQoKSk7CiAgICB2YWx1ZXMuaGFzKGlkKT92YWx1ZXMuZGVsZXRlKGlkKTp2YWx1ZXMuYWRkKGlkKTsKICAgIGNvbnN0IGZhdm9yaXRlcz1bLi4udmFsdWVzXTsKICAgIGNvbnN0IG9rPXdyaXRlKGZhdm9yaXRlcyk7CiAgICByZXR1cm4ge29rLGZhdm9yaXRlczpvaz9mYXZvcml0ZXM6cmVhZCgpLGFjdGl2ZTpvayYmdmFsdWVzLmhhcyhpZCl9OwogIH0KICBmdW5jdGlvbiBtZXJnZUtub3duKGN1cnJlbnQsaW5jb21pbmcsa25vd25JZHMpewogICAgY29uc3Qga25vd249bmV3IFNldChub3JtYWxpemUoa25vd25JZHMpKTsKICAgIHJldHVybiBub3JtYWxpemUoWy4uLm5vcm1hbGl6ZShjdXJyZW50KS5maWx0ZXIoaWQ9Pmtub3duLmhhcyhpZCkpLC4uLm5vcm1hbGl6ZShpbmNvbWluZykuZmlsdGVyKGlkPT5rbm93bi5oYXMoaWQpKV0pOwogIH0KICBnbG9iYWwuR0tERmF2b3JpdGVzPU9iamVjdC5mcmVlemUoe2tleTpLRVkscmVhZCx3cml0ZSx0b2dnbGUsbWVyZ2VLbm93bn0pOwp9KSh3aW5kb3cpOwo=
+(function(global){
+  "use strict";
+  const KEY="adblock-hub-favorites";
+  function normalize(values){
+    return [...new Set((Array.isArray(values)?values:[]).filter(value=>typeof value==="string"&&value.trim()))];
+  }
+  function read(){
+    try{
+      const raw=global.localStorage.getItem(KEY);
+      if(!raw)return [];
+      const value=JSON.parse(raw);
+      return normalize(value);
+    }catch(error){
+      return [];
+    }
+  }
+  function write(values){
+    try{
+      global.localStorage.setItem(KEY,JSON.stringify(normalize(values)));
+      return true;
+    }catch(error){
+      return false;
+    }
+  }
+  function toggle(id){
+    if(typeof id!=="string"||!id.trim())return {ok:false,favorites:read(),active:false};
+    const values=new Set(read());
+    values.has(id)?values.delete(id):values.add(id);
+    const favorites=[...values];
+    const ok=write(favorites);
+    return {ok,favorites:ok?favorites:read(),active:ok&&values.has(id)};
+  }
+  function mergeKnown(current,incoming,knownIds){
+    const known=new Set(normalize(knownIds));
+    return normalize([...normalize(current).filter(id=>known.has(id)),...normalize(incoming).filter(id=>known.has(id))]);
+  }
+  global.GKDFavorites=Object.freeze({key:KEY,read,write,toggle,mergeKnown});
+})(window);

@@ -1,1 +1,65 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJWYWxpZGF0ZSBjYXRhbG9nLCBzdGF0dXMsIGhpc3RvcnkgYW5kIHZlcmlmaWNhdGlvbi1sb2cgZGF0YSBiZWZvcmUgZGVwbG95bWVudC4iIiIKaW1wb3J0IGpzb24KaW1wb3J0IHJlCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aAoKUk9PVCA9IFBhdGgoX19maWxlX18pLnJlc29sdmUoKS5wYXJlbnRzWzFdCklEX1BBVFRFUk4gPSByZS5jb21waWxlKHIiXlthLXowLTldW2EtejAtOS5fLV0qJCIpClJFU09VUkNFX1RZUEVTID0geyJtb2R1bGUiLCAic3Vic2NyaXB0aW9uIn0KU1RBVFVTRVMgPSB7Imxpc3RlZCIsICJuZWVkc19yZXZpZXciLCAiYXJjaGl2ZWQiLCAicmVzdHJpY3RlZCIsICJicm9rZW4ifQpSRVBPU0lUT1JZX1BBVFRFUk4gPSByZS5jb21waWxlKHIiXmh0dHBzOi8vZ2l0aHViXC5jb20vW14vXSsvW14vXSsvPyQiKQpGT1JNQVRTID0geyJob3N0cyIsICJkb21haW5zIiwgImFkZ3VhcmQiLCAiZG5zbWFzcSIsICJjbGFzaCIsICJhbGxvdyIsICJhY2wiLCAic2hhZG93cm9ja2V0In0KCgpkZWYgbG9hZChwYXRoKToKICAgIHJldHVybiBqc29uLmxvYWRzKChST09UIC8gcGF0aCkucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKQoKCmRlZiB2YWxpZGF0ZV9zb3VyY2VzKHNvdXJjZXMpOgogICAgYXNzZXJ0IGlzaW5zdGFuY2Uoc291cmNlcywgbGlzdCkgYW5kIHNvdXJjZXMsICJzb3VyY2VzLmpzb24gbXVzdCBiZSBhIG5vbi1lbXB0eSBhcnJheSIKICAgIGlkcyA9IHNldCgpCiAgICBmb3IgaXRlbSBpbiBzb3VyY2VzOgogICAgICAgIGFzc2VydCBJRF9QQVRURVJOLm1hdGNoKGl0ZW0uZ2V0KCJpZCIsICIiKSksIGYiaW52YWxpZCBpZDoge2l0ZW0uZ2V0KCdpZCcpfSIKICAgICAgICBhc3NlcnQgaXRlbVsiaWQiXSBub3QgaW4gaWRzLCBmImR1cGxpY2F0ZSBpZDoge2l0ZW1bJ2lkJ119IgogICAgICAgIGlkcy5hZGQoaXRlbVsiaWQiXSkKICAgICAgICBhc3NlcnQgaXRlbVsicmVzb3VyY2VfdHlwZSJdIGluIFJFU09VUkNFX1RZUEVTLCBmIntpdGVtWydpZCddfTogYmFkIHJlc291cmNlX3R5cGUiCiAgICAgICAgYXNzZXJ0IGl0ZW1bInN0YXR1cyJdIGluIFNUQVRVU0VTLCBmIntpdGVtWydpZCddfTogYmFkIHN0YXR1cyIKICAgICAgICBhc3NlcnQgUkVQT1NJVE9SWV9QQVRURVJOLm1hdGNoKGl0ZW0uZ2V0KCJyZXBvc2l0b3J5IiwgIiIpKSwgZiJ7aXRlbVsnaWQnXX06IGJhZCByZXBvc2l0b3J5IgogICAgICAgIGZvciBrZXkgaW4gKCJuYW1lIiwgInN1bW1hcnkiLCAiY2F0ZWdvcnkiLCAiY2F0ZWdvcnlfZ3JvdXAiLCAidmVyaWZpY2F0aW9uX3N0YXR1cyIsICJ2ZXJpZmllZF9hdCIpOgogICAgICAgICAgICBhc3NlcnQgaXRlbS5nZXQoa2V5KSwgZiJ7aXRlbVsnaWQnXX06IG1pc3Npbmcge2tleX0iCiAgICAgICAgYXNzZXJ0IHJlLm1hdGNoKHIiXlxkezR9LVxkezJ9LVxkezJ9JCIsIGl0ZW1bInZlcmlmaWVkX2F0Il0pLCBmIntpdGVtWydpZCddfTogdmVyaWZpZWRfYXQgbXVzdCBiZSBZWVlZLU1NLUREIgogICAgICAgIGlmIGl0ZW1bInJlc291cmNlX3R5cGUiXSA9PSAibW9kdWxlIjoKICAgICAgICAgICAgYXNzZXJ0IGl0ZW0uZ2V0KCJkb3dubG9hZF91cmxzIikgb3IgaXRlbVsidmVyaWZpY2F0aW9uX3N0YXR1cyJdICE9ICJ2ZXJpZmllZCIsIGYie2l0ZW1bJ2lkJ119OiB2ZXJpZmllZCBtb2R1bGUgd2l0aG91dCBkb3dubG9hZCIKICAgICAgICAgICAgZm9yIGVudHJ5IGluIGl0ZW0uZ2V0KCJkb3dubG9hZF91cmxzIiwgW10pOgogICAgICAgICAgICAgICAgYXNzZXJ0IGVudHJ5WyJ1cmwiXS5zdGFydHN3aXRoKCJodHRwczovL2dpdGh1Yi5jb20vIikgYW5kIGVudHJ5LmdldCgibGFiZWwiKSwgZiJ7aXRlbVsnaWQnXX06IGJhZCBkb3dubG9hZCBlbnRyeSIKICAgICAgICBlbHNlOgogICAgICAgICAgICBhc3NlcnQgaXRlbS5nZXQoInN1YnNjcmlwdGlvbl91cmxzIikgb3IgaXRlbVsidmVyaWZpY2F0aW9uX3N0YXR1cyJdICE9ICJ2ZXJpZmllZCIsIGYie2l0ZW1bJ2lkJ119OiB2ZXJpZmllZCBzdWJzY3JpcHRpb24gd2l0aG91dCBVUkwiCiAgICAgICAgICAgIGZvciBlbnRyeSBpbiBpdGVtLmdldCgic3Vic2NyaXB0aW9uX3VybHMiLCBbXSk6CiAgICAgICAgICAgICAgICBhc3NlcnQgZW50cnlbInVybCJdLnN0YXJ0c3dpdGgoImh0dHBzOi8vIikgYW5kIGVudHJ5LmdldCgibGFiZWwiKSwgZiJ7aXRlbVsnaWQnXX06IGJhZCBzdWJzY3JpcHRpb24gZW50cnkiCiAgICAgICAgICAgICAgICBhc3NlcnQgZW50cnkuZ2V0KCJmb3JtYXQiKSBpbiBGT1JNQVRTLCBmIntpdGVtWydpZCddfTogdW5rbm93biBmb3JtYXQge2VudHJ5LmdldCgnZm9ybWF0Jyl9IgogICAgICAgICAgICAgICAgYXNzZXJ0IGlzaW5zdGFuY2UoZW50cnkuZ2V0KCJydWxlX2NvdW50IiksIGludCkgYW5kIGVudHJ5WyJydWxlX2NvdW50Il0gPiAwLCBmIntpdGVtWydpZCddfTogbWlzc2luZyBydWxlX2NvdW50IgogICAgICAgIHJldmlldyA9IGl0ZW0uZ2V0KCJyZXZpZXciKSBvciB7fQogICAgICAgIGFzc2VydCByZXZpZXcuZ2V0KCJsaWNlbnNlX3N0YXR1cyIpIGluIHsiZGVjbGFyZWQiLCAidW5rbm93biJ9LCBmIntpdGVtWydpZCddfTogYmFkIGxpY2Vuc2Vfc3RhdHVzIgoKCmRlZiBtYWluKCk6CiAgICBzb3VyY2VzID0gbG9hZCgiZGF0YS9zb3VyY2VzLmpzb24iKQogICAgdmFsaWRhdGVfc291cmNlcyhzb3VyY2VzKQogICAgc3RhdHVzID0gbG9hZCgic3RhdHVzL3N0YXR1cy5qc29uIikKICAgIGhpc3RvcnkgPSBsb2FkKCJzdGF0dXMvaGlzdG9yeS5qc29uIikKICAgIGNhbmRpZGF0ZXMgPSBsb2FkKCJzdGF0dXMvY2FuZGlkYXRlcy5qc29uIikKICAgIGlkcyA9IFtpdGVtWyJpZCJdIGZvciBpdGVtIGluIHNvdXJjZXNdCiAgICBhc3NlcnQgc2V0KGlkcykgPT0ge2l0ZW1bImlkIl0gZm9yIGl0ZW0gaW4gc3RhdHVzWyJyZXN1bHRzIl19LCAic291cmNlL3N0YXR1cyBJRCBtaXNtYXRjaCIKICAgIGFzc2VydCBpc2luc3RhbmNlKGhpc3RvcnkuZ2V0KCJldmVudHMiKSwgbGlzdCksICJoaXN0b3J5IGV2ZW50cyBtdXN0IGJlIGEgbGlzdCIKICAgIGFzc2VydCBpc2luc3RhbmNlKGNhbmRpZGF0ZXMuZ2V0KCJjYW5kaWRhdGVzIiksIGxpc3QpLCAidmVyaWZpY2F0aW9uIGxvZyBtdXN0IGJlIGEgbGlzdCIKICAgIGxvZ2dlZCA9IHtjWyJmdWxsX25hbWUiXS5sb3dlcigpIGZvciBjIGluIGNhbmRpZGF0ZXNbImNhbmRpZGF0ZXMiXX0KICAgIGxpc3RlZCA9IHtzWyJyZXBvc2l0b3J5Il0uc3BsaXQoImdpdGh1Yi5jb20vIilbMV0ubG93ZXIoKSBmb3IgcyBpbiBzb3VyY2VzfQogICAgYXNzZXJ0IG5vdCAobG9nZ2VkICYgbGlzdGVkKSwgZiJwcm9qZWN0cyBsaXN0ZWQgYm90aCBhcyBjYXRhbG9nIGVudHJpZXMgYW5kIHJlamVjdGVkOiB7bG9nZ2VkICYgbGlzdGVkfSIKICAgIG1vZHVsZXMgPSBzdW0oMSBmb3IgcyBpbiBzb3VyY2VzIGlmIHNbInJlc291cmNlX3R5cGUiXSA9PSAibW9kdWxlIikKICAgIHVybHMgPSBzdW0obGVuKHNbInN1YnNjcmlwdGlvbl91cmxzIl0pIGZvciBzIGluIHNvdXJjZXMpCiAgICBwcmludChmIkRhdGEgT0s6IHtsZW4oc291cmNlcyl9IGVudHJpZXMgKHttb2R1bGVzfSBtb2R1bGVzLCB7bGVuKHNvdXJjZXMpIC0gbW9kdWxlc30gc3Vic2NyaXB0aW9ucyksIHt1cmxzfSBzdWJzY3JpcHRpb24gVVJMcywge2xlbihjYW5kaWRhdGVzWydjYW5kaWRhdGVzJ10pfSB2ZXJpZmljYXRpb24tbG9nIHJlY29yZHMiKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Validate catalog, status, history and verification-log data before deployment."""
+import json
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+ID_PATTERN = re.compile(r"^[a-z0-9][a-z0-9._-]*$")
+RESOURCE_TYPES = {"module", "subscription"}
+STATUSES = {"listed", "needs_review", "archived", "restricted", "broken"}
+REPOSITORY_PATTERN = re.compile(r"^https://github\.com/[^/]+/[^/]+/?$")
+FORMATS = {"hosts", "domains", "adguard", "dnsmasq", "clash", "allow", "acl", "shadowrocket"}
+
+
+def load(path):
+    return json.loads((ROOT / path).read_text(encoding="utf-8"))
+
+
+def validate_sources(sources):
+    assert isinstance(sources, list) and sources, "sources.json must be a non-empty array"
+    ids = set()
+    for item in sources:
+        assert ID_PATTERN.match(item.get("id", "")), f"invalid id: {item.get('id')}"
+        assert item["id"] not in ids, f"duplicate id: {item['id']}"
+        ids.add(item["id"])
+        assert item["resource_type"] in RESOURCE_TYPES, f"{item['id']}: bad resource_type"
+        assert item["status"] in STATUSES, f"{item['id']}: bad status"
+        assert REPOSITORY_PATTERN.match(item.get("repository", "")), f"{item['id']}: bad repository"
+        for key in ("name", "summary", "category", "category_group", "verification_status", "verified_at"):
+            assert item.get(key), f"{item['id']}: missing {key}"
+        assert re.match(r"^\d{4}-\d{2}-\d{2}$", item["verified_at"]), f"{item['id']}: verified_at must be YYYY-MM-DD"
+        if item["resource_type"] == "module":
+            assert item.get("download_urls") or item["verification_status"] != "verified", f"{item['id']}: verified module without download"
+            for entry in item.get("download_urls", []):
+                assert entry["url"].startswith("https://github.com/") and entry.get("label"), f"{item['id']}: bad download entry"
+        else:
+            assert item.get("subscription_urls") or item["verification_status"] != "verified", f"{item['id']}: verified subscription without URL"
+            for entry in item.get("subscription_urls", []):
+                assert entry["url"].startswith("https://") and entry.get("label"), f"{item['id']}: bad subscription entry"
+                assert entry.get("format") in FORMATS, f"{item['id']}: unknown format {entry.get('format')}"
+                assert isinstance(entry.get("rule_count"), int) and entry["rule_count"] > 0, f"{item['id']}: missing rule_count"
+        review = item.get("review") or {}
+        assert review.get("license_status") in {"declared", "unknown"}, f"{item['id']}: bad license_status"
+
+
+def main():
+    sources = load("data/sources.json")
+    validate_sources(sources)
+    status = load("status/status.json")
+    history = load("status/history.json")
+    candidates = load("status/candidates.json")
+    ids = [item["id"] for item in sources]
+    assert set(ids) == {item["id"] for item in status["results"]}, "source/status ID mismatch"
+    assert isinstance(history.get("events"), list), "history events must be a list"
+    assert isinstance(candidates.get("candidates"), list), "verification log must be a list"
+    logged = {c["full_name"].lower() for c in candidates["candidates"]}
+    listed = {s["repository"].split("github.com/")[1].lower() for s in sources}
+    assert not (logged & listed), f"projects listed both as catalog entries and rejected: {logged & listed}"
+    modules = sum(1 for s in sources if s["resource_type"] == "module")
+    urls = sum(len(s["subscription_urls"]) for s in sources)
+    print(f"Data OK: {len(sources)} entries ({modules} modules, {len(sources) - modules} subscriptions), {urls} subscription URLs, {len(candidates['candidates'])} verification-log records")
+
+
+if __name__ == "__main__":
+    main()

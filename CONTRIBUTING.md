@@ -1,1 +1,40 @@
-IyDotKHnjK7mjIfljZcKCuasoui/juaPkOS6pOaWsOeahOWOu+W5v+WRiuaooeWdl+OAgeinhOWImeiuoumYhee6v+e0ou+8jOS/ruato+WkseaViOWFpeWPo+aIluihpeWFhemhueebrui1hOaWmeOAggoKIyMg5paw5aKe5p2l5rqQ5YmN6K+356Gu6K6kCgoxLiDku5PlupPnoa7lrp7kuI7ljrvlub/lkYrmnInlhbPvvJpBbmRyb2lkIFJvb3Qg5Y675bm/5ZGK5qih5Z2X77yM5oiW5Y+v6KKrIEFkR3VhcmTjgIFob3N0c+OAgWRuc21hc3HjgIFDbGFzaCDnrYnlt6XlhbfliqDovb3nmoTop4TliJnorqLpmIXjgIIKMi4g5YWl5Y+j5Zyw5Z2A5p2l6Ieq5L2c6ICFIFJFQURNReOAgVJlbGVhc2Ug5oiW5YWs5byA5Y+R5biD6aG16Z2i77yM5LiN54yc5rWL6Lev5b6E44CCCjMuIOW3suWunua1i+WFpeWPo+WPr+eUqO+8muaooeWdl+WPkeW4g+WMheWPr+S7peS4i+i9ve+8m+iuoumYheWcsOWdgOi/lOWbniBIVFRQIDIwMCDkuJTmlofku7blhoXlrrnmmK/op4TliJnjgIIKNC4g5bey5p+l55yL5LiK5ri4IExJQ0VOU0Ug5paH5Lu25Lit55qE6L2s6L295LiO5YaN5YiG5Y+R6ZmQ5Yi244CCCjUuIOWQjOS4gOmhueebrueahOmVnOWDj+WcsOWdgOOAgUNETiDlnLDlnYDkuI3opoHnmbvorrDmiJDlpJrkuKrni6znq4vpobnnm67jgIIKCiMjIOaVsOaNruWtl+autQoK6K+357yW6L6RIGBkYXRhL3NvdXJjZXMuanNvbmDvvIzmr4/mnaHorrDlvZXkvb/nlKjllK/kuIAgYGlkYO+8jOW5tuWhq+WGmeS7peS4i+Wtl+aute+8mgoKfCDlrZfmrrUgfCDor7TmmI4gfAp8LS0tfC0tLXwKfCBgcmVzb3VyY2VfdHlwZWAgfCBgbW9kdWxlYO+8iFJvb3Qg5qih5Z2X77yJ5oiWIGBzdWJzY3JpcHRpb25g77yI6KeE5YiZ6K6i6ZiF77yJIHwKfCBgc3Vic2NyaXB0aW9uX3VybHNgIHwg6K6i6ZiF5Zyw5Z2A5YiX6KGo77yM5q+P6aG55ZCrIGBsYWJlbGDjgIFgdXJsYOOAgWBmb3JtYXRg44CBYHJ1bGVfY291bnRgIHwKfCBgZG93bmxvYWRfdXJsc2AgfCDmqKHlnZfkuIvovb3lnLDlnYDliJfooajvvIzmjIflkJHkuIrmuLggR2l0SHViIFJlbGVhc2UgfAp8IGB2ZXJpZmljYXRpb25fc3RhdHVzYCB8IGB2ZXJpZmllZGAg5oiWIGBuZWVkc19yZXZpZXdgIHwKfCBgdmVyaWZpZWRfYXRgIHwg6aqM6K+B5pel5pyf77yM5qC85byPIGBZWVlZLU1NLUREYCB8CnwgYHJldmlld2AgfCDorrjlj6/or4HnirbmgIHkuI7po47pmanmj5DnpLogfAoK54q25oCB5YWB6K645YC877yaYGxpc3RlZGDjgIFgbmVlZHNfcmV2aWV3YOOAgWBhcmNoaXZlZGDjgIFgcmVzdHJpY3RlZGDjgIFgYnJva2VuYOOAggoK5pyq6YCa6L+H6aqM6K+B55qE6aG555uu6K+355m76K6w5YiwIGBzdGF0dXMvY2FuZGlkYXRlcy5qc29uYCDlubblhpnmmI7ljp/lm6DvvIzkuI3opoHmt7vliqDlj6/nm7TmjqXkvb/nlKjnmoTlhaXlj6PjgIIKCiMjIOaPkOS6pOWJjeajgOafpQoKYGBgYmFzaApweXRob24gc2NyaXB0cy92YWxpZGF0ZV9kYXRhLnB5CnB5dGhvbiBzY3JpcHRzL2NoZWNrX2xpbmtzLnB5CnB5dGhvbiAtbSB1bml0dGVzdCBkaXNjb3ZlciAtcyB0ZXN0cyAtdgpgYGAKCiMjIOS9nOiAheenu+mZpOivt+axggoK5aaC5p6c5L2g5piv5p+Q5Liq5LiK5ri46aG555uu55qE5L2c6ICF77yM5biM5pyb5pys56uZ56e76Zmk55u45YWz5p2h55uu77yM6K+35o+Q5LqkIElzc3VlIOW5tuazqOaYjuS7k+W6k+WcsOWdgO+8jOaIkeS7rOS8muWPiuaXtuWkhOeQhuOAggo=
+# 贡献指南
+
+欢迎提交新的去广告模块、规则订阅线索，修正失效入口或补充项目资料。
+
+## 新增来源前请确认
+
+1. 仓库确实与去广告有关：Android Root 去广告模块，或可被 AdGuard、hosts、dnsmasq、Clash 等工具加载的规则订阅。
+2. 入口地址来自作者 README、Release 或公开发布页面，不猜测路径。
+3. 已实测入口可用：模块发布包可以下载；订阅地址返回 HTTP 200 且文件内容是规则。
+4. 已查看上游 LICENSE 文件中的转载与再分发限制。
+5. 同一项目的镜像地址、CDN 地址不要登记成多个独立项目。
+
+## 数据字段
+
+请编辑 `data/sources.json`，每条记录使用唯一 `id`，并填写以下字段：
+
+| 字段 | 说明 |
+|---|---|
+| `resource_type` | `module`（Root 模块）或 `subscription`（规则订阅） |
+| `subscription_urls` | 订阅地址列表，每项含 `label`、`url`、`format`、`rule_count` |
+| `download_urls` | 模块下载地址列表，指向上游 GitHub Release |
+| `verification_status` | `verified` 或 `needs_review` |
+| `verified_at` | 验证日期，格式 `YYYY-MM-DD` |
+| `review` | 许可证状态与风险提示 |
+
+状态允许值：`listed`、`needs_review`、`archived`、`restricted`、`broken`。
+
+未通过验证的项目请登记到 `status/candidates.json` 并写明原因，不要添加可直接使用的入口。
+
+## 提交前检查
+
+```bash
+python scripts/validate_data.py
+python scripts/check_links.py
+python -m unittest discover -s tests -v
+```
+
+## 作者移除请求
+
+如果你是某个上游项目的作者，希望本站移除相关条目，请提交 Issue 并注明仓库地址，我们会及时处理。

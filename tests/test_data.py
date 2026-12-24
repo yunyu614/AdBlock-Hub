@@ -1,1 +1,58 @@
-aW1wb3J0IGltcG9ydGxpYi51dGlsCmltcG9ydCBqc29uCmltcG9ydCB1bml0dGVzdApmcm9tIHBhdGhsaWIgaW1wb3J0IFBhdGgKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQoKCmRlZiBsb2FkKG5hbWUsIHBhdGgpOgogICAgc3BlYyA9IGltcG9ydGxpYi51dGlsLnNwZWNfZnJvbV9maWxlX2xvY2F0aW9uKG5hbWUsIFJPT1QgLyBwYXRoKQogICAgbW9kdWxlID0gaW1wb3J0bGliLnV0aWwubW9kdWxlX2Zyb21fc3BlYyhzcGVjKQogICAgc3BlYy5sb2FkZXIuZXhlY19tb2R1bGUobW9kdWxlKQogICAgcmV0dXJuIG1vZHVsZQoKCnZhbGlkYXRlID0gbG9hZCgidmFsaWRhdGVfZGF0YSIsICJzY3JpcHRzL3ZhbGlkYXRlX2RhdGEucHkiKQpjaGVjayA9IGxvYWQoImNoZWNrX3NvdXJjZXMiLCAic2NyaXB0cy9jaGVja19zb3VyY2VzLnB5IikKCgpjbGFzcyBWYWxpZGF0ZURhdGFUZXN0cyh1bml0dGVzdC5UZXN0Q2FzZSk6CiAgICBkZWYgdGVzdF9yZXBvc2l0b3J5X2RhdGFfaXNfdmFsaWQoc2VsZik6CiAgICAgICAgdmFsaWRhdGUudmFsaWRhdGVfc291cmNlcyhqc29uLmxvYWRzKChST09UIC8gImRhdGEvc291cmNlcy5qc29uIikucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKSkKCiAgICBkZWYgdGVzdF91c2VyX3NlZWRlZF9wcm9qZWN0c19hcmVfbGlzdGVkKHNlbGYpOgogICAgICAgIHNvdXJjZXMgPSB7c1sicmVwb3NpdG9yeSJdLmxvd2VyKCk6IHMgZm9yIHMgaW4ganNvbi5sb2FkcygoUk9PVCAvICJkYXRhL3NvdXJjZXMuanNvbiIpLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSl9CiAgICAgICAgZm9yIHJlcG8gaW4gKCJjY21yYTQwNC9hZGJsb2NrLXBybyIsICJsaXV6cTIwMDIvYWRndWFyZC1ob21lLWZvci1tYWdpc2stbW9kIiwgInR3b29uZS0zL2FkZ3VhcmRob21lZm9ycm9vdCIsCiAgICAgICAgICAgICAgICAgICAgICJsaW5nZXJpbmdzb3VuZC8xMDAwNyIsICJ4aW5nZ3NmL2FkYmxvY2stcGx1cy1ydWxlIik6CiAgICAgICAgICAgIHNlbGYuYXNzZXJ0SW4oImh0dHBzOi8vZ2l0aHViLmNvbS8iICsgcmVwbywgc291cmNlcywgcmVwbykKCiAgICBkZWYgdGVzdF92ZXJpZmllZF9lbnRyaWVzX2hhdmVfZW50cmllcyhzZWxmKToKICAgICAgICBmb3IgaXRlbSBpbiBqc29uLmxvYWRzKChST09UIC8gImRhdGEvc291cmNlcy5qc29uIikucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKToKICAgICAgICAgICAgaWYgaXRlbVsidmVyaWZpY2F0aW9uX3N0YXR1cyJdID09ICJ2ZXJpZmllZCI6CiAgICAgICAgICAgICAgICBzZWxmLmFzc2VydFRydWUoaXRlbVsic3Vic2NyaXB0aW9uX3VybHMiXSBvciBpdGVtWyJkb3dubG9hZF91cmxzIl0sIGl0ZW1bImlkIl0pCgogICAgZGVmIHRlc3RfYmFkX3JlY29yZF9pc19yZWplY3RlZChzZWxmKToKICAgICAgICB3aXRoIHNlbGYuYXNzZXJ0UmFpc2VzKChBc3NlcnRpb25FcnJvciwgS2V5RXJyb3IpKToKICAgICAgICAgICAgdmFsaWRhdGUudmFsaWRhdGVfc291cmNlcyhbeyJpZCI6ICJ4IiwgInJlc291cmNlX3R5cGUiOiAibW9kdWxlIn1dKQoKCmNsYXNzIENoZWNrU291cmNlc1Rlc3RzKHVuaXR0ZXN0LlRlc3RDYXNlKToKICAgIGRlZiB0ZXN0X2xvYWRfc291cmNlc19hY2NlcHRzX3JlcG9zaXRvcnlfZGF0YShzZWxmKToKICAgICAgICBzZWxmLmFzc2VydEdyZWF0ZXJFcXVhbChsZW4oY2hlY2subG9hZF9zb3VyY2VzKCkpLCAxKQoKICAgIGRlZiB0ZXN0X2ludmFsaWRfdHlwZV9pc19yZWplY3RlZChzZWxmKToKICAgICAgICBwYXRoID0gUk9PVCAvICJkYXRhIiAvICJzb3VyY2VzLmpzb24iCiAgICAgICAgb3JpZ2luYWwgPSBwYXRoLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKQogICAgICAgIHRyeToKICAgICAgICAgICAgZGF0YSA9IGpzb24ubG9hZHMob3JpZ2luYWwpCiAgICAgICAgICAgIGRhdGFbMF1bInJlc291cmNlX3R5cGUiXSA9ICJ1bmtub3duIgogICAgICAgICAgICBwYXRoLndyaXRlX3RleHQoanNvbi5kdW1wcyhkYXRhKSwgZW5jb2Rpbmc9InV0Zi04IikKICAgICAgICAgICAgd2l0aCBzZWxmLmFzc2VydFJhaXNlcyhWYWx1ZUVycm9yKToKICAgICAgICAgICAgICAgIGNoZWNrLmxvYWRfc291cmNlcygpCiAgICAgICAgZmluYWxseToKICAgICAgICAgICAgcGF0aC53cml0ZV90ZXh0KG9yaWdpbmFsLCBlbmNvZGluZz0idXRmLTgiKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICB1bml0dGVzdC5tYWluKCkK
+import importlib.util
+import json
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+
+
+def load(name, path):
+    spec = importlib.util.spec_from_file_location(name, ROOT / path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+validate = load("validate_data", "scripts/validate_data.py")
+check = load("check_sources", "scripts/check_sources.py")
+
+
+class ValidateDataTests(unittest.TestCase):
+    def test_repository_data_is_valid(self):
+        validate.validate_sources(json.loads((ROOT / "data/sources.json").read_text(encoding="utf-8")))
+
+    def test_user_seeded_projects_are_listed(self):
+        sources = {s["repository"].lower(): s for s in json.loads((ROOT / "data/sources.json").read_text(encoding="utf-8"))}
+        for repo in ("ccmra404/adblock-pro", "liuzq2002/adguard-home-for-magisk-mod", "twoone-3/adguardhomeforroot",
+                     "lingeringsound/10007", "xinggsf/adblock-plus-rule"):
+            self.assertIn("https://github.com/" + repo, sources, repo)
+
+    def test_verified_entries_have_entries(self):
+        for item in json.loads((ROOT / "data/sources.json").read_text(encoding="utf-8")):
+            if item["verification_status"] == "verified":
+                self.assertTrue(item["subscription_urls"] or item["download_urls"], item["id"])
+
+    def test_bad_record_is_rejected(self):
+        with self.assertRaises((AssertionError, KeyError)):
+            validate.validate_sources([{"id": "x", "resource_type": "module"}])
+
+
+class CheckSourcesTests(unittest.TestCase):
+    def test_load_sources_accepts_repository_data(self):
+        self.assertGreaterEqual(len(check.load_sources()), 1)
+
+    def test_invalid_type_is_rejected(self):
+        path = ROOT / "data" / "sources.json"
+        original = path.read_text(encoding="utf-8")
+        try:
+            data = json.loads(original)
+            data[0]["resource_type"] = "unknown"
+            path.write_text(json.dumps(data), encoding="utf-8")
+            with self.assertRaises(ValueError):
+                check.load_sources()
+        finally:
+            path.write_text(original, encoding="utf-8")
+
+
+if __name__ == "__main__":
+    unittest.main()

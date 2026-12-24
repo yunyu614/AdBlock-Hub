@@ -1,1 +1,30 @@
-KGZ1bmN0aW9uKGdsb2JhbCl7CiAgInVzZSBzdHJpY3QiOwogIGFzeW5jIGZ1bmN0aW9uIHdyaXRlVGV4dCh2YWx1ZSl7CiAgICBjb25zdCB0ZXh0PVN0cmluZyh2YWx1ZT8/IiIpOwogICAgaWYoIXRleHQpcmV0dXJuIGZhbHNlOwogICAgdHJ5ewogICAgICBpZihnbG9iYWwuaXNTZWN1cmVDb250ZXh0JiZnbG9iYWwubmF2aWdhdG9yLmNsaXBib2FyZD8ud3JpdGVUZXh0KXsKICAgICAgICBhd2FpdCBnbG9iYWwubmF2aWdhdG9yLmNsaXBib2FyZC53cml0ZVRleHQodGV4dCk7CiAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgIH0KICAgIH1jYXRjaChlcnJvcil7fQogICAgbGV0IGZpZWxkOwogICAgdHJ5ewogICAgICBmaWVsZD1nbG9iYWwuZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgidGV4dGFyZWEiKTsKICAgICAgZmllbGQudmFsdWU9dGV4dDsKICAgICAgZmllbGQuc2V0QXR0cmlidXRlKCJyZWFkb25seSIsIiIpOwogICAgICBmaWVsZC5zdHlsZS5wb3NpdGlvbj0iZml4ZWQiOwogICAgICBmaWVsZC5zdHlsZS5vcGFjaXR5PSIwIjsKICAgICAgZmllbGQuc3R5bGUucG9pbnRlckV2ZW50cz0ibm9uZSI7CiAgICAgIGdsb2JhbC5kb2N1bWVudC5ib2R5LmFwcGVuZENoaWxkKGZpZWxkKTsKICAgICAgZmllbGQuc2VsZWN0KCk7CiAgICAgIHJldHVybiBnbG9iYWwuZG9jdW1lbnQuZXhlY0NvbW1hbmQoImNvcHkiKTsKICAgIH1jYXRjaChlcnJvcil7CiAgICAgIHJldHVybiBmYWxzZTsKICAgIH1maW5hbGx5ewogICAgICBmaWVsZD8ucmVtb3ZlKCk7CiAgICB9CiAgfQogIGdsb2JhbC5HS0RDb3B5PU9iamVjdC5mcmVlemUoe3dyaXRlVGV4dH0pOwp9KSh3aW5kb3cpOwo=
+(function(global){
+  "use strict";
+  async function writeText(value){
+    const text=String(value??"");
+    if(!text)return false;
+    try{
+      if(global.isSecureContext&&global.navigator.clipboard?.writeText){
+        await global.navigator.clipboard.writeText(text);
+        return true;
+      }
+    }catch(error){}
+    let field;
+    try{
+      field=global.document.createElement("textarea");
+      field.value=text;
+      field.setAttribute("readonly","");
+      field.style.position="fixed";
+      field.style.opacity="0";
+      field.style.pointerEvents="none";
+      global.document.body.appendChild(field);
+      field.select();
+      return global.document.execCommand("copy");
+    }catch(error){
+      return false;
+    }finally{
+      field?.remove();
+    }
+  }
+  global.GKDCopy=Object.freeze({writeText});
+})(window);

@@ -1,1 +1,197 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDaGVjayBldmVyeSByZWdpc3RlcmVkIGVudHJ5IChyZXBvc2l0b3J5IHBhZ2UsIHN1YnNjcmlwdGlvbiBVUkxzLCBkb3dubG9hZCBVUkxzKSB3aXRoIEhFQUQgb25seS4KV3JpdGVzIHN0YXR1cy9zdGF0dXMuanNvbiBhbmQgYXBwZW5kcyBtZXRhZGF0YS1vbmx5IGNoYW5nZSBldmVudHMgdG8gc3RhdHVzL2hpc3RvcnkuanNvbi4KTmV2ZXIgZG93bmxvYWRzIG9yIHN0b3JlcyBydWxlIGZpbGUgY29udGVudC4iIiIKaW1wb3J0IGpzb24KaW1wb3J0IG9zCmltcG9ydCByZQppbXBvcnQgdGltZQpmcm9tIGRhdGV0aW1lIGltcG9ydCBkYXRldGltZSwgdGltZXpvbmUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCmZyb20gdXJsbGliLmVycm9yIGltcG9ydCBIVFRQRXJyb3IsIFVSTEVycm9yCmZyb20gdXJsbGliLnJlcXVlc3QgaW1wb3J0IFJlcXVlc3QsIHVybG9wZW4KClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpTT1VSQ0VTID0gUk9PVCAvICJkYXRhIiAvICJzb3VyY2VzLmpzb24iCk9VVFBVVCA9IFJPT1QgLyAic3RhdHVzIiAvICJzdGF0dXMuanNvbiIKSElTVE9SWSA9IFJPT1QgLyAic3RhdHVzIiAvICJoaXN0b3J5Lmpzb24iCkhJU1RPUllfTElNSVQgPSA1MDAKVkFMSURfVFlQRVMgPSB7Im1vZHVsZSIsICJzdWJzY3JpcHRpb24ifQoKCmRlZiBsb2FkX3NvdXJjZXMoKToKICAgIHNvdXJjZXMgPSBqc29uLmxvYWRzKFNPVVJDRVMucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKQogICAgaWYgbm90IGlzaW5zdGFuY2Uoc291cmNlcywgbGlzdCk6CiAgICAgICAgcmFpc2UgVmFsdWVFcnJvcigiZGF0YS9zb3VyY2VzLmpzb24gbXVzdCBiZSBhIEpTT04gYXJyYXkiKQogICAgaWRzID0gc2V0KCkKICAgIGZvciBpdGVtIGluIHNvdXJjZXM6CiAgICAgICAgZm9yIGZpZWxkIGluICgiaWQiLCAibmFtZSIsICJyZXBvc2l0b3J5IiwgImNhdGVnb3J5IiwgInJlc291cmNlX3R5cGUiLCAic3RhdHVzIiwgInN1YnNjcmlwdGlvbl91cmxzIiwgImRvd25sb2FkX3VybHMiKToKICAgICAgICAgICAgaWYgZmllbGQgbm90IGluIGl0ZW06CiAgICAgICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYie2l0ZW0uZ2V0KCdpZCcsICc8dW5rbm93bj4nKX06IG1pc3NpbmcgZmllbGQge2ZpZWxkfSIpCiAgICAgICAgaWYgaXRlbVsiaWQiXSBpbiBpZHM6CiAgICAgICAgICAgIHJhaXNlIFZhbHVlRXJyb3IoZiJkdXBsaWNhdGUgc291cmNlIGlkOiB7aXRlbVsnaWQnXX0iKQogICAgICAgIGlkcy5hZGQoaXRlbVsiaWQiXSkKICAgICAgICBpZiBpdGVtWyJyZXNvdXJjZV90eXBlIl0gbm90IGluIFZBTElEX1RZUEVTOgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYie2l0ZW1bJ2lkJ119OiBpbnZhbGlkIHJlc291cmNlX3R5cGUge2l0ZW1bJ3Jlc291cmNlX3R5cGUnXX0iKQogICAgICAgIGlmIG5vdCBpdGVtWyJyZXBvc2l0b3J5Il0uc3RhcnRzd2l0aCgiaHR0cHM6Ly9naXRodWIuY29tLyIpOgogICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYie2l0ZW1bJ2lkJ119OiByZXBvc2l0b3J5IG11c3QgYmUgYSBHaXRIdWIgSFRUUFMgVVJMIikKICAgICAgICBmb3IgZW50cnkgaW4gbGlzdChpdGVtWyJzdWJzY3JpcHRpb25fdXJscyJdKSArIGxpc3QoaXRlbVsiZG93bmxvYWRfdXJscyJdKToKICAgICAgICAgICAgaWYgbm90IGVudHJ5LmdldCgidXJsIiwgIiIpLnN0YXJ0c3dpdGgoImh0dHBzOi8vIik6CiAgICAgICAgICAgICAgICByYWlzZSBWYWx1ZUVycm9yKGYie2l0ZW1bJ2lkJ119OiBlbnRyeSBVUkwgbXVzdCB1c2UgSFRUUFMiKQogICAgcmV0dXJuIHNvdXJjZXMKCgpkZWYgY2hlY2tfcmVwb3NpdG9yeV9tZXRhZGF0YShyZXBvc2l0b3J5LCBwcmV2aW91cz1Ob25lKToKICAgIG1hdGNoID0gcmUubWF0Y2gociJeaHR0cHM6Ly9naXRodWJcLmNvbS8oW14vXSspLyhbXi9dKykvPyQiLCByZXBvc2l0b3J5KQogICAgaWYgbm90IG1hdGNoOgogICAgICAgIHJldHVybiB7Im9rIjogRmFsc2UsICJlcnJvciI6ICJJbnZhbGlkIEdpdEh1YiByZXBvc2l0b3J5IFVSTCJ9CiAgICBvd25lciwgbmFtZSA9IG1hdGNoLmdyb3VwcygpCiAgICBoZWFkZXJzID0geyJBY2NlcHQiOiAiYXBwbGljYXRpb24vdm5kLmdpdGh1Yitqc29uIiwgIlVzZXItQWdlbnQiOiAiQWRCbG9jay1IdWItTWV0YWRhdGEvMS4wIiwgIlgtR2l0SHViLUFwaS1WZXJzaW9uIjogIjIwMjItMTEtMjgifQogICAgdG9rZW4gPSBvcy5lbnZpcm9uLmdldCgiR0lUSFVCX1RPS0VOIikKICAgIGlmIHRva2VuOgogICAgICAgIGhlYWRlcnNbIkF1dGhvcml6YXRpb24iXSA9IGYiQmVhcmVyIHt0b2tlbn0iCiAgICByZXF1ZXN0ID0gUmVxdWVzdChmImh0dHBzOi8vYXBpLmdpdGh1Yi5jb20vcmVwb3Mve293bmVyfS97bmFtZX0iLCBoZWFkZXJzPWhlYWRlcnMpCiAgICB0cnk6CiAgICAgICAgd2l0aCB1cmxvcGVuKHJlcXVlc3QsIHRpbWVvdXQ9MTgpIGFzIHJlc3BvbnNlOgogICAgICAgICAgICBkYXRhID0ganNvbi5sb2FkKHJlc3BvbnNlKQogICAgICAgIHJldHVybiB7Im9rIjogVHJ1ZSwgImFyY2hpdmVkIjogYm9vbChkYXRhLmdldCgiYXJjaGl2ZWQiKSksICJwdXNoZWRfYXQiOiBkYXRhLmdldCgicHVzaGVkX2F0IiksICJ1cGRhdGVkX2F0IjogZGF0YS5nZXQoInVwZGF0ZWRfYXQiKSwgImNyZWF0ZWRfYXQiOiBkYXRhLmdldCgiY3JlYXRlZF9hdCIpLCAiZGVmYXVsdF9icmFuY2giOiBkYXRhLmdldCgiZGVmYXVsdF9icmFuY2giKSwgInN0YXJzIjogZGF0YS5nZXQoInN0YXJnYXplcnNfY291bnQiLCAwKSwgImZvcmtzIjogZGF0YS5nZXQoImZvcmtzX2NvdW50IiwgMCksICJvcGVuX2lzc3VlcyI6IGRhdGEuZ2V0KCJvcGVuX2lzc3Vlc19jb3VudCIsIDApLCAiY2hlY2tlZF9hdCI6IGRhdGV0aW1lLm5vdyh0aW1lem9uZS51dGMpLmlzb2Zvcm1hdCgpfQogICAgZXhjZXB0IEhUVFBFcnJvciBhcyBlcnJvcjoKICAgICAgICByZXR1cm4geyJvayI6IEZhbHNlLCAiaHR0cF9zdGF0dXMiOiBlcnJvci5jb2RlLCAiZXJyb3IiOiBzdHIoZXJyb3IpLCAicHJldmlvdXMiOiBwcmV2aW91c30KICAgIGV4Y2VwdCAoVVJMRXJyb3IsIFRpbWVvdXRFcnJvciwgT1NFcnJvcikgYXMgZXJyb3I6CiAgICAgICAgcmV0dXJuIHsib2siOiBGYWxzZSwgImVycm9yIjogc3RyKGVycm9yKSwgInByZXZpb3VzIjogcHJldmlvdXN9CgoKZGVmIGNoZWNrKHVybCk6CiAgICAiIiJDaGVjayBlbmRwb2ludCBhdmFpbGFiaWxpdHkgd2l0aCBIRUFEIG9ubHk7IG5ldmVyIGZhbGwgYmFjayB0byBHRVQuIiIiCiAgICByZXF1ZXN0ID0gUmVxdWVzdCh1cmwsIGhlYWRlcnM9eyJVc2VyLUFnZW50IjogIkFkQmxvY2stSHViLUxpbmtDaGVja2VyLzEuMCJ9LCBtZXRob2Q9IkhFQUQiKQogICAgdHJ5OgogICAgICAgIHdpdGggdXJsb3BlbihyZXF1ZXN0LCB0aW1lb3V0PTE4KSBhcyByZXNwb25zZToKICAgICAgICAgICAgcmV0dXJuIHsib2siOiAyMDAgPD0gcmVzcG9uc2Uuc3RhdHVzIDwgNDAwLCAibWV0aG9kIjogIkhFQUQiLAogICAgICAgICAgICAgICAgICAgICJodHRwX3N0YXR1cyI6IHJlc3BvbnNlLnN0YXR1cywgImZpbmFsX3VybCI6IHJlc3BvbnNlLmdldHVybCgpLAogICAgICAgICAgICAgICAgICAgICJjb250ZW50X3R5cGUiOiByZXNwb25zZS5oZWFkZXJzLmdldCgiQ29udGVudC1UeXBlIiwgIiIpfQogICAgZXhjZXB0IEhUVFBFcnJvciBhcyBlcnJvcjoKICAgICAgICByZXR1cm4geyJvayI6IEZhbHNlLCAibWV0aG9kIjogIkhFQUQiLCAiaHR0cF9zdGF0dXMiOiBlcnJvci5jb2RlLAogICAgICAgICAgICAgICAgImVycm9yIjogc3RyKGVycm9yKSwgImF2YWlsYWJpbGl0eSI6ICJ1bmtub3duIiBpZiBlcnJvci5jb2RlIGluIHs0MDUsIDUwMX0gZWxzZSAiZmFpbGVkIn0KICAgIGV4Y2VwdCAoVVJMRXJyb3IsIFRpbWVvdXRFcnJvciwgT1NFcnJvcikgYXMgZXJyb3I6CiAgICAgICAgcmV0dXJuIHsib2siOiBGYWxzZSwgIm1ldGhvZCI6ICJIRUFEIiwgImF2YWlsYWJpbGl0eSI6ICJ1bmtub3duIiwgImVycm9yIjogc3RyKGVycm9yKX0KCgpkZWYgY2hlY2tfZW5kcG9pbnRfbWV0YWRhdGEodXJsLCBwcmV2aW91cz1Ob25lKToKICAgICIiIlJlYWQgcmVzcG9uc2UgaGVhZGVycyBvbmx5OyBuZXZlciBkb3dubG9hZCBvciBzdG9yZSBydWxlIGNvbnRlbnQuIiIiCiAgICByZXF1ZXN0ID0gUmVxdWVzdCh1cmwsIGhlYWRlcnM9eyJVc2VyLUFnZW50IjogIkFkQmxvY2stSHViLUhlYWRlci1Nb25pdG9yLzEuMCJ9LCBtZXRob2Q9IkhFQUQiKQogICAgdHJhY2tlZCA9ICgiZXRhZyIsICJsYXN0X21vZGlmaWVkIiwgImNvbnRlbnRfbGVuZ3RoIikKICAgIHRyeToKICAgICAgICB3aXRoIHVybG9wZW4ocmVxdWVzdCwgdGltZW91dD0xOCkgYXMgcmVzcG9uc2U6CiAgICAgICAgICAgIGN1cnJlbnQgPSB7Im9rIjogVHJ1ZSwgImh0dHBfc3RhdHVzIjogcmVzcG9uc2Uuc3RhdHVzLAogICAgICAgICAgICAgICAgICAgICAgICJldGFnIjogcmVzcG9uc2UuaGVhZGVycy5nZXQoIkVUYWciKSwKICAgICAgICAgICAgICAgICAgICAgICAibGFzdF9tb2RpZmllZCI6IHJlc3BvbnNlLmhlYWRlcnMuZ2V0KCJMYXN0LU1vZGlmaWVkIiksCiAgICAgICAgICAgICAgICAgICAgICAgImNvbnRlbnRfbGVuZ3RoIjogcmVzcG9uc2UuaGVhZGVycy5nZXQoIkNvbnRlbnQtTGVuZ3RoIiksCiAgICAgICAgICAgICAgICAgICAgICAgImNoZWNrZWRfYXQiOiBkYXRldGltZS5ub3codGltZXpvbmUudXRjKS5pc29mb3JtYXQoKX0KICAgIGV4Y2VwdCBIVFRQRXJyb3IgYXMgZXJyb3I6CiAgICAgICAgaGVhZGVycyA9IGVycm9yLmhlYWRlcnMgb3Ige30KICAgICAgICBjdXJyZW50ID0geyJvayI6IEZhbHNlLCAiaHR0cF9zdGF0dXMiOiBlcnJvci5jb2RlLAogICAgICAgICAgICAgICAgICAgImV0YWciOiBoZWFkZXJzLmdldCgiRVRhZyIpLCAibGFzdF9tb2RpZmllZCI6IGhlYWRlcnMuZ2V0KCJMYXN0LU1vZGlmaWVkIiksCiAgICAgICAgICAgICAgICAgICAiY29udGVudF9sZW5ndGgiOiBoZWFkZXJzLmdldCgiQ29udGVudC1MZW5ndGgiKSwgImVycm9yIjogc3RyKGVycm9yKSwKICAgICAgICAgICAgICAgICAgICJjaGVja2VkX2F0IjogZGF0ZXRpbWUubm93KHRpbWV6b25lLnV0YykuaXNvZm9ybWF0KCl9CiAgICBleGNlcHQgKFVSTEVycm9yLCBUaW1lb3V0RXJyb3IsIE9TRXJyb3IpIGFzIGVycm9yOgogICAgICAgIHJldHVybiB7Im9rIjogRmFsc2UsICJhdmFpbGFibGUiOiBGYWxzZSwgImNoYW5nZV9zdGF0ZSI6ICJ1bmF2YWlsYWJsZSIsCiAgICAgICAgICAgICAgICAiZXJyb3IiOiBzdHIoZXJyb3IpLCAiY2hlY2tlZF9hdCI6IGRhdGV0aW1lLm5vdyh0aW1lem9uZS51dGMpLmlzb2Zvcm1hdCgpfQogICAgaWYgbm90IGFueShjdXJyZW50LmdldChrZXkpIGZvciBrZXkgaW4gdHJhY2tlZCk6CiAgICAgICAgY3VycmVudC51cGRhdGUoeyJhdmFpbGFibGUiOiBGYWxzZSwgImNoYW5nZWQiOiBOb25lLCAiY2hhbmdlX3N0YXRlIjogInVuYXZhaWxhYmxlIn0pCiAgICBlbGlmIG5vdCBwcmV2aW91cyBvciBub3QgYW55KHByZXZpb3VzLmdldChrZXkpIGZvciBrZXkgaW4gdHJhY2tlZCk6CiAgICAgICAgY3VycmVudC51cGRhdGUoeyJhdmFpbGFibGUiOiBUcnVlLCAiY2hhbmdlZCI6IE5vbmUsICJjaGFuZ2Vfc3RhdGUiOiAiYmFzZWxpbmUifSkKICAgIGVsaWYgYW55KGN1cnJlbnQuZ2V0KGtleSkgYW5kIHByZXZpb3VzLmdldChrZXkpIGFuZCBjdXJyZW50W2tleV0gIT0gcHJldmlvdXNba2V5XSBmb3Iga2V5IGluIHRyYWNrZWQpOgogICAgICAgIGN1cnJlbnQudXBkYXRlKHsiYXZhaWxhYmxlIjogVHJ1ZSwgImNoYW5nZWQiOiBUcnVlLCAiY2hhbmdlX3N0YXRlIjogImNoYW5nZWQifSkKICAgIGVsc2U6CiAgICAgICAgY3VycmVudC51cGRhdGUoeyJhdmFpbGFibGUiOiBUcnVlLCAiY2hhbmdlZCI6IEZhbHNlLCAiY2hhbmdlX3N0YXRlIjogInVuY2hhbmdlZCJ9KQogICAgcmV0dXJuIGN1cnJlbnQKCgpkZWYgbWFpbigpOgogICAgc291cmNlcyA9IGxvYWRfc291cmNlcygpCiAgICBwcmV2aW91cywgb2xkX2J5X2lkID0ge30sIHt9CiAgICBpZiBPVVRQVVQuZXhpc3RzKCk6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBvbGRfZGF0YSA9IGpzb24ubG9hZHMoT1VUUFVULnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkKICAgICAgICAgICAgZm9yIHNvdXJjZSBpbiBvbGRfZGF0YS5nZXQoInJlc3VsdHMiLCBbXSk6CiAgICAgICAgICAgICAgICBmb3IgaXRlbSBpbiBzb3VyY2UuZ2V0KCJjaGVja3MiLCBbXSk6CiAgICAgICAgICAgICAgICAgICAgaWYgaXRlbS5nZXQoInVybCIpOgogICAgICAgICAgICAgICAgICAgICAgICBwcmV2aW91c1soc291cmNlLmdldCgiaWQiKSwgaXRlbS5nZXQoInVybCIpKV0gPSBpdGVtCiAgICAgICAgICAgIG9sZF9ieV9pZCA9IHt4LmdldCgiaWQiKTogeCBmb3IgeCBpbiBvbGRfZGF0YS5nZXQoInJlc3VsdHMiLCBbXSl9CiAgICAgICAgZXhjZXB0IChPU0Vycm9yLCBqc29uLkpTT05EZWNvZGVFcnJvcik6CiAgICAgICAgICAgIHBhc3MKICAgIGNoZWNrZWRfYXQgPSBkYXRldGltZS5ub3codGltZXpvbmUudXRjKS5pc29mb3JtYXQoKQogICAgcmVzdWx0cyA9IFtdCiAgICBmb3Igc291cmNlIGluIHNvdXJjZXM6CiAgICAgICAgb2xkX3NvdXJjZSA9IG9sZF9ieV9pZC5nZXQoc291cmNlWyJpZCJdLCB7fSkKICAgICAgICByZXBvX21ldGFkYXRhID0gY2hlY2tfcmVwb3NpdG9yeV9tZXRhZGF0YShzb3VyY2VbInJlcG9zaXRvcnkiXSwgb2xkX3NvdXJjZS5nZXQoInJlcG9fbWV0YWRhdGEiKSkKICAgICAgICB0aW1lLnNsZWVwKDAuMTUpCiAgICAgICAgdXJscyA9IFt7ImxhYmVsIjogInJlcG9zaXRvcnkiLCAidHlwZSI6ICJyZXBvc2l0b3J5IiwgInVybCI6IHNvdXJjZVsicmVwb3NpdG9yeSJdfV0KICAgICAgICB1cmxzICs9IFt7ImxhYmVsIjogaXRlbVsibGFiZWwiXSwgInR5cGUiOiAic3Vic2NyaXB0aW9uIiwgInVybCI6IGl0ZW1bInVybCJdfSBmb3IgaXRlbSBpbiBzb3VyY2VbInN1YnNjcmlwdGlvbl91cmxzIl1dCiAgICAgICAgdXJscyArPSBbeyJsYWJlbCI6IGl0ZW1bImxhYmVsIl0sICJ0eXBlIjogImRvd25sb2FkIiwgInVybCI6IGl0ZW1bInVybCJdfSBmb3IgaXRlbSBpbiBzb3VyY2VbImRvd25sb2FkX3VybHMiXV0KICAgICAgICBjaGVja3MgPSBbXQogICAgICAgIGZvciBpdGVtIGluIHVybHM6CiAgICAgICAgICAgIGN1cnJlbnQgPSB7KippdGVtLCAqKmNoZWNrKGl0ZW1bInVybCJdKX0KICAgICAgICAgICAgb2xkID0gcHJldmlvdXMuZ2V0KChzb3VyY2VbImlkIl0sIGl0ZW1bInVybCJdKSwge30pCiAgICAgICAgICAgIGlmIGl0ZW1bInR5cGUiXSA9PSAic3Vic2NyaXB0aW9uIjoKICAgICAgICAgICAgICAgIGN1cnJlbnRbImVuZHBvaW50X21ldGFkYXRhIl0gPSBjaGVja19lbmRwb2ludF9tZXRhZGF0YShpdGVtWyJ1cmwiXSwgb2xkLmdldCgiZW5kcG9pbnRfbWV0YWRhdGEiKSkKICAgICAgICAgICAgICAgIHRpbWUuc2xlZXAoMC4xNSkKICAgICAgICAgICAgaWYgY3VycmVudFsib2siXToKICAgICAgICAgICAgICAgIGN1cnJlbnRbImZhaWx1cmVfc3RyZWFrIl0gPSAwCiAgICAgICAgICAgICAgICBjdXJyZW50WyJmaXJzdF9mYWlsZWRfYXQiXSA9IE5vbmUKICAgICAgICAgICAgICAgIGN1cnJlbnRbImxhc3Rfc3VjY2Vzc19hdCJdID0gY2hlY2tlZF9hdAogICAgICAgICAgICBlbGlmIGN1cnJlbnQuZ2V0KCJhdmFpbGFiaWxpdHkiKSA9PSAidW5rbm93biI6CiAgICAgICAgICAgICAgICBjdXJyZW50WyJmYWlsdXJlX3N0cmVhayJdID0gaW50KG9sZC5nZXQoImZhaWx1cmVfc3RyZWFrIiwgMCkpCiAgICAgICAgICAgICAgICBjdXJyZW50WyJmaXJzdF9mYWlsZWRfYXQiXSA9IG9sZC5nZXQoImZpcnN0X2ZhaWxlZF9hdCIpCiAgICAgICAgICAgICAgICBjdXJyZW50WyJsYXN0X3N1Y2Nlc3NfYXQiXSA9IG9sZC5nZXQoImxhc3Rfc3VjY2Vzc19hdCIpCiAgICAgICAgICAgIGVsc2U6CiAgICAgICAgICAgICAgICBjdXJyZW50WyJmYWlsdXJlX3N0cmVhayJdID0gaW50KG9sZC5nZXQoImZhaWx1cmVfc3RyZWFrIiwgMCkpICsgMQogICAgICAgICAgICAgICAgY3VycmVudFsiZmlyc3RfZmFpbGVkX2F0Il0gPSBvbGQuZ2V0KCJmaXJzdF9mYWlsZWRfYXQiKSBvciBjaGVja2VkX2F0CiAgICAgICAgICAgICAgICBjdXJyZW50WyJsYXN0X3N1Y2Nlc3NfYXQiXSA9IG9sZC5nZXQoImxhc3Rfc3VjY2Vzc19hdCIpCiAgICAgICAgICAgIGN1cnJlbnRbImNoZWNrZWRfYXQiXSA9IGNoZWNrZWRfYXQKICAgICAgICAgICAgY2hlY2tzLmFwcGVuZChjdXJyZW50KQogICAgICAgICAgICB0aW1lLnNsZWVwKDAuMTUpCiAgICAgICAgZW50cnlfY2hlY2tzID0gW2MgZm9yIGMgaW4gY2hlY2tzIGlmIGNbInR5cGUiXSBpbiB7InN1YnNjcmlwdGlvbiIsICJkb3dubG9hZCJ9XQogICAgICAgIHJlc3VsdHMuYXBwZW5kKHsiaWQiOiBzb3VyY2VbImlkIl0sICJkZWNsYXJlZF9zdGF0dXMiOiBzb3VyY2VbInN0YXR1cyJdLAogICAgICAgICAgICAgICAgICAgICAgICAicmVwb19tZXRhZGF0YSI6IHJlcG9fbWV0YWRhdGEsICJjaGVja3MiOiBjaGVja3MsCiAgICAgICAgICAgICAgICAgICAgICAgICJyZXBvc2l0b3J5X2NoZWNrc19vayI6IGFsbChjWyJvayJdIGZvciBjIGluIGNoZWNrcyBpZiBjWyJ0eXBlIl0gPT0gInJlcG9zaXRvcnkiKSwKICAgICAgICAgICAgICAgICAgICAgICAgInN1YnNjcmlwdGlvbl9jaGVja3Nfb2siOiBhbGwoY1sib2siXSBmb3IgYyBpbiBlbnRyeV9jaGVja3MpIGlmIGVudHJ5X2NoZWNrcyBlbHNlIE5vbmUsCiAgICAgICAgICAgICAgICAgICAgICAgICJhbGxfY2hlY2tzX29rIjogYWxsKGNbIm9rIl0gZm9yIGMgaW4gY2hlY2tzKX0pCiAgICBoaXN0b3J5ID0geyJldmVudHMiOiBbXX0KICAgIGlmIEhJU1RPUlkuZXhpc3RzKCk6CiAgICAgICAgdHJ5OgogICAgICAgICAgICBoaXN0b3J5ID0ganNvbi5sb2FkcyhISVNUT1JZLnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSkKICAgICAgICBleGNlcHQgKE9TRXJyb3IsIGpzb24uSlNPTkRlY29kZUVycm9yKToKICAgICAgICAgICAgaGlzdG9yeSA9IHsiZXZlbnRzIjogW119CiAgICBldmVudHMgPSBsaXN0KGhpc3RvcnkuZ2V0KCJldmVudHMiLCBbXSkpCiAgICBmb3IgcmVzdWx0IGluIHJlc3VsdHM6CiAgICAgICAgc291cmNlID0gbmV4dCgoaXRlbSBmb3IgaXRlbSBpbiBzb3VyY2VzIGlmIGl0ZW1bImlkIl0gPT0gcmVzdWx0WyJpZCJdKSwge30pCiAgICAgICAgb2xkX3JlcG8gPSAob2xkX2J5X2lkLmdldChyZXN1bHRbImlkIl0pIG9yIHt9KS5nZXQoInJlcG9fbWV0YWRhdGEiKSBvciB7fQogICAgICAgIG5ld19yZXBvID0gcmVzdWx0LmdldCgicmVwb19tZXRhZGF0YSIpIG9yIHt9CiAgICAgICAgaWYgb2xkX3JlcG8uZ2V0KCJwdXNoZWRfYXQiKSBhbmQgbmV3X3JlcG8uZ2V0KCJwdXNoZWRfYXQiKSBhbmQgb2xkX3JlcG9bInB1c2hlZF9hdCJdICE9IG5ld19yZXBvWyJwdXNoZWRfYXQiXToKICAgICAgICAgICAgZXZlbnRzLmFwcGVuZCh7ImF0IjogY2hlY2tlZF9hdCwgInR5cGUiOiAicmVwb3NpdG9yeV9wdXNoIiwgInNvdXJjZV9pZCI6IHJlc3VsdFsiaWQiXSwgInNvdXJjZV9uYW1lIjogc291cmNlLmdldCgibmFtZSIpLCAicmVwb3NpdG9yeSI6IHNvdXJjZS5nZXQoInJlcG9zaXRvcnkiKSwgInN1bW1hcnkiOiAi5LiK5ri45LuT5bqT5pyA6L+R5o6o6YCB5pe26Ze05Y+R55Sf5Y+Y5YyWIiwgIm9sZCI6IHsicHVzaGVkX2F0Ijogb2xkX3JlcG8uZ2V0KCJwdXNoZWRfYXQiKX0sICJuZXciOiB7InB1c2hlZF9hdCI6IG5ld19yZXBvLmdldCgicHVzaGVkX2F0Iil9fSkKICAgICAgICBpZiBvbGRfcmVwby5nZXQoImFyY2hpdmVkIikgaXMgbm90IE5vbmUgYW5kIG5ld19yZXBvLmdldCgiYXJjaGl2ZWQiKSBpcyBub3QgTm9uZSBhbmQgb2xkX3JlcG8uZ2V0KCJhcmNoaXZlZCIpICE9IG5ld19yZXBvLmdldCgiYXJjaGl2ZWQiKToKICAgICAgICAgICAgZXZlbnRzLmFwcGVuZCh7ImF0IjogY2hlY2tlZF9hdCwgInR5cGUiOiAicmVwb3NpdG9yeV9hcmNoaXZlIiwgInNvdXJjZV9pZCI6IHJlc3VsdFsiaWQiXSwgInNvdXJjZV9uYW1lIjogc291cmNlLmdldCgibmFtZSIpLCAicmVwb3NpdG9yeSI6IHNvdXJjZS5nZXQoInJlcG9zaXRvcnkiKSwgInN1bW1hcnkiOiAiR2l0SHViIOS7k+W6k+W9kuaho+eKtuaAgeWPkeeUn+WPmOWMliIsICJvbGQiOiB7ImFyY2hpdmVkIjogb2xkX3JlcG8uZ2V0KCJhcmNoaXZlZCIpfSwgIm5ldyI6IHsiYXJjaGl2ZWQiOiBuZXdfcmVwby5nZXQoImFyY2hpdmVkIil9fSkKICAgICAgICBmb3IgY3VycmVudCBpbiByZXN1bHQuZ2V0KCJjaGVja3MiLCBbXSk6CiAgICAgICAgICAgIGlmIGN1cnJlbnQuZ2V0KCJ0eXBlIikgIT0gInN1YnNjcmlwdGlvbiI6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBvbGQgPSBwcmV2aW91cy5nZXQoKHJlc3VsdFsiaWQiXSwgY3VycmVudC5nZXQoInVybCIpKSwge30pCiAgICAgICAgICAgIG9sZF9tZXRhLCBuZXdfbWV0YSA9IG9sZC5nZXQoImVuZHBvaW50X21ldGFkYXRhIikgb3Ige30sIGN1cnJlbnQuZ2V0KCJlbmRwb2ludF9tZXRhZGF0YSIpIG9yIHt9CiAgICAgICAgICAgIGtleXMgPSAoImV0YWciLCAibGFzdF9tb2RpZmllZCIsICJjb250ZW50X2xlbmd0aCIpCiAgICAgICAgICAgIGlmIG5ld19tZXRhLmdldCgiY2hhbmdlX3N0YXRlIikgPT0gImNoYW5nZWQiOgogICAgICAgICAgICAgICAgZXZlbnRzLmFwcGVuZCh7ImF0IjogY2hlY2tlZF9hdCwgInR5cGUiOiAiZW5kcG9pbnRfaGVhZGVycyIsICJzb3VyY2VfaWQiOiByZXN1bHRbImlkIl0sICJzb3VyY2VfbmFtZSI6IHNvdXJjZS5nZXQoIm5hbWUiKSwgInJlcG9zaXRvcnkiOiBzb3VyY2UuZ2V0KCJyZXBvc2l0b3J5IiksICJ1cmwiOiBjdXJyZW50LmdldCgidXJsIiksICJzdW1tYXJ5IjogIuiuoumYheWFpeWPo+WTjeW6lOWktOWPkeeUn+WPmOWMlu+8iOWPr+iDveacieS4iua4uOabtOaWsO+8iSIsICJvbGQiOiB7azogb2xkX21ldGEuZ2V0KGspIGZvciBrIGluIGtleXN9LCAibmV3Ijoge2s6IG5ld19tZXRhLmdldChrKSBmb3IgayBpbiBrZXlzfX0pCiAgICAgICAgICAgIGlmIG9sZC5nZXQoIm9rIikgaXMgbm90IE5vbmUgYW5kIGN1cnJlbnQuZ2V0KCJvayIpIGlzIG5vdCBOb25lIGFuZCBvbGRbIm9rIl0gIT0gY3VycmVudFsib2siXToKICAgICAgICAgICAgICAgIGV2ZW50cy5hcHBlbmQoeyJhdCI6IGNoZWNrZWRfYXQsICJ0eXBlIjogImVuZHBvaW50X2F2YWlsYWJpbGl0eSIsICJzb3VyY2VfaWQiOiByZXN1bHRbImlkIl0sICJzb3VyY2VfbmFtZSI6IHNvdXJjZS5nZXQoIm5hbWUiKSwgInJlcG9zaXRvcnkiOiBzb3VyY2UuZ2V0KCJyZXBvc2l0b3J5IiksICJ1cmwiOiBjdXJyZW50LmdldCgidXJsIiksICJzdW1tYXJ5IjogIuWFpeWPoyBIVFRQIOWPr+eUqOeKtuaAgeWPkeeUn+WPmOWMliIsICJvbGQiOiB7Im9rIjogb2xkLmdldCgib2siKSwgImh0dHBfc3RhdHVzIjogb2xkLmdldCgiaHR0cF9zdGF0dXMiKX0sICJuZXciOiB7Im9rIjogY3VycmVudC5nZXQoIm9rIiksICJodHRwX3N0YXR1cyI6IGN1cnJlbnQuZ2V0KCJodHRwX3N0YXR1cyIpfX0pCiAgICBldmVudHMuc29ydChrZXk9bGFtYmRhIGl0ZW06IGl0ZW0uZ2V0KCJhdCIsICIiKSwgcmV2ZXJzZT1UcnVlKQogICAgSElTVE9SWS5wYXJlbnQubWtkaXIocGFyZW50cz1UcnVlLCBleGlzdF9vaz1UcnVlKQogICAgSElTVE9SWS53cml0ZV90ZXh0KGpzb24uZHVtcHMoeyJnZW5lcmF0ZWRfYXQiOiBjaGVja2VkX2F0LCAicmV0YWluZWRfZXZlbnRzIjogbWluKGxlbihldmVudHMpLCBISVNUT1JZX0xJTUlUKSwgIm5vdGUiOiAi5LuF6K6w5b2V5LuT5bqT57u05oqk5YWD5pWw5o2u44CB5YWl5Y+jIFVSTCDnmoQgSFRUUCDnirbmgIHlkowgSEVBRCDlk43lupTlpLTlj5jljJbvvJvkuI3kv53lrZjop4TliJnmlofku7blhoXlrrnjgIIiLCAiZXZlbnRzIjogZXZlbnRzWzpISVNUT1JZX0xJTUlUXX0sIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpICsgIlxuIiwgZW5jb2Rpbmc9InV0Zi04IikKICAgIE9VVFBVVC53cml0ZV90ZXh0KGpzb24uZHVtcHMoewogICAgICAgICJjaGVja2VkX2F0IjogY2hlY2tlZF9hdCwKICAgICAgICAibm90ZSI6ICJHaXRIdWIgcmVwb3NpdG9yeSBtZXRhZGF0YSB0cmFja3MgYXJjaGl2ZSBzdGF0ZSBhbmQgbWFpbnRlbmFuY2UgdGltZXN0YW1wcy4gQWxsIGVudHJ5IGF2YWlsYWJpbGl0eSBjaGVja3MgdXNlIEhFQUQgb25seSBhbmQgbmV2ZXIgZmFsbCBiYWNrIHRvIEdFVC4gSFRUUCBhdmFpbGFiaWxpdHkgY2hlY2tzIGRvIG5vdCB0ZXN0IHJ1bGUgY29ycmVjdG5lc3MsIHNhZmV0eSBvciBjb21wYXRpYmlsaXR5LiBmYWlsdXJlX3N0cmVhayBjb3VudHMgY29uc2VjdXRpdmUgZmFpbGVkIGNoZWNrcy4iLAogICAgICAgICJyZXN1bHRzIjogcmVzdWx0c30sIGVuc3VyZV9hc2NpaT1GYWxzZSwgaW5kZW50PTIpICsgIlxuIiwgZW5jb2Rpbmc9InV0Zi04IikKICAgIGZhaWxlZCA9IHN1bSgxIGZvciByIGluIHJlc3VsdHMgZm9yIGMgaW4gclsiY2hlY2tzIl0gaWYgbm90IGNbIm9rIl0pCiAgICBwcmludChmIkNoZWNrZWQge2xlbihzb3VyY2VzKX0gZW50cmllcywge3N1bShsZW4oclsnY2hlY2tzJ10pIGZvciByIGluIHJlc3VsdHMpfSBVUkxzLCB7ZmFpbGVkfSBmYWlsdXJlcy4iKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Check every registered entry (repository page, subscription URLs, download URLs) with HEAD only.
+Writes status/status.json and appends metadata-only change events to status/history.json.
+Never downloads or stores rule file content."""
+import json
+import os
+import re
+import time
+from datetime import datetime, timezone
+from pathlib import Path
+from urllib.error import HTTPError, URLError
+from urllib.request import Request, urlopen
+
+ROOT = Path(__file__).resolve().parents[1]
+SOURCES = ROOT / "data" / "sources.json"
+OUTPUT = ROOT / "status" / "status.json"
+HISTORY = ROOT / "status" / "history.json"
+HISTORY_LIMIT = 500
+VALID_TYPES = {"module", "subscription"}
+
+
+def load_sources():
+    sources = json.loads(SOURCES.read_text(encoding="utf-8"))
+    if not isinstance(sources, list):
+        raise ValueError("data/sources.json must be a JSON array")
+    ids = set()
+    for item in sources:
+        for field in ("id", "name", "repository", "category", "resource_type", "status", "subscription_urls", "download_urls"):
+            if field not in item:
+                raise ValueError(f"{item.get('id', '<unknown>')}: missing field {field}")
+        if item["id"] in ids:
+            raise ValueError(f"duplicate source id: {item['id']}")
+        ids.add(item["id"])
+        if item["resource_type"] not in VALID_TYPES:
+            raise ValueError(f"{item['id']}: invalid resource_type {item['resource_type']}")
+        if not item["repository"].startswith("https://github.com/"):
+            raise ValueError(f"{item['id']}: repository must be a GitHub HTTPS URL")
+        for entry in list(item["subscription_urls"]) + list(item["download_urls"]):
+            if not entry.get("url", "").startswith("https://"):
+                raise ValueError(f"{item['id']}: entry URL must use HTTPS")
+    return sources
+
+
+def check_repository_metadata(repository, previous=None):
+    match = re.match(r"^https://github\.com/([^/]+)/([^/]+)/?$", repository)
+    if not match:
+        return {"ok": False, "error": "Invalid GitHub repository URL"}
+    owner, name = match.groups()
+    headers = {"Accept": "application/vnd.github+json", "User-Agent": "AdBlock-Hub-Metadata/1.0", "X-GitHub-Api-Version": "2022-11-28"}
+    token = os.environ.get("GITHUB_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    request = Request(f"https://api.github.com/repos/{owner}/{name}", headers=headers)
+    try:
+        with urlopen(request, timeout=18) as response:
+            data = json.load(response)
+        return {"ok": True, "archived": bool(data.get("archived")), "pushed_at": data.get("pushed_at"), "updated_at": data.get("updated_at"), "created_at": data.get("created_at"), "default_branch": data.get("default_branch"), "stars": data.get("stargazers_count", 0), "forks": data.get("forks_count", 0), "open_issues": data.get("open_issues_count", 0), "checked_at": datetime.now(timezone.utc).isoformat()}
+    except HTTPError as error:
+        return {"ok": False, "http_status": error.code, "error": str(error), "previous": previous}
+    except (URLError, TimeoutError, OSError) as error:
+        return {"ok": False, "error": str(error), "previous": previous}
+
+
+def check(url):
+    """Check endpoint availability with HEAD only; never fall back to GET."""
+    request = Request(url, headers={"User-Agent": "AdBlock-Hub-LinkChecker/1.0"}, method="HEAD")
+    try:
+        with urlopen(request, timeout=18) as response:
+            return {"ok": 200 <= response.status < 400, "method": "HEAD",
+                    "http_status": response.status, "final_url": response.geturl(),
+                    "content_type": response.headers.get("Content-Type", "")}
+    except HTTPError as error:
+        return {"ok": False, "method": "HEAD", "http_status": error.code,
+                "error": str(error), "availability": "unknown" if error.code in {405, 501} else "failed"}
+    except (URLError, TimeoutError, OSError) as error:
+        return {"ok": False, "method": "HEAD", "availability": "unknown", "error": str(error)}
+
+
+def check_endpoint_metadata(url, previous=None):
+    """Read response headers only; never download or store rule content."""
+    request = Request(url, headers={"User-Agent": "AdBlock-Hub-Header-Monitor/1.0"}, method="HEAD")
+    tracked = ("etag", "last_modified", "content_length")
+    try:
+        with urlopen(request, timeout=18) as response:
+            current = {"ok": True, "http_status": response.status,
+                       "etag": response.headers.get("ETag"),
+                       "last_modified": response.headers.get("Last-Modified"),
+                       "content_length": response.headers.get("Content-Length"),
+                       "checked_at": datetime.now(timezone.utc).isoformat()}
+    except HTTPError as error:
+        headers = error.headers or {}
+        current = {"ok": False, "http_status": error.code,
+                   "etag": headers.get("ETag"), "last_modified": headers.get("Last-Modified"),
+                   "content_length": headers.get("Content-Length"), "error": str(error),
+                   "checked_at": datetime.now(timezone.utc).isoformat()}
+    except (URLError, TimeoutError, OSError) as error:
+        return {"ok": False, "available": False, "change_state": "unavailable",
+                "error": str(error), "checked_at": datetime.now(timezone.utc).isoformat()}
+    if not any(current.get(key) for key in tracked):
+        current.update({"available": False, "changed": None, "change_state": "unavailable"})
+    elif not previous or not any(previous.get(key) for key in tracked):
+        current.update({"available": True, "changed": None, "change_state": "baseline"})
+    elif any(current.get(key) and previous.get(key) and current[key] != previous[key] for key in tracked):
+        current.update({"available": True, "changed": True, "change_state": "changed"})
+    else:
+        current.update({"available": True, "changed": False, "change_state": "unchanged"})
+    return current
+
+
+def main():
+    sources = load_sources()
+    previous, old_by_id = {}, {}
+    if OUTPUT.exists():
+        try:
+            old_data = json.loads(OUTPUT.read_text(encoding="utf-8"))
+            for source in old_data.get("results", []):
+                for item in source.get("checks", []):
+                    if item.get("url"):
+                        previous[(source.get("id"), item.get("url"))] = item
+            old_by_id = {x.get("id"): x for x in old_data.get("results", [])}
+        except (OSError, json.JSONDecodeError):
+            pass
+    checked_at = datetime.now(timezone.utc).isoformat()
+    results = []
+    for source in sources:
+        old_source = old_by_id.get(source["id"], {})
+        repo_metadata = check_repository_metadata(source["repository"], old_source.get("repo_metadata"))
+        time.sleep(0.15)
+        urls = [{"label": "repository", "type": "repository", "url": source["repository"]}]
+        urls += [{"label": item["label"], "type": "subscription", "url": item["url"]} for item in source["subscription_urls"]]
+        urls += [{"label": item["label"], "type": "download", "url": item["url"]} for item in source["download_urls"]]
+        checks = []
+        for item in urls:
+            current = {**item, **check(item["url"])}
+            old = previous.get((source["id"], item["url"]), {})
+            if item["type"] == "subscription":
+                current["endpoint_metadata"] = check_endpoint_metadata(item["url"], old.get("endpoint_metadata"))
+                time.sleep(0.15)
+            if current["ok"]:
+                current["failure_streak"] = 0
+                current["first_failed_at"] = None
+                current["last_success_at"] = checked_at
+            elif current.get("availability") == "unknown":
+                current["failure_streak"] = int(old.get("failure_streak", 0))
+                current["first_failed_at"] = old.get("first_failed_at")
+                current["last_success_at"] = old.get("last_success_at")
+            else:
+                current["failure_streak"] = int(old.get("failure_streak", 0)) + 1
+                current["first_failed_at"] = old.get("first_failed_at") or checked_at
+                current["last_success_at"] = old.get("last_success_at")
+            current["checked_at"] = checked_at
+            checks.append(current)
+            time.sleep(0.15)
+        entry_checks = [c for c in checks if c["type"] in {"subscription", "download"}]
+        results.append({"id": source["id"], "declared_status": source["status"],
+                        "repo_metadata": repo_metadata, "checks": checks,
+                        "repository_checks_ok": all(c["ok"] for c in checks if c["type"] == "repository"),
+                        "subscription_checks_ok": all(c["ok"] for c in entry_checks) if entry_checks else None,
+                        "all_checks_ok": all(c["ok"] for c in checks)})
+    history = {"events": []}
+    if HISTORY.exists():
+        try:
+            history = json.loads(HISTORY.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            history = {"events": []}
+    events = list(history.get("events", []))
+    for result in results:
+        source = next((item for item in sources if item["id"] == result["id"]), {})
+        old_repo = (old_by_id.get(result["id"]) or {}).get("repo_metadata") or {}
+        new_repo = result.get("repo_metadata") or {}
+        if old_repo.get("pushed_at") and new_repo.get("pushed_at") and old_repo["pushed_at"] != new_repo["pushed_at"]:
+            events.append({"at": checked_at, "type": "repository_push", "source_id": result["id"], "source_name": source.get("name"), "repository": source.get("repository"), "summary": "上游仓库最近推送时间发生变化", "old": {"pushed_at": old_repo.get("pushed_at")}, "new": {"pushed_at": new_repo.get("pushed_at")}})
+        if old_repo.get("archived") is not None and new_repo.get("archived") is not None and old_repo.get("archived") != new_repo.get("archived"):
+            events.append({"at": checked_at, "type": "repository_archive", "source_id": result["id"], "source_name": source.get("name"), "repository": source.get("repository"), "summary": "GitHub 仓库归档状态发生变化", "old": {"archived": old_repo.get("archived")}, "new": {"archived": new_repo.get("archived")}})
+        for current in result.get("checks", []):
+            if current.get("type") != "subscription":
+                continue
+            old = previous.get((result["id"], current.get("url")), {})
+            old_meta, new_meta = old.get("endpoint_metadata") or {}, current.get("endpoint_metadata") or {}
+            keys = ("etag", "last_modified", "content_length")
+            if new_meta.get("change_state") == "changed":
+                events.append({"at": checked_at, "type": "endpoint_headers", "source_id": result["id"], "source_name": source.get("name"), "repository": source.get("repository"), "url": current.get("url"), "summary": "订阅入口响应头发生变化（可能有上游更新）", "old": {k: old_meta.get(k) for k in keys}, "new": {k: new_meta.get(k) for k in keys}})
+            if old.get("ok") is not None and current.get("ok") is not None and old["ok"] != current["ok"]:
+                events.append({"at": checked_at, "type": "endpoint_availability", "source_id": result["id"], "source_name": source.get("name"), "repository": source.get("repository"), "url": current.get("url"), "summary": "入口 HTTP 可用状态发生变化", "old": {"ok": old.get("ok"), "http_status": old.get("http_status")}, "new": {"ok": current.get("ok"), "http_status": current.get("http_status")}})
+    events.sort(key=lambda item: item.get("at", ""), reverse=True)
+    HISTORY.parent.mkdir(parents=True, exist_ok=True)
+    HISTORY.write_text(json.dumps({"generated_at": checked_at, "retained_events": min(len(events), HISTORY_LIMIT), "note": "仅记录仓库维护元数据、入口 URL 的 HTTP 状态和 HEAD 响应头变化；不保存规则文件内容。", "events": events[:HISTORY_LIMIT]}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    OUTPUT.write_text(json.dumps({
+        "checked_at": checked_at,
+        "note": "GitHub repository metadata tracks archive state and maintenance timestamps. All entry availability checks use HEAD only and never fall back to GET. HTTP availability checks do not test rule correctness, safety or compatibility. failure_streak counts consecutive failed checks.",
+        "results": results}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    failed = sum(1 for r in results for c in r["checks"] if not c["ok"])
+    print(f"Checked {len(sources)} entries, {sum(len(r['checks']) for r in results)} URLs, {failed} failures.")
+
+
+if __name__ == "__main__":
+    main()

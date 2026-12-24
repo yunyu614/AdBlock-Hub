@@ -1,1 +1,58 @@
-bmFtZTogRGVwbG95IEdpdEh1YiBQYWdlcwoKb246CiAgcHVzaDoKICAgIGJyYW5jaGVzOiBbbWFpbl0KICB3b3JrZmxvd19kaXNwYXRjaDoKICB3b3JrZmxvd19ydW46CiAgICB3b3JrZmxvd3M6IFsiQ2hlY2sgZW50cnkgbGlua3MiXQogICAgdHlwZXM6IFtjb21wbGV0ZWRdCiAgICBicmFuY2hlczogW21haW5dCgpwZXJtaXNzaW9uczoKICBjb250ZW50czogcmVhZAogIHBhZ2VzOiB3cml0ZQogIGlkLXRva2VuOiB3cml0ZQoKY29uY3VycmVuY3k6CiAgZ3JvdXA6IHBhZ2VzCiAgY2FuY2VsLWluLXByb2dyZXNzOiBmYWxzZQoKam9iczoKICBkZXBsb3k6CiAgICBpZjogJHt7IGdpdGh1Yi5ldmVudF9uYW1lICE9ICd3b3JrZmxvd19ydW4nIHx8IGdpdGh1Yi5ldmVudC53b3JrZmxvd19ydW4uY29uY2x1c2lvbiA9PSAnc3VjY2VzcycgfX0KICAgIGVudmlyb25tZW50OgogICAgICBuYW1lOiBnaXRodWItcGFnZXMKICAgICAgdXJsOiAke3sgc3RlcHMuZGVwbG95bWVudC5vdXRwdXRzLnBhZ2VfdXJsIH19CiAgICBydW5zLW9uOiB1YnVudHUtbGF0ZXN0CiAgICBzdGVwczoKICAgICAgLSBuYW1lOiBDaGVja291dAogICAgICAgIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAdjQKICAgICAgLSBuYW1lOiBDb25maWd1cmUgUGFnZXMKICAgICAgICB1c2VzOiBhY3Rpb25zL2NvbmZpZ3VyZS1wYWdlc0B2NQogICAgICAgIHdpdGg6CiAgICAgICAgICBlbmFibGVtZW50OiB0cnVlCiAgICAgIC0gbmFtZTogU2V0IHVwIFB5dGhvbiBhbmQgTm9kZQogICAgICAgIHVzZXM6IGFjdGlvbnMvc2V0dXAtcHl0aG9uQHY1CiAgICAgICAgd2l0aDoKICAgICAgICAgIHB5dGhvbi12ZXJzaW9uOiAiMy4xMiIKICAgICAgLSB1c2VzOiBhY3Rpb25zL3NldHVwLW5vZGVAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgbm9kZS12ZXJzaW9uOiAiMjIiCiAgICAgIC0gbmFtZTogVmFsaWRhdGUgZGF0YSBhbmQgSmF2YVNjcmlwdCBzeW50YXgKICAgICAgICBydW46IHwKICAgICAgICAgIHB5dGhvbiBzY3JpcHRzL3ZhbGlkYXRlX2RhdGEucHkKICAgICAgICAgIGZvciBzY3JpcHQgaW4gYXNzZXRzLyouanM7IGRvIG5vZGUgLS1jaGVjayAiJHNjcmlwdCI7IGRvbmUKICAgICAgICAgIGVjaG8gIkphdmFTY3JpcHQgc3ludGF4IE9LIgogICAgICAtIG5hbWU6IEJ1aWxkIFJTUyBmZWVkCiAgICAgICAgcnVuOiBweXRob24gc2NyaXB0cy9idWlsZF9mZWVkLnB5CiAgICAgIC0gbmFtZTogVXBsb2FkIHNpdGUKICAgICAgICB1c2VzOiBhY3Rpb25zL3VwbG9hZC1wYWdlcy1hcnRpZmFjdEB2MwogICAgICAgIHdpdGg6CiAgICAgICAgICBuYW1lOiBnaXRodWItcGFnZXMtJHt7IGdpdGh1Yi5ydW5fYXR0ZW1wdCB9fQogICAgICAgICAgcGF0aDogIi4iCiAgICAgIC0gbmFtZTogRGVwbG95CiAgICAgICAgaWQ6IGRlcGxveW1lbnQKICAgICAgICB1c2VzOiBhY3Rpb25zL2RlcGxveS1wYWdlc0B2NAogICAgICAgIHdpdGg6CiAgICAgICAgICBhcnRpZmFjdF9uYW1lOiBnaXRodWItcGFnZXMtJHt7IGdpdGh1Yi5ydW5fYXR0ZW1wdCB9fQo=
+name: Deploy GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  workflow_run:
+    workflows: ["Check entry links"]
+    types: [completed]
+    branches: [main]
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: ${{ github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success' }}
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - name: Set up Python and Node
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate data and JavaScript syntax
+        run: |
+          python scripts/validate_data.py
+          for script in assets/*.js; do node --check "$script"; done
+          echo "JavaScript syntax OK"
+      - name: Build RSS feed
+        run: python scripts/build_feed.py
+      - name: Upload site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          name: github-pages-${{ github.run_attempt }}
+          path: "."
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}

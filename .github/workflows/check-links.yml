@@ -1,1 +1,44 @@
-bmFtZTogQ2hlY2sgZW50cnkgbGlua3MKCm9uOgogIHdvcmtmbG93X2Rpc3BhdGNoOgogIHB1c2g6CiAgICBicmFuY2hlczogW21haW5dCiAgICBwYXRoczoKICAgICAgLSAiZGF0YS9zb3VyY2VzLmpzb24iCiAgICAgIC0gInNjcmlwdHMvY2hlY2tfc291cmNlcy5weSIKICAgICAgLSAiLmdpdGh1Yi93b3JrZmxvd3MvY2hlY2stbGlua3MueW1sIgogIHNjaGVkdWxlOgogICAgLSBjcm9uOiAiMTcgMiAqICogKiIKCnBlcm1pc3Npb25zOgogIGNvbnRlbnRzOiB3cml0ZQoKY29uY3VycmVuY3k6CiAgZ3JvdXA6IGNoZWNrLWVudHJ5LWxpbmtzCiAgY2FuY2VsLWluLXByb2dyZXNzOiBmYWxzZQoKam9iczoKICBjaGVjazoKICAgIHJ1bnMtb246IHVidW50dS1sYXRlc3QKICAgIGVudjoKICAgICAgR0lUSFVCX1RPS0VOOiAke3sgc2VjcmV0cy5HSVRIVUJfVE9LRU4gfX0KICAgIHN0ZXBzOgogICAgICAtIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAdjQKICAgICAgLSB1c2VzOiBhY3Rpb25zL3NldHVwLXB5dGhvbkB2NQogICAgICAgIHdpdGg6CiAgICAgICAgICBweXRob24tdmVyc2lvbjogIjMueCIKICAgICAgLSBuYW1lOiBDaGVjayBsaW5rcwogICAgICAgIHJ1bjogcHl0aG9uIHNjcmlwdHMvY2hlY2tfc291cmNlcy5weQogICAgICAtIG5hbWU6IENvbW1pdCBzdGF0dXMKICAgICAgICBydW46IHwKICAgICAgICAgIGdpdCBhZGQgc3RhdHVzL3N0YXR1cy5qc29uIHN0YXR1cy9oaXN0b3J5Lmpzb24KICAgICAgICAgIGlmIGdpdCBkaWZmIC0tY2FjaGVkIC0tcXVpZXQgLS0gc3RhdHVzL3N0YXR1cy5qc29uIHN0YXR1cy9oaXN0b3J5Lmpzb247IHRoZW4KICAgICAgICAgICAgZWNobyAiTm8gc3RhdHVzIGNoYW5nZXMuIgogICAgICAgICAgICBleGl0IDAKICAgICAgICAgIGZpCiAgICAgICAgICBnaXQgY29uZmlnIHVzZXIubmFtZSAiZ2l0aHViLWFjdGlvbnNbYm90XSIKICAgICAgICAgIGdpdCBjb25maWcgdXNlci5lbWFpbCAiNDE4OTgyODIrZ2l0aHViLWFjdGlvbnNbYm90XUB1c2Vycy5ub3JlcGx5LmdpdGh1Yi5jb20iCiAgICAgICAgICBnaXQgY29tbWl0IC1tICJjaG9yZTogdXBkYXRlIGVudHJ5IGxpbmsgc3RhdHVzIgogICAgICAgICAgZ2l0IHB1bGwgLS1yZWJhc2Ugb3JpZ2luIG1haW4KICAgICAgICAgIGdpdCBwdXNoCg==
+name: Check entry links
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "data/sources.json"
+      - "scripts/check_sources.py"
+      - ".github/workflows/check-links.yml"
+  schedule:
+    - cron: "17 2 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: check-entry-links
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Check links
+        run: python scripts/check_sources.py
+      - name: Commit status
+        run: |
+          git add status/status.json status/history.json
+          if git diff --cached --quiet -- status/status.json status/history.json; then
+            echo "No status changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "chore: update entry link status"
+          git pull --rebase origin main
+          git push

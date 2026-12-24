@@ -1,1 +1,53 @@
-Y29uc3QgJD1pZD0+ZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoaWQpLGVzYz1zPT5TdHJpbmcocz8/JycpLnJlcGxhY2UoL1smPD4iJ10vZyxjPT4oeycmJzonJmFtcDsnLCc8JzonJmx0OycsJz4nOicmZ3Q7JywnIic6JyZxdW90OycsIiciOicmIzM5Oyd9W2NdKSk7CmNvbnN0IGVuYz1lbmNvZGVVUklDb21wb25lbnQ7CmxldCBzb3VyY2VzPVtdLHN0YXRlcz1bXSxmaWx0ZXI9Jyc7CmNvbnN0IEZJTFRFUlM9W1snJywn5YWo6YOoJ10sWydoZWFsdGh5Jywn5YWl5Y+j5q2j5bi4J10sWydmYWlsZWQnLCflhaXlj6PlvILluLgnXSxbJ3Vua25vd24nLCfmnKrmo4DmtYsgLyDml6DnmbvorrDlhaXlj6MnXSxbJ2FyY2hpdmVkJywn5LiK5ri45b2S5qGjJ10sWydzdGFsZScsJzE4MCDlpKnmnKrmjqjpgIEnXV07CmZ1bmN0aW9uIGNhbGMoeCl7CiAgY29uc3Qgcj1zdGF0ZXMuZmluZCh2PT52LmlkPT09eC5pZCl8fHt9LHJlcG89ci5yZXBvX21ldGFkYXRhfHx7fSxzdWJzPShyLmNoZWNrc3x8W10pLmZpbHRlcihjPT5jLnR5cGU9PT0nc3Vic2NyaXB0aW9uJyk7CiAgY29uc3QgZmFpbHM9c3Vicy5maWx0ZXIoYz0+IWMub2smJmMuYXZhaWxhYmlsaXR5IT09J3Vua25vd24nKS5sZW5ndGg7CiAgY29uc3QgdW5rbm93bnM9c3Vicy5maWx0ZXIoYz0+IWMub2smJmMuYXZhaWxhYmlsaXR5PT09J3Vua25vd24nKS5sZW5ndGg7CiAgY29uc3QgbGluZVN0YXRlPXN1YnMubGVuZ3RoPyhmYWlscz8nZmFpbGVkJzp1bmtub3ducz8ndW5rbm93bic6J2hlYWx0aHknKTondW5rbm93bic7CiAgY29uc3QgZGF5cz1yZXBvLnB1c2hlZF9hdD9NYXRoLmZsb29yKChEYXRlLm5vdygpLW5ldyBEYXRlKHJlcG8ucHVzaGVkX2F0KSkvODY0MDAwMDApOm51bGw7CiAgcmV0dXJuIHtyLHJlcG8sc3VicyxmYWlscyx1bmtub3ducyxsaW5lU3RhdGUsc3RhdGU6bGluZVN0YXRlLGRheXN9Owp9CmNvbnN0IG1hdGNoZXM9ewogICcnOigpPT50cnVlLAogIGhlYWx0aHk6bz0+by5saW5lU3RhdGU9PT0naGVhbHRoeScsCiAgZmFpbGVkOm89Pm8ubGluZVN0YXRlPT09J2ZhaWxlZCcsCiAgdW5rbm93bjpvPT5vLmxpbmVTdGF0ZT09PSd1bmtub3duJywKICBhcmNoaXZlZDpvPT5Cb29sZWFuKG8ucmVwby5hcmNoaXZlZCksCiAgc3RhbGU6bz0+by5kYXlzIT09bnVsbCYmby5kYXlzPj0xODAKfTsKZnVuY3Rpb24gcmVsKGRheXMpe2lmKGRheXM9PT1udWxsKXJldHVybiAn5pyq55+lJztpZihkYXlzPD0wKXJldHVybiAn5LuK5aSpJztpZihkYXlzPDMwKXJldHVybiBkYXlzKycg5aSp5YmNJztpZihkYXlzPDM0NSlyZXR1cm4gTWF0aC5yb3VuZChkYXlzLzMwKSsnIOS4quaciOWJjSc7cmV0dXJuIChNYXRoLnJvdW5kKGRheXMvMzYuNSkvMTApKycg5bm05YmNJ30KZnVuY3Rpb24gY2hpcChsYWJlbCxjb3VudCxhY3RpdmUsYXR0cnMpe3JldHVybiAnPGJ1dHRvbiB0eXBlPSJidXR0b24iIGNsYXNzPSJjaGlwIiBhcmlhLXByZXNzZWQ9IicrU3RyaW5nKGFjdGl2ZSkrJyInK2F0dHJzKyc+Jytlc2MobGFiZWwpKyc8c3BhbiBjbGFzcz0ibiI+Jytjb3VudCsnPC9zcGFuPjwvYnV0dG9uPid9CmZ1bmN0aW9uIHJlbmRlcigpewogIGNvbnN0IHE9JCgncScpLnZhbHVlLnRvTG93ZXJDYXNlKCkudHJpbSgpLHM9JCgnc29ydCcpLnZhbHVlOwogIGNvbnN0IHJvd3M9c291cmNlcy5tYXAoeD0+KHt4LC4uLmNhbGMoeCl9KSk7CiAgY29uc3QgbWF0Y2g9bWF0Y2hlc1tmaWx0ZXJdfHxtYXRjaGVzWycnXTsKICBjb25zdCBzaG93bj1yb3dzLmZpbHRlcihvPT4oIXF8fFtvLngubmFtZSxvLngucmVwb3NpdG9yeSxvLngubm90ZXNdLmpvaW4oJyAnKS50b0xvd2VyQ2FzZSgpLmluY2x1ZGVzKHEpKSYmbWF0Y2gobykpOwogICQoJ2ZpbHRlckNoaXBzJykuaW5uZXJIVE1MPUZJTFRFUlMubWFwKChba2V5LGxhYmVsXSk9PmNoaXAobGFiZWwscm93cy5maWx0ZXIobWF0Y2hlc1trZXldKS5sZW5ndGgsZmlsdGVyPT09a2V5LCcgZGF0YS1saW5lPSInK2tleSsnIicpKS5qb2luKCcnKTsKICBpZihzPT09J2ZhaWxlZCcpc2hvd24uc29ydCgoYSxiKT0+Yi5mYWlscy1hLmZhaWxzfHxhLngubmFtZS5sb2NhbGVDb21wYXJlKGIueC5uYW1lLCd6aC1DTicpKTsKICBlbHNlIGlmKHM9PT0nY2hlY2tlZCcpc2hvd24uc29ydCgoYSxiKT0+U3RyaW5nKGIuci5jaGVja2VkX2F0fHwnJykubG9jYWxlQ29tcGFyZShhLnIuY2hlY2tlZF9hdHx8JycpKTsKICBlbHNlIGlmKHM9PT0ncHVzaGVkJylzaG93bi5zb3J0KChhLGIpPT5TdHJpbmcoYi5yZXBvLnB1c2hlZF9hdHx8JycpLmxvY2FsZUNvbXBhcmUoYS5yZXBvLnB1c2hlZF9hdHx8JycpKTsKICBlbHNlIHNob3duLnNvcnQoKGEsYik9PmEueC5uYW1lLmxvY2FsZUNvbXBhcmUoYi54Lm5hbWUsJ3poLUNOJykpOwogICQoJ2NvdW50JykudGV4dENvbnRlbnQ9c2hvd24ubGVuZ3RoKycgLyAnK3NvdXJjZXMubGVuZ3RoKycg5Liq6aG555uuJzsKICAkKCdyb3dzJykuaW5uZXJIVE1MPXNob3duLmxlbmd0aD9zaG93bi5tYXAobz0+ewogICAgY29uc3QgYXJjaGl2ZWQ9Qm9vbGVhbihvLnJlcG8uYXJjaGl2ZWQpOwogICAgY29uc3QgbGFiZWw9by5saW5lU3RhdGU9PT0naGVhbHRoeSc/J+e6v+i3r+ato+W4uCc6by5saW5lU3RhdGU9PT0nZmFpbGVkJz8n57q/6Lev5pWF6ZqcJzon5pyq5qOA5rWLIC8g5peg5YWl5Y+j57q/6LevJzsKICAgIGNvbnN0IHRvbmU9by5saW5lU3RhdGU9PT0naGVhbHRoeSc/J29rJzpvLmxpbmVTdGF0ZT09PSdmYWlsZWQnPydiYWQnOidtdXRlZCc7CiAgICBjb25zdCBwdXNoPWFyY2hpdmVkPyc8c3BhbiBjbGFzcz0ic3RhbGUiPuS4iua4uOS7k+W6k+W3suW9kuahozwvc3Bhbj4nOm8uZGF5cz09PW51bGw/J+aOqOmAgeaXtumXtOacquefpSc6by5kYXlzPj0xODA/JzxzcGFuIGNsYXNzPSJzdGFsZSI+6LaF6L+HIDE4MCDlpKnmnKrmjqjpgIE8L3NwYW4+Jzplc2MocmVsKG8uZGF5cykpKyfmjqjpgIEnOwogICAgcmV0dXJuICc8YSBjbGFzcz0ibGlzdGluZy1yb3ciIGhyZWY9Ii4vc291cmNlLmh0bWw/aWQ9JytlbmMoby54LmlkKSsnIj48ZGl2IGNsYXNzPSJyb3ctbWFpbiI+PGI+Jytlc2Moby54Lm5hbWUpKyc8L2I+PHNwYW4gY2xhc3M9Imxpc3RpbmctbWV0YSI+Jytlc2MoKG8ueC5yZXBvc2l0b3J5fHwn5LiN5o+Q5L6b5LuT5bqT6ZO+5o6lJykucmVwbGFjZSgnaHR0cHM6Ly9naXRodWIuY29tLycsJycpKSsnIMK3ICcrZXNjKG8ueC5jYXRlZ29yeV9ncm91cHx8by54LmNhdGVnb3J5KSsnPC9zcGFuPjxzcGFuIGNsYXNzPSJsaXN0aW5nLW5vdGUiPicrby5zdWJzLmxlbmd0aCsnIOadoeWFpeWPo+e6v+i3r++8jCcrby5mYWlscysnIOadoeW8guW4uO+8jCcrby51bmtub3ducysnIOadoeacquefpSDCtyAnK3B1c2grJzwvc3Bhbj48L2Rpdj48c3BhbiBjbGFzcz0idGFnICcrdG9uZSsnIj4nK2xhYmVsKyc8L3NwYW4+PC9hPic7CiAgfSkuam9pbignJyk6JzxkaXYgY2xhc3M9ImVtcHR5Ij7msqHmnInljLnphY3nmoTpobnnm67jgII8L2Rpdj4nOwp9CiQoJ2ZpbHRlckNoaXBzJykuYWRkRXZlbnRMaXN0ZW5lcignY2xpY2snLGU9Pntjb25zdCBiPWUudGFyZ2V0LmNsb3Nlc3QoJ1tkYXRhLWxpbmVdJyk7aWYoIWIpcmV0dXJuO2ZpbHRlcj1iLmRhdGFzZXQubGluZTtyZW5kZXIoKX0pOwpbJ3EnLCdzb3J0J10uZm9yRWFjaChpZD0+JChpZCkuYWRkRXZlbnRMaXN0ZW5lcihpZD09PSdxJz8naW5wdXQnOidjaGFuZ2UnLHJlbmRlcikpOwpQcm9taXNlLmFsbChbZmV0Y2goJy4vZGF0YS9zb3VyY2VzLmpzb24nKS50aGVuKHI9PnIuanNvbigpKSxmZXRjaCgnLi9zdGF0dXMvc3RhdHVzLmpzb24nKS50aGVuKHI9PnIuanNvbigpKV0pLnRoZW4oKFthLGJdKT0+ewogIHNvdXJjZXM9YTtzdGF0ZXM9Yi5yZXN1bHRzfHxbXTsKICBjb25zdCByb3dzPWEubWFwKHg9PmNhbGMoeCkpOwogICQoJ3RvdGFsJykudGV4dENvbnRlbnQ9YS5sZW5ndGg7CiAgJCgnaGVhbHRoeScpLnRleHRDb250ZW50PXJvd3MuZmlsdGVyKHg9Pnguc3RhdGU9PT0naGVhbHRoeScpLmxlbmd0aDsKICAkKCdmYWlsZWQnKS50ZXh0Q29udGVudD1yb3dzLmZpbHRlcih4PT54LnN0YXRlPT09J2ZhaWxlZCcpLmxlbmd0aDsKICAkKCdhcmNoaXZlZCcpLnRleHRDb250ZW50PXJvd3MuZmlsdGVyKHg9PngucmVwby5hcmNoaXZlZCkubGVuZ3RoOwogICQoJ2NoZWNrZWQnKS50ZXh0Q29udGVudD0n5pWw5o2u5pu05paw5pe26Ze077yaJysoYi5jaGVja2VkX2F0P25ldyBEYXRlKGIuY2hlY2tlZF9hdCkudG9Mb2NhbGVTdHJpbmcoJ3poLUNOJyk6J+acquefpScpOwogIHJlbmRlcigpOwp9KS5jYXRjaCgoKT0+JCgncm93cycpLmlubmVySFRNTD0nPGRpdiBjbGFzcz0iZW1wdHkiPueKtuaAgeaVsOaNruWKoOi9veWksei0pe+8jOivt+eojeWQjumHjeivleOAgjwvZGl2PicpOwo=
+const $=id=>document.getElementById(id),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const enc=encodeURIComponent;
+let sources=[],states=[],filter='';
+const FILTERS=[['','全部'],['healthy','入口正常'],['failed','入口异常'],['unknown','未检测 / 无登记入口'],['archived','上游归档'],['stale','180 天未推送']];
+function calc(x){
+  const r=states.find(v=>v.id===x.id)||{},repo=r.repo_metadata||{},subs=(r.checks||[]).filter(c=>c.type==='subscription');
+  const fails=subs.filter(c=>!c.ok&&c.availability!=='unknown').length;
+  const unknowns=subs.filter(c=>!c.ok&&c.availability==='unknown').length;
+  const lineState=subs.length?(fails?'failed':unknowns?'unknown':'healthy'):'unknown';
+  const days=repo.pushed_at?Math.floor((Date.now()-new Date(repo.pushed_at))/86400000):null;
+  return {r,repo,subs,fails,unknowns,lineState,state:lineState,days};
+}
+const matches={
+  '':()=>true,
+  healthy:o=>o.lineState==='healthy',
+  failed:o=>o.lineState==='failed',
+  unknown:o=>o.lineState==='unknown',
+  archived:o=>Boolean(o.repo.archived),
+  stale:o=>o.days!==null&&o.days>=180
+};
+function rel(days){if(days===null)return '未知';if(days<=0)return '今天';if(days<30)return days+' 天前';if(days<345)return Math.round(days/30)+' 个月前';return (Math.round(days/36.5)/10)+' 年前'}
+function chip(label,count,active,attrs){return '<button type="button" class="chip" aria-pressed="'+String(active)+'"'+attrs+'>'+esc(label)+'<span class="n">'+count+'</span></button>'}
+function render(){
+  const q=$('q').value.toLowerCase().trim(),s=$('sort').value;
+  const rows=sources.map(x=>({x,...calc(x)}));
+  const match=matches[filter]||matches[''];
+  const shown=rows.filter(o=>(!q||[o.x.name,o.x.repository,o.x.notes].join(' ').toLowerCase().includes(q))&&match(o));
+  $('filterChips').innerHTML=FILTERS.map(([key,label])=>chip(label,rows.filter(matches[key]).length,filter===key,' data-line="'+key+'"')).join('');
+  if(s==='failed')shown.sort((a,b)=>b.fails-a.fails||a.x.name.localeCompare(b.x.name,'zh-CN'));
+  else if(s==='checked')shown.sort((a,b)=>String(b.r.checked_at||'').localeCompare(a.r.checked_at||''));
+  else if(s==='pushed')shown.sort((a,b)=>String(b.repo.pushed_at||'').localeCompare(a.repo.pushed_at||''));
+  else shown.sort((a,b)=>a.x.name.localeCompare(b.x.name,'zh-CN'));
+  $('count').textContent=shown.length+' / '+sources.length+' 个项目';
+  $('rows').innerHTML=shown.length?shown.map(o=>{
+    const archived=Boolean(o.repo.archived);
+    const label=o.lineState==='healthy'?'线路正常':o.lineState==='failed'?'线路故障':'未检测 / 无入口线路';
+    const tone=o.lineState==='healthy'?'ok':o.lineState==='failed'?'bad':'muted';
+    const push=archived?'<span class="stale">上游仓库已归档</span>':o.days===null?'推送时间未知':o.days>=180?'<span class="stale">超过 180 天未推送</span>':esc(rel(o.days))+'推送';
+    return '<a class="listing-row" href="./source.html?id='+enc(o.x.id)+'"><div class="row-main"><b>'+esc(o.x.name)+'</b><span class="listing-meta">'+esc((o.x.repository||'不提供仓库链接').replace('https://github.com/',''))+' · '+esc(o.x.category_group||o.x.category)+'</span><span class="listing-note">'+o.subs.length+' 条入口线路，'+o.fails+' 条异常，'+o.unknowns+' 条未知 · '+push+'</span></div><span class="tag '+tone+'">'+label+'</span></a>';
+  }).join(''):'<div class="empty">没有匹配的项目。</div>';
+}
+$('filterChips').addEventListener('click',e=>{const b=e.target.closest('[data-line]');if(!b)return;filter=b.dataset.line;render()});
+['q','sort'].forEach(id=>$(id).addEventListener(id==='q'?'input':'change',render));
+Promise.all([fetch('./data/sources.json').then(r=>r.json()),fetch('./status/status.json').then(r=>r.json())]).then(([a,b])=>{
+  sources=a;states=b.results||[];
+  const rows=a.map(x=>calc(x));
+  $('total').textContent=a.length;
+  $('healthy').textContent=rows.filter(x=>x.state==='healthy').length;
+  $('failed').textContent=rows.filter(x=>x.state==='failed').length;
+  $('archived').textContent=rows.filter(x=>x.repo.archived).length;
+  $('checked').textContent='数据更新时间：'+(b.checked_at?new Date(b.checked_at).toLocaleString('zh-CN'):'未知');
+  render();
+}).catch(()=>$('rows').innerHTML='<div class="empty">状态数据加载失败，请稍后重试。</div>');

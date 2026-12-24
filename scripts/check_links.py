@@ -1,1 +1,40 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJDaGVjayB0aGF0IGV2ZXJ5IGludGVybmFsIGhyZWYvc3JjIGluIHRoZSBIVE1MIHBhZ2VzIHBvaW50cyB0byBhIGZpbGUgdGhhdCBleGlzdHMgaW4gdGhlIHJlcG9zaXRvcnkuIiIiCmltcG9ydCBvcwppbXBvcnQgcmUKZnJvbSBwYXRobGliIGltcG9ydCBQYXRoCgpST09UID0gUGF0aChfX2ZpbGVfXykucmVzb2x2ZSgpLnBhcmVudHNbMV0KU0tJUCA9ICgiaHR0cDovLyIsICJodHRwczovLyIsICJtYWlsdG86IiwgIiMiLCAiZGF0YToiKQoKCmRlZiBtYWluKCk6CiAgICBwYWdlcyA9IHNvcnRlZChST09ULmdsb2IoIiouaHRtbCIpKQogICAgYXNzZXJ0IHBhZ2VzLCAibm8gSFRNTCBwYWdlcyBmb3VuZCIKICAgIG1pc3NpbmcgPSBbXQogICAgY291bnQgPSAwCiAgICBmb3IgcGFnZSBpbiBwYWdlczoKICAgICAgICB0ZXh0ID0gcGFnZS5yZWFkX3RleHQoZW5jb2Rpbmc9InV0Zi04IikKICAgICAgICBmb3IgdGFyZ2V0IGluIHJlLmZpbmRhbGwocicoPzpocmVmfHNyYyk9IihbXiJdKykiJywgdGV4dCk6CiAgICAgICAgICAgIGlmIHRhcmdldC5zdGFydHN3aXRoKFNLSVApOgogICAgICAgICAgICAgICAgY29udGludWUKICAgICAgICAgICAgcGF0aCA9IHRhcmdldC5zcGxpdCgiIyIsIDEpWzBdLnNwbGl0KCI/IiwgMSlbMF0KICAgICAgICAgICAgaWYgbm90IHBhdGg6CiAgICAgICAgICAgICAgICBjb250aW51ZQogICAgICAgICAgICBjb3VudCArPSAxCiAgICAgICAgICAgIHJlc29sdmVkID0gUk9PVCAvIHBhdGgubHN0cmlwKCIuLyIpCiAgICAgICAgICAgIGlmIG5vdCByZXNvbHZlZC5leGlzdHMoKToKICAgICAgICAgICAgICAgIG1pc3NpbmcuYXBwZW5kKGYie3BhZ2UubmFtZX06IHt0YXJnZXR9IikKICAgIHNjcmlwdHMgPSBsaXN0KChST09UIC8gImFzc2V0cyIpLmdsb2IoIiouanMiKSkKICAgIGZvciBzY3JpcHQgaW4gc2NyaXB0czoKICAgICAgICBmb3IgdGFyZ2V0IGluIHJlLmZpbmRhbGwociJmZXRjaFwoWydcIl1cLj8vPyhbXidcIl0rKVsnXCJdIiwgc2NyaXB0LnJlYWRfdGV4dChlbmNvZGluZz0idXRmLTgiKSk6CiAgICAgICAgICAgIGNvdW50ICs9IDEKICAgICAgICAgICAgaWYgbm90IChST09UIC8gdGFyZ2V0KS5leGlzdHMoKSBhbmQgbm90IHRhcmdldC5lbmRzd2l0aCgiZmVlZC54bWwiKToKICAgICAgICAgICAgICAgIG1pc3NpbmcuYXBwZW5kKGYie3NjcmlwdC5uYW1lfTogZmV0Y2gge3RhcmdldH0iKQogICAgaWYgbWlzc2luZzoKICAgICAgICByYWlzZSBTeXN0ZW1FeGl0KCJNaXNzaW5nIGludGVybmFsIHRhcmdldHM6XG4iICsgIlxuIi5qb2luKG1pc3NpbmcpKQogICAgcHJpbnQoZiJJbnRlcm5hbCBsaW5rcyBPSzoge2NvdW50fSByZWZlcmVuY2VzIGFjcm9zcyB7bGVuKHBhZ2VzKX0gcGFnZXMgYW5kIHtsZW4oc2NyaXB0cyl9IHNjcmlwdHMiKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+#!/usr/bin/env python3
+"""Check that every internal href/src in the HTML pages points to a file that exists in the repository."""
+import os
+import re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+SKIP = ("http://", "https://", "mailto:", "#", "data:")
+
+
+def main():
+    pages = sorted(ROOT.glob("*.html"))
+    assert pages, "no HTML pages found"
+    missing = []
+    count = 0
+    for page in pages:
+        text = page.read_text(encoding="utf-8")
+        for target in re.findall(r'(?:href|src)="([^"]+)"', text):
+            if target.startswith(SKIP):
+                continue
+            path = target.split("#", 1)[0].split("?", 1)[0]
+            if not path:
+                continue
+            count += 1
+            resolved = ROOT / path.lstrip("./")
+            if not resolved.exists():
+                missing.append(f"{page.name}: {target}")
+    scripts = list((ROOT / "assets").glob("*.js"))
+    for script in scripts:
+        for target in re.findall(r"fetch\(['\"]\.?/?([^'\"]+)['\"]", script.read_text(encoding="utf-8")):
+            count += 1
+            if not (ROOT / target).exists() and not target.endswith("feed.xml"):
+                missing.append(f"{script.name}: fetch {target}")
+    if missing:
+        raise SystemExit("Missing internal targets:\n" + "\n".join(missing))
+    print(f"Internal links OK: {count} references across {len(pages)} pages and {len(scripts)} scripts")
+
+
+if __name__ == "__main__":
+    main()

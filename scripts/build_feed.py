@@ -1,1 +1,41 @@
-IyEvdXNyL2Jpbi9lbnYgcHl0aG9uMwoiIiJCdWlsZCBhIHNtYWxsIFJTUyBmZWVkIGZyb20gcHVibGljIG1haW50ZW5hbmNlIG1ldGFkYXRhIG9ubHkuIiIiCmltcG9ydCBoYXNobGliCmltcG9ydCBqc29uCmltcG9ydCB4bWwuZXRyZWUuRWxlbWVudFRyZWUgYXMgRVQKZnJvbSBkYXRldGltZSBpbXBvcnQgZGF0ZXRpbWUsIHRpbWV6b25lCmZyb20gcGF0aGxpYiBpbXBvcnQgUGF0aApmcm9tIGVtYWlsLnV0aWxzIGltcG9ydCBmb3JtYXRfZGF0ZXRpbWUKClJPT1QgPSBQYXRoKF9fZmlsZV9fKS5yZXNvbHZlKCkucGFyZW50c1sxXQpISVNUT1JZID0gUk9PVCAvICJzdGF0dXMiIC8gImhpc3RvcnkuanNvbiIKT1VUUFVUID0gUk9PVCAvICJmZWVkLnhtbCIKQkFTRSA9ICJodHRwczovL3l1bnl1NjE0LmdpdGh1Yi5pby9BZEJsb2NrLUh1Yi8iCgoKZGVmIG1haW4oKToKICAgIGRhdGEgPSBqc29uLmxvYWRzKEhJU1RPUlkucmVhZF90ZXh0KGVuY29kaW5nPSJ1dGYtOCIpKSBpZiBISVNUT1JZLmV4aXN0cygpIGVsc2Uge30KICAgIGV2ZW50cyA9IGRhdGEuZ2V0KCJldmVudHMiLCBbXSlbOjUwXQogICAgcnNzID0gRVQuRWxlbWVudCgicnNzIiwgdmVyc2lvbj0iMi4wIikKICAgIGNoYW5uZWwgPSBFVC5TdWJFbGVtZW50KHJzcywgImNoYW5uZWwiKQogICAgRVQuU3ViRWxlbWVudChjaGFubmVsLCAidGl0bGUiKS50ZXh0ID0gIkFkQmxvY2sgSHViIMK3IOe7tOaKpOWKqOaAgSIKICAgIEVULlN1YkVsZW1lbnQoY2hhbm5lbCwgImxpbmsiKS50ZXh0ID0gQkFTRQogICAgRVQuU3ViRWxlbWVudChjaGFubmVsLCAiZGVzY3JpcHRpb24iKS50ZXh0ID0gIuS7heWMheWQq+WFrOW8gOiuoumYhSAvIOS4i+i9veWFpeWPoyBIVFRQIOeKtuaAgeWSjOS4iua4uOS7k+W6k+WFg+aVsOaNruWPmOWMlu+8jOS4jeWMheWQq+inhOWImeaWh+S7tuWGheWuueOAgiIKICAgIEVULlN1YkVsZW1lbnQoY2hhbm5lbCwgImxhbmd1YWdlIikudGV4dCA9ICJ6aC1DTiIKICAgIEVULlN1YkVsZW1lbnQoY2hhbm5lbCwgImxhc3RCdWlsZERhdGUiKS50ZXh0ID0gZm9ybWF0X2RhdGV0aW1lKGRhdGV0aW1lLm5vdyh0aW1lem9uZS51dGMpKQogICAgZm9yIGV2ZW50IGluIGV2ZW50czoKICAgICAgICBpdGVtID0gRVQuU3ViRWxlbWVudChjaGFubmVsLCAiaXRlbSIpCiAgICAgICAgdGl0bGUgPSBmIntldmVudC5nZXQoJ3NvdXJjZV9uYW1lJykgb3IgZXZlbnQuZ2V0KCdzb3VyY2VfaWQnKSBvciAn6K6i6ZiF6aG555uuJ33vvJp7ZXZlbnQuZ2V0KCdzdW1tYXJ5Jykgb3IgZXZlbnQuZ2V0KCd0eXBlJykgb3IgJ+e7tOaKpOWPmOWMlid9IgogICAgICAgIEVULlN1YkVsZW1lbnQoaXRlbSwgInRpdGxlIikudGV4dCA9IHRpdGxlCiAgICAgICAgRVQuU3ViRWxlbWVudChpdGVtLCAibGluayIpLnRleHQgPSBCQVNFICsgImhpc3RvcnkuaHRtbCIKICAgICAgICBFVC5TdWJFbGVtZW50KGl0ZW0sICJkZXNjcmlwdGlvbiIpLnRleHQgPSBldmVudC5nZXQoInN1bW1hcnkiKSBvciAi5LiK5ri45YWs5byA5YWD5pWw5o2u5Y+R55Sf5Y+Y5YyW44CCIgogICAgICAgIEVULlN1YkVsZW1lbnQoaXRlbSwgInB1YkRhdGUiKS50ZXh0ID0gZm9ybWF0X2RhdGV0aW1lKGRhdGV0aW1lLmZyb21pc29mb3JtYXQoZXZlbnRbImF0Il0ucmVwbGFjZSgiWiIsICIrMDA6MDAiKSkpCiAgICAgICAgaWRlbnRpdHkgPSBqc29uLmR1bXBzKGV2ZW50LCBlbnN1cmVfYXNjaWk9RmFsc2UsIHNvcnRfa2V5cz1UcnVlKS5lbmNvZGUoInV0Zi04IikKICAgICAgICBFVC5TdWJFbGVtZW50KGl0ZW0sICJndWlkIiwgaXNQZXJtYUxpbms9ImZhbHNlIikudGV4dCA9IGhhc2hsaWIuc2hhMjU2KGlkZW50aXR5KS5oZXhkaWdlc3QoKQogICAgRVQuaW5kZW50KHJzcywgc3BhY2U9IiAgIikKICAgIE9VVFBVVC53cml0ZV9ieXRlcyhFVC50b3N0cmluZyhyc3MsIGVuY29kaW5nPSJ1dGYtOCIsIHhtbF9kZWNsYXJhdGlvbj1UcnVlKSkKICAgIHByaW50KGYiQnVpbHQge09VVFBVVC5uYW1lfSB3aXRoIHtsZW4oZXZlbnRzKX0gbWFpbnRlbmFuY2UgZXZlbnRzLiIpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+#!/usr/bin/env python3
+"""Build a small RSS feed from public maintenance metadata only."""
+import hashlib
+import json
+import xml.etree.ElementTree as ET
+from datetime import datetime, timezone
+from pathlib import Path
+from email.utils import format_datetime
+
+ROOT = Path(__file__).resolve().parents[1]
+HISTORY = ROOT / "status" / "history.json"
+OUTPUT = ROOT / "feed.xml"
+BASE = "https://yunyu614.github.io/AdBlock-Hub/"
+
+
+def main():
+    data = json.loads(HISTORY.read_text(encoding="utf-8")) if HISTORY.exists() else {}
+    events = data.get("events", [])[:50]
+    rss = ET.Element("rss", version="2.0")
+    channel = ET.SubElement(rss, "channel")
+    ET.SubElement(channel, "title").text = "AdBlock Hub · 维护动态"
+    ET.SubElement(channel, "link").text = BASE
+    ET.SubElement(channel, "description").text = "仅包含公开订阅 / 下载入口 HTTP 状态和上游仓库元数据变化，不包含规则文件内容。"
+    ET.SubElement(channel, "language").text = "zh-CN"
+    ET.SubElement(channel, "lastBuildDate").text = format_datetime(datetime.now(timezone.utc))
+    for event in events:
+        item = ET.SubElement(channel, "item")
+        title = f"{event.get('source_name') or event.get('source_id') or '订阅项目'}：{event.get('summary') or event.get('type') or '维护变化'}"
+        ET.SubElement(item, "title").text = title
+        ET.SubElement(item, "link").text = BASE + "history.html"
+        ET.SubElement(item, "description").text = event.get("summary") or "上游公开元数据发生变化。"
+        ET.SubElement(item, "pubDate").text = format_datetime(datetime.fromisoformat(event["at"].replace("Z", "+00:00")))
+        identity = json.dumps(event, ensure_ascii=False, sort_keys=True).encode("utf-8")
+        ET.SubElement(item, "guid", isPermaLink="false").text = hashlib.sha256(identity).hexdigest()
+    ET.indent(rss, space="  ")
+    OUTPUT.write_bytes(ET.tostring(rss, encoding="utf-8", xml_declaration=True))
+    print(f"Built {OUTPUT.name} with {len(events)} maintenance events.")
+
+
+if __name__ == "__main__":
+    main()

@@ -1,1 +1,177 @@
-ewogICJjYW5kaWRhdGVzIjogWwogICAgewogICAgICAiZnVsbF9uYW1lIjogImd1YW5kYXNoZW5nL1RoZUJlc3RBZHJ1bGVzIiwKICAgICAgInJlcG9zaXRvcnkiOiAiaHR0cHM6Ly9naXRodWIuY29tL2d1YW5kYXNoZW5nL1RoZUJlc3RBZHJ1bGVzIiwKICAgICAgImRlc2NyaXB0aW9uIjogIuinhOWImeiuoumYhSIsCiAgICAgICJzdGFycyI6IDYyLAogICAgICAicHVzaGVkX2F0IjogbnVsbCwKICAgICAgImF1ZGl0X2RlY2lzaW9uIjogImV4Y2x1ZGUiLAogICAgICAiYXVkaXRfbGFiZWwiOiAi5pyq6YCa6L+H6aqM6K+BIiwKICAgICAgImF1ZGl0X3JlYXNvbiI6ICJSRUFETUUg57uZ5Ye655qEIGFsbC50eHQg5a6e5rWL6L+U5ZueIEhUVFAgNDA077yM5LiU5LuT5bqT6IeqIDIwMjQtMDcg6LW35peg5o6o6YCB77yM5pyq5om+5Yiw5Y+v6aqM6K+B55qE6KeE5YiZ5YWl5Y+j44CCIiwKICAgICAgImF1ZGl0X2NoZWNrZWRfYXQiOiAiMjAyNi0xMi0yNCIsCiAgICAgICJkaXNjb3Zlcnlfc291cmNlcyI6IFsKICAgICAgICAi5Lq65bel6aqM6K+BIgogICAgICBdCiAgICB9LAogICAgewogICAgICAiZnVsbF9uYW1lIjogIkRhbmRlbGlvblNwcm91dC9hZGZpbHQiLAogICAgICAicmVwb3NpdG9yeSI6ICJodHRwczovL2dpdGh1Yi5jb20vRGFuZGVsaW9uU3Byb3V0L2FkZmlsdCIsCiAgICAgICJkZXNjcmlwdGlvbiI6ICLop4TliJnorqLpmIUiLAogICAgICAic3RhcnMiOiAyMzQ1LAogICAgICAicHVzaGVkX2F0IjogbnVsbCwKICAgICAgImF1ZGl0X2RlY2lzaW9uIjogImV4Y2x1ZGUiLAogICAgICAiYXVkaXRfbGFiZWwiOiAi5pyq6YCa6L+H6aqM6K+BIiwKICAgICAgImF1ZGl0X3JlYXNvbiI6ICLop4TliJnmlofku7bmjInkuLvpopjliIbmlaPkuJTlhaXlj6PovoPlpJrvvIzmnKzova7mnKrpgJDkuKrpqozor4HvvIzmmoLkuI3mj5DkvpvorqLpmIXlhaXlj6PjgIIiLAogICAgICAiYXVkaXRfY2hlY2tlZF9hdCI6ICIyMDI2LTEyLTI0IiwKICAgICAgImRpc2NvdmVyeV9zb3VyY2VzIjogWwogICAgICAgICLkurrlt6Xpqozor4EiCiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJmdWxsX25hbWUiOiAiRTdLTWJiL0FELWhvc3RzIiwKICAgICAgInJlcG9zaXRvcnkiOiAiaHR0cHM6Ly9naXRodWIuY29tL0U3S01iYi9BRC1ob3N0cyIsCiAgICAgICJkZXNjcmlwdGlvbiI6ICLop4TliJnorqLpmIUiLAogICAgICAic3RhcnMiOiA2NzMsCiAgICAgICJwdXNoZWRfYXQiOiBudWxsLAogICAgICAiYXVkaXRfZGVjaXNpb24iOiAiZXhjbHVkZSIsCiAgICAgICJhdWRpdF9sYWJlbCI6ICLmnKrpgJrov4fpqozor4EiLAogICAgICAiYXVkaXRfcmVhc29uIjogIlJFQURNRSDmjIflkJHnmoQgaG9zdHMg5Zyw5Z2A5a6e5rWL6L+U5ZueIEhUVFAgNDA077yM5LuT5bqT6IeqIDIwMjItMDEg6LW35peg5o6o6YCB44CCIiwKICAgICAgImF1ZGl0X2NoZWNrZWRfYXQiOiAiMjAyNi0xMi0yNCIsCiAgICAgICJkaXNjb3Zlcnlfc291cmNlcyI6IFsKICAgICAgICAi5Lq65bel6aqM6K+BIgogICAgICBdCiAgICB9LAogICAgewogICAgICAiZnVsbF9uYW1lIjogIm5lb0ZlbGh6L25lb2hvc3RzIiwKICAgICAgInJlcG9zaXRvcnkiOiAiaHR0cHM6Ly9naXRodWIuY29tL25lb0ZlbGh6L25lb2hvc3RzIiwKICAgICAgImRlc2NyaXB0aW9uIjogIuinhOWImeiuoumYhSIsCiAgICAgICJzdGFycyI6IDE3NTYsCiAgICAgICJwdXNoZWRfYXQiOiBudWxsLAogICAgICAiYXVkaXRfZGVjaXNpb24iOiAiZXhjbHVkZSIsCiAgICAgICJhdWRpdF9sYWJlbCI6ICLmnKrpgJrov4fpqozor4EiLAogICAgICAiYXVkaXRfcmVhc29uIjogIuS7k+W6k+WGheacquaJvuWIsOWPr+eUqOeahCBob3N0cyDop4TliJnmlofku7bvvIzlrp7mtYvov5Tlm54gSFRUUCA0MDTvvIzku5PlupPoh6ogMjAyMS0wNiDotbfml6DmjqjpgIHjgIIiLAogICAgICAiYXVkaXRfY2hlY2tlZF9hdCI6ICIyMDI2LTEyLTI0IiwKICAgICAgImRpc2NvdmVyeV9zb3VyY2VzIjogWwogICAgICAgICLkurrlt6Xpqozor4EiCiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJmdWxsX25hbWUiOiAibGl1enEyMDAyL0FkR3VhcmRIb21lRm9yTWFnaXNrIiwKICAgICAgInJlcG9zaXRvcnkiOiAiaHR0cHM6Ly9naXRodWIuY29tL2xpdXpxMjAwMi9BZEd1YXJkSG9tZUZvck1hZ2lzayIsCiAgICAgICJkZXNjcmlwdGlvbiI6ICI0MDQiLAogICAgICAic3RhcnMiOiBudWxsLAogICAgICAicHVzaGVkX2F0IjogbnVsbCwKICAgICAgImxhbmd1YWdlIjogbnVsbCwKICAgICAgImF1ZGl0X2RlY2lzaW9uIjogImV4Y2x1ZGUiLAogICAgICAiYXVkaXRfbGFiZWwiOiAi5Zyw5Z2A5LiN5a2Y5ZyoIiwKICAgICAgImF1ZGl0X3JlYXNvbiI6ICJSRUFETUUg5Lit5byV55So55qE6K+l5Zyw5Z2A5bey5LiN5a2Y5Zyo77yISFRUUCA0MDTvvInvvIzkvZzogIXlt7LovazlkJEgQWRndWFyZC1Ib21lLUZvci1NYWdpc2stTW9k44CCIiwKICAgICAgImF1ZGl0X2NoZWNrZWRfYXQiOiAiMjAyNi0xMi0yNCIsCiAgICAgICJkaXNjb3Zlcnlfc291cmNlcyI6IFsKICAgICAgICAiR2l0SHViIOaQnOe0oiIsCiAgICAgICAgIuS4iua4uCBSRUFETUUg5byV55SoIgogICAgICBdCiAgICB9LAogICAgewogICAgICAiZnVsbF9uYW1lIjogIkFkZ3VhcmRGaWx0ZXJzL0FkR3VhcmRGaWx0ZXJzIiwKICAgICAgInJlcG9zaXRvcnkiOiAiaHR0cHM6Ly9naXRodWIuY29tL0FkZ3VhcmRGaWx0ZXJzL0FkR3VhcmRGaWx0ZXJzIiwKICAgICAgImRlc2NyaXB0aW9uIjogIjQwNCIsCiAgICAgICJzdGFycyI6IG51bGwsCiAgICAgICJwdXNoZWRfYXQiOiBudWxsLAogICAgICAibGFuZ3VhZ2UiOiBudWxsLAogICAgICAiYXVkaXRfZGVjaXNpb24iOiAiZXhjbHVkZSIsCiAgICAgICJhdWRpdF9sYWJlbCI6ICLlnLDlnYDkuI3lrZjlnKgiLAogICAgICAiYXVkaXRfcmVhc29uIjogIuS7k+W6k+WcsOWdgOS4jeWtmOWcqO+8iEhUVFAgNDA077yJ77yMQWRHdWFyZCDov4fmu6Top4TliJnlrp7pmYXnlLEgQWRndWFyZFRlYW0vRmlsdGVyc1JlZ2lzdHJ5IOe7tOaKpO+8jOacque6s+WFpeacrOi9rumqjOivgeOAgiIsCiAgICAgICJhdWRpdF9jaGVja2VkX2F0IjogIjIwMjYtMTItMjQiLAogICAgICAiZGlzY292ZXJ5X3NvdXJjZXMiOiBbCiAgICAgICAgIkdpdEh1YiDmkJzntKIiLAogICAgICAgICLkuIrmuLggUkVBRE1FIOW8leeUqCIKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImZ1bGxfbmFtZSI6ICJFYXN5TGlzdENoaW5hL2Vhc3lsaXN0Y2hpbmEiLAogICAgICAicmVwb3NpdG9yeSI6ICJodHRwczovL2dpdGh1Yi5jb20vRWFzeUxpc3RDaGluYS9lYXN5bGlzdGNoaW5hIiwKICAgICAgImRlc2NyaXB0aW9uIjogIjQwNCIsCiAgICAgICJzdGFycyI6IG51bGwsCiAgICAgICJwdXNoZWRfYXQiOiBudWxsLAogICAgICAibGFuZ3VhZ2UiOiBudWxsLAogICAgICAiYXVkaXRfZGVjaXNpb24iOiAiZXhjbHVkZSIsCiAgICAgICJhdWRpdF9sYWJlbCI6ICLlnLDlnYDkuI3lrZjlnKgiLAogICAgICAiYXVkaXRfcmVhc29uIjogIuS7k+W6k+WcsOWdgOS4jeWtmOWcqO+8iEhUVFAgNDA077yJ77ybRWFzeUxpc3QgQ2hpbmEg6YCa6L+HIGVhc3lsaXN0LWRvd25sb2Fkcy5hZGJsb2NrcGx1cy5vcmcg5YiG5Y+R77yM5bey5pS25b2V5ZyoIEVhc3lMaXN0IOadoeebruS4i+OAgiIsCiAgICAgICJhdWRpdF9jaGVja2VkX2F0IjogIjIwMjYtMTItMjQiLAogICAgICAiZGlzY292ZXJ5X3NvdXJjZXMiOiBbCiAgICAgICAgIkdpdEh1YiDmkJzntKIiLAogICAgICAgICLkuIrmuLggUkVBRE1FIOW8leeUqCIKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImZ1bGxfbmFtZSI6ICJqdWxpYW4ta2xvZGUvZG5zNjYiLAogICAgICAicmVwb3NpdG9yeSI6ICJodHRwczovL2dpdGh1Yi5jb20vanVsaWFuLWtsb2RlL2RuczY2IiwKICAgICAgImRlc2NyaXB0aW9uIjogIkROUy1iYXNlZCBIb3N0IEJsb2NrZXIgKGFuZCBsaWdodHdlaWdodCBhZCBibG9ja2VyKSBmb3IgQW5kcm9pZCIsCiAgICAgICJzdGFycyI6IDIyNDUsCiAgICAgICJwdXNoZWRfYXQiOiAiMjAyNi0wMy0wMlQyMTo0NTo0MloiLAogICAgICAibGFuZ3VhZ2UiOiAiSmF2YSIsCiAgICAgICJhdWRpdF9kZWNpc2lvbiI6ICJleGNsdWRlIiwKICAgICAgImF1ZGl0X2xhYmVsIjogIuS4iua4uOW3suW9kuahoyIsCiAgICAgICJhdWRpdF9yZWFzb24iOiAi5LiK5ri45LuT5bqT5bey5b2S5qGj77yIMjAyNi0wM++8ie+8jOS4jeWGjeaPkOS+m+S4i+i9veWFpeWPo+OAgiIsCiAgICAgICJhdWRpdF9jaGVja2VkX2F0IjogIjIwMjYtMTItMjQiLAogICAgICAiZGlzY292ZXJ5X3NvdXJjZXMiOiBbCiAgICAgICAgIkdpdEh1YiDmkJzntKIiLAogICAgICAgICLkuIrmuLggUkVBRE1FIOW8leeUqCIKICAgICAgXQogICAgfSwKICAgIHsKICAgICAgImZ1bGxfbmFtZSI6ICJDSElaSS0wNjE4L0FkR3VhcmRIb21lRm9yTWFnaXNrIiwKICAgICAgInJlcG9zaXRvcnkiOiAiaHR0cHM6Ly9naXRodWIuY29tL0NISVpJLTA2MTgvQWRHdWFyZEhvbWVGb3JNYWdpc2siLAogICAgICAiZGVzY3JpcHRpb24iOiAiQnVpbGQgQWRHdWFyZCBIb21lIEROUyBzZXJ2ZXIgYnkgTWFnaXNrLiIsCiAgICAgICJzdGFycyI6IDY1LAogICAgICAicHVzaGVkX2F0IjogIjIwMjItMDMtMDNUMDg6MTI6MjhaIiwKICAgICAgImxhbmd1YWdlIjogIlNoZWxsIiwKICAgICAgImF1ZGl0X2RlY2lzaW9uIjogImV4Y2x1ZGUiLAogICAgICAiYXVkaXRfbGFiZWwiOiAi5LiK5ri45bey5b2S5qGjIiwKICAgICAgImF1ZGl0X3JlYXNvbiI6ICLkuIrmuLjku5PlupPlt7LlvZLmoaPvvIgyMDIyLTAz77yJ77yM55Sx5YW25LuWIEFkR3VhcmQgSG9tZSDmqKHlnZflj5bku6PjgIIiLAogICAgICAiYXVkaXRfY2hlY2tlZF9hdCI6ICIyMDI2LTEyLTI0IiwKICAgICAgImRpc2NvdmVyeV9zb3VyY2VzIjogWwogICAgICAgICJHaXRIdWIg5pCc57SiIiwKICAgICAgICAi5LiK5ri4IFJFQURNRSDlvJXnlKgiCiAgICAgIF0KICAgIH0sCiAgICB7CiAgICAgICJmdWxsX25hbWUiOiAiVmVsZVNpbGEveWhvc3RzIiwKICAgICAgInJlcG9zaXRvcnkiOiAiaHR0cHM6Ly9naXRodWIuY29tL1ZlbGVTaWxhL3lob3N0cyIsCiAgICAgICJkZXNjcmlwdGlvbiI6ICLmjqXmiYtWb2tpbnPnmoTpobnnm67ml6DotKPku7vmm7TmlrDjgIJBRCBob3N0c+eIseWlvee+pO+8jOe+pOWPtzoyMDE5NzM5MDkiLAogICAgICAic3RhcnMiOiA0NTEsCiAgICAgICJwdXNoZWRfYXQiOiAiMjAyNS0wMy0wNVQwNDozODoyNFoiLAogICAgICAibGFuZ3VhZ2UiOiBudWxsLAogICAgICAiYXVkaXRfZGVjaXNpb24iOiAiZXhjbHVkZSIsCiAgICAgICJhdWRpdF9sYWJlbCI6ICLkuIrmuLjlt7LlvZLmoaMiLAogICAgICAiYXVkaXRfcmVhc29uIjogIuS4iua4uOS7k+W6k+W3suW9kuaho++8iDIwMjUtMDPvvInvvIzorrjlj6/or4HkuLogQ0MgQlktTkMtTkQgNC4w44CCIiwKICAgICAgImF1ZGl0X2NoZWNrZWRfYXQiOiAiMjAyNi0xMi0yNCIsCiAgICAgICJkaXNjb3Zlcnlfc291cmNlcyI6IFsKICAgICAgICAiR2l0SHViIOaQnOe0oiIsCiAgICAgICAgIuS4iua4uCBSRUFETUUg5byV55SoIgogICAgICBdCiAgICB9LAogICAgewogICAgICAiZnVsbF9uYW1lIjogIm5vdHJhY2tpbmcvaG9zdHMtYmxvY2tsaXN0cyIsCiAgICAgICJyZXBvc2l0b3J5IjogImh0dHBzOi8vZ2l0aHViLmNvbS9ub3RyYWNraW5nL2hvc3RzLWJsb2NrbGlzdHMiLAogICAgICAiZGVzY3JpcHRpb24iOiAiQXV0b21hdGljYWxseSB1cGRhdGVkLCBtb2RlcmF0ZWQgYW5kIG9wdGltaXplZCBsaXN0cyBmb3IgYmxvY2tpbmcgYWRzLCB0cmFja2VycywgbWFsd2FyZSBhbmQgb3RoZXIgZ2FyYmFnZSIsCiAgICAgICJzdGFycyI6IDIzMDAsCiAgICAgICJwdXNoZWRfYXQiOiAiMjAyMy0wNi0yNlQxNDoxMDo0N1oiLAogICAgICAibGFuZ3VhZ2UiOiBudWxsLAogICAgICAiYXVkaXRfZGVjaXNpb24iOiAiZXhjbHVkZSIsCiAgICAgICJhdWRpdF9sYWJlbCI6ICLkuIrmuLjlt7LlvZLmoaMiLAogICAgICAiYXVkaXRfcmVhc29uIjogIuS4iua4uOS7k+W6k+W3suW9kuaho++8iDIwMjMtMDbvvInjgIIiLAogICAgICAiYXVkaXRfY2hlY2tlZF9hdCI6ICIyMDI2LTEyLTI0IiwKICAgICAgImRpc2NvdmVyeV9zb3VyY2VzIjogWwogICAgICAgICJHaXRIdWIg5pCc57SiIiwKICAgICAgICAi5LiK5ri4IFJFQURNRSDlvJXnlKgiCiAgICAgIF0KICAgIH0KICBdLAogICJhdWRpdCI6IHsKICAgICJjaGVja2VkX2F0IjogIjIwMjYtMTItMjRUMDc6MjU6MzUuMzg4NTY4KzAwOjAwIiwKICAgICJwcm9tb3RlZF9jb3VudCI6IDQzLAogICAgIm5vdGUiOiAi6aqM6K+B6K6w5b2V77ya5bey5qOA5p+l5L2G5pyq6L+b5YWl5q2j5byP55uu5b2V55qE6aG555uu5Y+K5Y6f5Zug44CCIgogIH0KfQo=
+{
+  "candidates": [
+    {
+      "full_name": "guandasheng/TheBestAdrules",
+      "repository": "https://github.com/guandasheng/TheBestAdrules",
+      "description": "规则订阅",
+      "stars": 62,
+      "pushed_at": null,
+      "audit_decision": "exclude",
+      "audit_label": "未通过验证",
+      "audit_reason": "README 给出的 all.txt 实测返回 HTTP 404，且仓库自 2024-07 起无推送，未找到可验证的规则入口。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "人工验证"
+      ]
+    },
+    {
+      "full_name": "DandelionSprout/adfilt",
+      "repository": "https://github.com/DandelionSprout/adfilt",
+      "description": "规则订阅",
+      "stars": 2345,
+      "pushed_at": null,
+      "audit_decision": "exclude",
+      "audit_label": "未通过验证",
+      "audit_reason": "规则文件按主题分散且入口较多，本轮未逐个验证，暂不提供订阅入口。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "人工验证"
+      ]
+    },
+    {
+      "full_name": "E7KMbb/AD-hosts",
+      "repository": "https://github.com/E7KMbb/AD-hosts",
+      "description": "规则订阅",
+      "stars": 673,
+      "pushed_at": null,
+      "audit_decision": "exclude",
+      "audit_label": "未通过验证",
+      "audit_reason": "README 指向的 hosts 地址实测返回 HTTP 404，仓库自 2022-01 起无推送。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "人工验证"
+      ]
+    },
+    {
+      "full_name": "neoFelhz/neohosts",
+      "repository": "https://github.com/neoFelhz/neohosts",
+      "description": "规则订阅",
+      "stars": 1756,
+      "pushed_at": null,
+      "audit_decision": "exclude",
+      "audit_label": "未通过验证",
+      "audit_reason": "仓库内未找到可用的 hosts 规则文件，实测返回 HTTP 404，仓库自 2021-06 起无推送。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "人工验证"
+      ]
+    },
+    {
+      "full_name": "liuzq2002/AdGuardHomeForMagisk",
+      "repository": "https://github.com/liuzq2002/AdGuardHomeForMagisk",
+      "description": "404",
+      "stars": null,
+      "pushed_at": null,
+      "language": null,
+      "audit_decision": "exclude",
+      "audit_label": "地址不存在",
+      "audit_reason": "README 中引用的该地址已不存在（HTTP 404），作者已转向 Adguard-Home-For-Magisk-Mod。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "上游 README 引用"
+      ]
+    },
+    {
+      "full_name": "AdguardFilters/AdGuardFilters",
+      "repository": "https://github.com/AdguardFilters/AdGuardFilters",
+      "description": "404",
+      "stars": null,
+      "pushed_at": null,
+      "language": null,
+      "audit_decision": "exclude",
+      "audit_label": "地址不存在",
+      "audit_reason": "仓库地址不存在（HTTP 404），AdGuard 过滤规则实际由 AdguardTeam/FiltersRegistry 维护，未纳入本轮验证。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "上游 README 引用"
+      ]
+    },
+    {
+      "full_name": "EasyListChina/easylistchina",
+      "repository": "https://github.com/EasyListChina/easylistchina",
+      "description": "404",
+      "stars": null,
+      "pushed_at": null,
+      "language": null,
+      "audit_decision": "exclude",
+      "audit_label": "地址不存在",
+      "audit_reason": "仓库地址不存在（HTTP 404）；EasyList China 通过 easylist-downloads.adblockplus.org 分发，已收录在 EasyList 条目下。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "上游 README 引用"
+      ]
+    },
+    {
+      "full_name": "julian-klode/dns66",
+      "repository": "https://github.com/julian-klode/dns66",
+      "description": "DNS-based Host Blocker (and lightweight ad blocker) for Android",
+      "stars": 2245,
+      "pushed_at": "2026-03-02T21:45:42Z",
+      "language": "Java",
+      "audit_decision": "exclude",
+      "audit_label": "上游已归档",
+      "audit_reason": "上游仓库已归档（2026-03），不再提供下载入口。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "上游 README 引用"
+      ]
+    },
+    {
+      "full_name": "CHIZI-0618/AdGuardHomeForMagisk",
+      "repository": "https://github.com/CHIZI-0618/AdGuardHomeForMagisk",
+      "description": "Build AdGuard Home DNS server by Magisk.",
+      "stars": 65,
+      "pushed_at": "2022-03-03T08:12:28Z",
+      "language": "Shell",
+      "audit_decision": "exclude",
+      "audit_label": "上游已归档",
+      "audit_reason": "上游仓库已归档（2022-03），由其他 AdGuard Home 模块取代。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "上游 README 引用"
+      ]
+    },
+    {
+      "full_name": "VeleSila/yhosts",
+      "repository": "https://github.com/VeleSila/yhosts",
+      "description": "接手Vokins的项目无责任更新。AD hosts爱好群，群号:201973909",
+      "stars": 451,
+      "pushed_at": "2025-03-05T04:38:24Z",
+      "language": null,
+      "audit_decision": "exclude",
+      "audit_label": "上游已归档",
+      "audit_reason": "上游仓库已归档（2025-03），许可证为 CC BY-NC-ND 4.0。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "上游 README 引用"
+      ]
+    },
+    {
+      "full_name": "notracking/hosts-blocklists",
+      "repository": "https://github.com/notracking/hosts-blocklists",
+      "description": "Automatically updated, moderated and optimized lists for blocking ads, trackers, malware and other garbage",
+      "stars": 2300,
+      "pushed_at": "2023-06-26T14:10:47Z",
+      "language": null,
+      "audit_decision": "exclude",
+      "audit_label": "上游已归档",
+      "audit_reason": "上游仓库已归档（2023-06）。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "上游 README 引用"
+      ]
+    }
+  ],
+  "audit": {
+    "checked_at": "2026-12-24T07:25:35.388568+00:00",
+    "promoted_count": 43,
+    "note": "验证记录：已检查但未进入正式目录的项目及原因。"
+  }
+}

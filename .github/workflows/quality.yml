@@ -1,1 +1,49 @@
-bmFtZTogVmFsaWRhdGUgSHViIGRhdGEgYW5kIHNpdGUKCm9uOgogIHdvcmtmbG93X2Rpc3BhdGNoOgogIHB1bGxfcmVxdWVzdDoKICAgIGJyYW5jaGVzOiBbbWFpbl0KICBwdXNoOgogICAgYnJhbmNoZXM6IFttYWluXQogICAgcGF0aHM6CiAgICAgIC0gImRhdGEvKioiCiAgICAgIC0gInN0YXR1cy8qKiIKICAgICAgLSAic2NyaXB0cy8qKiIKICAgICAgLSAidGVzdHMvKioiCiAgICAgIC0gIiouaHRtbCIKICAgICAgLSAiYXNzZXRzLyoqIgogICAgICAtICIuZ2l0aHViL3dvcmtmbG93cy9xdWFsaXR5LnltbCIKcGVybWlzc2lvbnM6CiAgY29udGVudHM6IHJlYWQKam9iczoKICB2YWxpZGF0ZToKICAgIHJ1bnMtb246IHVidW50dS0yNC4wNAogICAgc3RlcHM6CiAgICAgIC0gdXNlczogYWN0aW9ucy9jaGVja291dEB2NAogICAgICAtIHVzZXM6IGFjdGlvbnMvc2V0dXAtcHl0aG9uQHY1CiAgICAgICAgd2l0aDoKICAgICAgICAgIHB5dGhvbi12ZXJzaW9uOiAiMy4xMiIKICAgICAgLSB1c2VzOiBhY3Rpb25zL3NldHVwLW5vZGVAdjQKICAgICAgICB3aXRoOgogICAgICAgICAgbm9kZS12ZXJzaW9uOiAiMjIiCiAgICAgIC0gbmFtZTogVmFsaWRhdGUgc291cmNlLCBzdGF0dXMgYW5kIGhpc3RvcnkgZGF0YQogICAgICAgIHJ1bjogcHl0aG9uIHNjcmlwdHMvdmFsaWRhdGVfZGF0YS5weQogICAgICAtIG5hbWU6IFJ1biB1bml0IHRlc3RzCiAgICAgICAgcnVuOiBweXRob24gLW0gdW5pdHRlc3QgZGlzY292ZXIgLXMgdGVzdHMgLXYKICAgICAgLSBuYW1lOiBCdWlsZCBhbmQgdmFsaWRhdGUgUlNTIGZlZWQKICAgICAgICBydW46IHwKICAgICAgICAgIHB5dGhvbiBzY3JpcHRzL2J1aWxkX2ZlZWQucHkKICAgICAgICAgIHB5dGhvbiAtIDw8J1BZJwogICAgICAgICAgaW1wb3J0IHhtbC5ldHJlZS5FbGVtZW50VHJlZSBhcyBFVAogICAgICAgICAgcm9vdCA9IEVULnBhcnNlKCJmZWVkLnhtbCIpLmdldHJvb3QoKQogICAgICAgICAgYXNzZXJ0IHJvb3QudGFnID09ICJyc3MiIGFuZCByb290LmZpbmQoImNoYW5uZWwiKSBpcyBub3QgTm9uZQogICAgICAgICAgcHJpbnQoIlJTUyBYTUwgT0siKQogICAgICAgICAgUFkKICAgICAgLSBuYW1lOiBDb21waWxlIFB5dGhvbiBzY3JpcHRzCiAgICAgICAgcnVuOiBweXRob24gLW0gY29tcGlsZWFsbCAtcSBzY3JpcHRzIHRlc3RzCiAgICAgIC0gbmFtZTogQ2hlY2sgSmF2YVNjcmlwdCBzeW50YXgKICAgICAgICBydW46IHwKICAgICAgICAgIGZvciBzY3JpcHQgaW4gYXNzZXRzLyouanM7IGRvIG5vZGUgLS1jaGVjayAiJHNjcmlwdCI7IGVjaG8gIk9LICRzY3JpcHQiOyBkb25lCiAgICAgIC0gbmFtZTogQ2hlY2sgaW50ZXJuYWwgbGlua3MKICAgICAgICBydW46IHB5dGhvbiBzY3JpcHRzL2NoZWNrX2xpbmtzLnB5Cg==
+name: Validate Hub data and site
+
+on:
+  workflow_dispatch:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+    paths:
+      - "data/**"
+      - "status/**"
+      - "scripts/**"
+      - "tests/**"
+      - "*.html"
+      - "assets/**"
+      - ".github/workflows/quality.yml"
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Validate source, status and history data
+        run: python scripts/validate_data.py
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Build and validate RSS feed
+        run: |
+          python scripts/build_feed.py
+          python - <<'PY'
+          import xml.etree.ElementTree as ET
+          root = ET.parse("feed.xml").getroot()
+          assert root.tag == "rss" and root.find("channel") is not None
+          print("RSS XML OK")
+          PY
+      - name: Compile Python scripts
+        run: python -m compileall -q scripts tests
+      - name: Check JavaScript syntax
+        run: |
+          for script in assets/*.js; do node --check "$script"; echo "OK $script"; done
+      - name: Check internal links
+        run: python scripts/check_links.py
