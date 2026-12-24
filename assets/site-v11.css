@@ -292,7 +292,8 @@ body:has(.workspace-topbar) .listing-row:hover{background:#f4f5f7}
 
 /* AdBlock Hub: small additions for module and subscription cards */
 .source-meta-note{font-size:12px;line-height:1.6;color:#6b6f76;margin:6px 0 0}
-.workspace-mark svg{width:100%;height:100%}
+.workspace-brand .workspace-mark{flex:0 0 32px;width:32px;height:32px;min-width:32px;max-width:32px;max-height:32px;overflow:hidden}
+.workspace-brand .workspace-mark svg{display:block;width:30px;height:30px;max-width:30px;max-height:30px;flex:none}
 
 /* AdBlock Hub: ranking layout */
 .source-item.ranked{position:relative;padding-top:26px}
