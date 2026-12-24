@@ -8,7 +8,8 @@ const enc=encodeURIComponent;
 const TYPE_FILTERS=[['','全部'],['module','Root 模块与应用'],['subscription','规则订阅']];
 const TYPE_LABEL={module:'Root 模块 / 应用',subscription:'规则订阅'};
 const ACTIVITY={active:['持续维护','ok'],low:['更新较少','warn'],stale:['已停更','bad'],unknown:['维护状态未知','']};
-const ui={q:'',type:'',group:'',sort:'stars'};
+const GROUP_ORDER=['Root 去广告模块','去广告应用与 Xposed 模块','通用去广告规则','浏览器过滤规则','代理与路由器规则','专项规则'];
+const ui={q:'',type:'',group:'',sort:'stars',hideRegional:false};
 
 const snapshot=id=>states.find(v=>v.id===id)||{};
 function canUse(x){return x.status==='listed'&&x.verification_status==='verified'&&(x.subscription_urls||[]).length+(x.download_urls||[]).length>0}
@@ -33,7 +34,7 @@ function tags(x){
   if(x.activity==='active')out.push(tag(act[0],'ok'));
   const pending=!review.license_status||review.license_status==='unknown';
   out.push(tag(pending?'许可证待核验':'许可证 '+String(review.license_label).split(/[（(]/)[0].trim(),pending?'':'ok'));
-  (x.special_badges||[]).filter(b=>!['持续维护','许可证待核验'].includes(b)).slice(0,2).forEach(b=>out.push(tag(b,b.includes('停更')?'bad':b.includes('较少')?'warn':'blue')));
+  (x.special_badges||[]).filter(b=>!['持续维护','许可证待核验'].includes(b)).slice(0,3).forEach(b=>out.push(tag(b,b.includes('停更')?'bad':b.includes('较少')?'warn':b.includes('地区')?'warn':'blue')));
   return out.join('');
 }
 function fmt(n){return n>=1000000?(n/1000000).toFixed(1)+'M':n>=10000?(n/10000).toFixed(1)+'万':String(n)}
@@ -49,7 +50,7 @@ function actions(x){
   return '<span class="copy-label">复制</span>'+urls.slice(0,4).map(u=>'<button class="btn route-btn" type="button" data-copy="'+esc(u.url)+'" title="'+esc(u.format_label)+' · 约 '+fmt(u.rule_count||0)+' 条"><i class="dot '+routeState(x,u.url)+'"></i>'+esc(u.label)+'</button>').join('')+(urls.length>4?'<span class="copy-label">等 '+urls.length+' 个</span>':'');
 }
 function metaLine(x){
-  const parts=['<span class="star-count" title="GitHub Stars">★ '+fmt(x.stars||0)+'</span>',esc((x.repository||'').replace('https://github.com/','')),esc(x.category),esc(pushText(x))];
+  const parts=['<span class="star-count" title="GitHub Stars">★ '+fmt(x.stars||0)+'</span>'+(x.region==='regional'?'<span class="tag warn" title="仅面向特定语种地区，排序权重 ×'+x.sort_weight+'">排序降权</span>':''),esc((x.repository||'').replace('https://github.com/','')),esc(x.subcategory),esc(pushText(x))];
   return parts.join(' · ');
 }
 function card(x){
@@ -72,17 +73,18 @@ function renderChips(){
   const byType=all.filter(x=>!ui.group),byGroup=all.filter(x=>!ui.type);
   $('typeChips').innerHTML=TYPE_FILTERS.map(([key,label])=>chip(label,key?byType.filter(x=>x.resource_type===key).length:byType.length,ui.type===key,' data-type="'+key+'"')).join('');
   const groups=countBy(byGroup,x=>x.category_group||x.category);
-  $('categoryChips').innerHTML=[['','全部']].concat(Object.entries(groups).sort((a,b)=>b[1]-a[1]).map(([k])=>[k,k])).map(([key,label])=>chip(label,key?groups[key]:byGroup.length,ui.group===key,' data-group="'+esc(key)+'"')).join('');
+  const ordered=GROUP_ORDER.filter(k=>groups[k]).concat(Object.keys(groups).filter(k=>!GROUP_ORDER.includes(k)));
+  $('categoryChips').innerHTML=[['','全部']].concat(ordered.map(k=>[k,k])).map(([key,label])=>chip(label,key?groups[key]:byGroup.length,ui.group===key,' data-group="'+esc(key)+'"')).join('');
 }
 function filtered(){
   const q=ui.q.trim().toLowerCase();
-  const items=all.filter(x=>(!ui.type||x.resource_type===ui.type)&&(!ui.group||(x.category_group||x.category)===ui.group)&&(!q||[x.name,x.summary,x.use_case,(x.tools||[]).join(' '),x.repository,x.category,x.review?.license_label].join(' ').toLowerCase().includes(q)));
+  const items=all.filter(x=>(!ui.hideRegional||x.region!=='regional')&&(!ui.type||x.resource_type===ui.type)&&(!ui.group||(x.category_group||x.category)===ui.group)&&(!q||[x.name,x.summary,x.use_case,(x.tools||[]).join(' '),x.subcategory,x.region_label,x.repository,x.category,x.review?.license_label].join(' ').toLowerCase().includes(q)));
   if(ui.sort==='pushed')return items.sort((a,b)=>String(b.pushed_at||'').localeCompare(String(a.pushed_at||'')));
   if(ui.sort==='name')return items.sort((a,b)=>a.name.localeCompare(b.name,'zh-CN'));
-  return items; // data is pre-sorted by Stars, then last push
+  return items; // data is pre-sorted by Stars x region weight, then last push
 }
 function render(){
-  const items=filtered(),filtering=Boolean(ui.q.trim())||Boolean(ui.type)||Boolean(ui.group);
+  const items=filtered(),filtering=Boolean(ui.q.trim())||Boolean(ui.type)||Boolean(ui.group)||ui.hideRegional;
   renderChips();
   $('resultCount').textContent=filtering?'符合条件 '+items.length+' 条':'共 '+items.length+' 个已验证项目';
   $('catalogRows').innerHTML=items.length?items.map(card).join(''):'<div class="empty">没有找到匹配项目，试试更短的关键词。</div>';
@@ -94,6 +96,7 @@ function renderTop(){
 }
 $('typeChips').addEventListener('click',e=>{const b=e.target.closest('[data-type]');if(!b)return;ui.type=b.dataset.type;render()});
 $('categoryChips').addEventListener('click',e=>{const b=e.target.closest('[data-group]');if(!b)return;ui.group=b.dataset.group;render()});
+$('hideRegional')&&$('hideRegional').addEventListener('change',e=>{ui.hideRegional=e.target.checked;render()});
 $('sort').addEventListener('change',e=>{ui.sort=e.target.value;render()});
 $('search').addEventListener('input',e=>{ui.q=e.target.value;render()});
 $('quickSearch').addEventListener('submit',e=>{e.preventDefault();render();document.getElementById('catalog').scrollIntoView({behavior:'smooth'})});

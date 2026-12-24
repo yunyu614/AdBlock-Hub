@@ -372,6 +372,21 @@
       ]
     },
     {
+      "full_name": "easylist/EasyListHebrew",
+      "repository": "https://github.com/easylist/EasyListHebrew",
+      "description": "规则订阅",
+      "stars": 89,
+      "pushed_at": "2026-12-20T16:46:35Z",
+      "audit_decision": "exclude",
+      "audit_label": "未通过验证",
+      "audit_reason": "官方下载地址实测返回 HTTP 404，未找到可直接订阅的合并入口，暂不收录。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "人工验证"
+      ]
+    },
+    {
       "full_name": "CHIZI-0618/AdGuardHomeForMagisk",
       "repository": "https://github.com/CHIZI-0618/AdGuardHomeForMagisk",
       "description": "Build AdGuard Home DNS server by Magisk.",
@@ -452,7 +467,7 @@
     }
   ],
   "audit": {
-    "checked_at": "2026-12-24T10:12:23.776578+00:00",
+    "checked_at": "2026-12-24T11:10:51.470775+00:00",
     "promoted_count": 163,
     "note": "验证记录：已检查但未进入正式目录的项目及原因。"
   }

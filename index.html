@@ -21,7 +21,7 @@
  <div class="dashboard-stat"><div class="dashboard-stat-value" id="failedCount">—</div><div class="dashboard-stat-label">入口异常</div></div>
 </section>
 <section class="dashboard-catalog top-block" id="top">
- <div class="sectionhead"><div><h2>热度前十</h2><p>按 GitHub Star 数排序，点击查看详情</p></div></div>
+ <div class="sectionhead"><div><h2>热度前十</h2><p>按 Star 数 × 地区权重排序，点击查看详情</p></div></div>
  <div id="topList" class="top-list"><div class="empty">正在加载…</div></div>
 </section>
 <section class="dashboard-catalog" id="catalog">
@@ -29,10 +29,11 @@
  <div class="catalog-filters">
   <div class="chips" id="typeChips" role="group" aria-label="按资源类型筛选"></div>
   <div class="chips" id="categoryChips" role="group" aria-label="按分类筛选"></div>
-  <label class="sort-field">排序<select class="field" id="sort"><option value="stars">综合排序（Star 优先）</option><option value="pushed">最近推送</option><option value="name">名称</option></select></label>
+  <label class="sort-field check-field" title="隐藏仅面向特定语种地区的规则"><input type="checkbox" id="hideRegional"> 隐藏特定地区规则</label>
+  <label class="sort-field">排序<select class="field" id="sort"><option value="stars">综合排序（Star × 地区权重）</option><option value="pushed">最近推送</option><option value="name">名称</option></select></label>
  </div>
  <div id="catalogRows" class="source-grid catalog-list"><div class="empty">正在加载目录…</div></div>
- <p class="catalog-footnote">默认排序：先看 GitHub Star 数，Star 相同时最近推送的在前；卡片上的 # 编号即全站名次。每个条目都经过逐项验证：模块的发布包可下载，订阅地址可访问且文件内确有规则内容。热度高不代表适合你的设备，请结合「适合」和「可用于」两项选择。</p>
+ <p class="catalog-footnote">默认排序：GitHub Star 数 × 地区权重，分数相同时最近推送的在前；卡片上的 # 编号即全站名次。国际通用和中文项目权重为 1，只面向某一语种地区的规则（如越南语、土耳其语站点）权重为 0.2，排序靠后，Star 数本身不变。每个条目都经过逐项验证：模块的发布包可下载，订阅地址可访问且文件内确有规则内容。热度高不代表适合你的设备，请结合「适合」和「可用于」两项选择。</p>
 </section>
 </main>
 <footer class="sitefoot wrap"><span>去广告资源索引 · 独立社区项目，与各上游作者无隶属关系</span><span>数据以公开仓库与作者声明为准 · <a href="./guide.html#review">收录与验证原则</a></span></footer>

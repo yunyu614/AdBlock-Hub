@@ -20,7 +20,7 @@ function render(source,status,history){
   $("name").textContent=source.name;
   $("description").textContent=[TYPE[source.resource_type]||source.resource_type,source.category,source.repository].filter(Boolean).join(" · ");
   $("badges").innerHTML='<span class="pill ok">已验证</span>'+(entryVerified?'<span class="pill ok">'+(isMod?"下载入口已验证":"订阅入口已验证")+'</span>':'')+specialBadges+(source.rank?'<span class="pill">全站第 '+esc(source.rank)+' 名</span>':'');
-  let out='<section class="panel"><h2>项目概览</h2><p>'+esc(source.summary||"")+'</p><dl class="kv">'+kv("全站名次","#"+esc(source.rank||"—")+"（GitHub ★ "+esc(Number(source.stars||0).toLocaleString())+"）")+kv("维护状态",esc((ACTIVITY[source.activity]||ACTIVITY.unknown)[0])+" · "+esc(day(source.pushed_at))+" 推送")+kv("适合",esc(source.use_case||"—"))+kv("可用于",esc((source.tools||[]).join("、")||"—"))+kv("分类",esc(source.category))+'</dl></section>';
+  let out='<section class="panel"><h2>项目概览</h2><p>'+esc(source.summary||"")+'</p><dl class="kv">'+kv("全站名次","#"+esc(source.rank||"—")+"（GitHub ★ "+esc(Number(source.stars||0).toLocaleString())+"）")+kv("维护状态",esc((ACTIVITY[source.activity]||ACTIVITY.unknown)[0])+" · "+esc(day(source.pushed_at))+" 推送")+kv("适合",esc(source.use_case||"—"))+kv("可用于",esc((source.tools||[]).join("、")||"—"))+kv("分类",esc(source.category)+(source.subcategory&&source.subcategory!==source.category?" · "+esc(source.subcategory):""))+kv("适用地区",esc(source.region_label||"—")+(source.region==="regional"?"（排序权重 ×"+esc(source.sort_weight)+"）":""))+'</dl></section>';
   // Entry panel
   out+='<section class="panel"><h2>'+(isMod?"下载入口":"订阅入口")+'</h2>';
   if(entryVerified){
@@ -51,7 +51,7 @@ function render(source,status,history){
   out+='<section class="panel"><h2>许可证与来源</h2><dl class="kv">'+kv("许可证",esc(r.license_label||"待核验"))+kv("作者传播限制",esc(authorLabels[r.author_restriction]||"待核验"))+kv("核验说明",esc(r.evidence_note||"暂无具体说明"))+'</dl><p class="links">';
   const links=[link(source.repository,"打开上游仓库"),link(source.repository+"/blob/"+encodeURIComponent(meta.default_branch||"HEAD")+"/LICENSE","查看许可证文件（如存在）")];
   out+=links.join("")+'</p></section></div>';
-  out+='<section class="panel"><h2>目录信息</h2><dl class="kv">'+kv("资源类型",esc(TYPE[source.resource_type]||source.resource_type))+kv("分类",esc(source.category))+kv("目录核验来源",esc(source.verified_from||"未记录"))+kv("目录核验日期",esc(day(source.verified_at)))+kv("目录说明",esc(source.notes||"暂无说明"));
+  out+='<section class="panel"><h2>目录信息</h2><dl class="kv">'+kv("资源类型",esc(TYPE[source.resource_type]||source.resource_type))+kv("分类",esc(source.category)+(source.subcategory&&source.subcategory!==source.category?" · "+esc(source.subcategory):""))+kv("适用地区",esc(source.region_label||"—")+(source.region==="regional"?"（排序权重 ×"+esc(source.sort_weight)+"）":""))+kv("目录核验来源",esc(source.verified_from||"未记录"))+kv("目录核验日期",esc(day(source.verified_at)))+kv("目录说明",esc(source.notes||"暂无说明"));
   if(source.verification_note)out+=kv("入口核验说明",esc(source.verification_note));
   out+='</dl></section>';
   out+='<section class="panel"><h2>入口检测与上游维护</h2><dl class="kv">';
