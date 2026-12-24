@@ -1,8 +1,179 @@
 {
-  "generated_at": "2026-12-24T07:32:28.042918+00:00",
-  "retained_events": 1,
+  "generated_at": "2026-12-24T07:45:27.453749+00:00",
+  "retained_events": 10,
   "note": "仅记录仓库维护元数据、入口 URL 的 HTTP 状态和 HEAD 响应头变化；不保存规则文件内容。",
   "events": [
+    {
+      "at": "2026-12-24T07:45:27.453749+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adrules",
+      "source_name": "AdRules",
+      "repository": "https://github.com/Cats-Team/AdRules",
+      "url": "https://adrules.top/adrules_domainset.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "W/\"b16cfbf4cf634589841f3f29dab1e18c\"",
+        "last_modified": null,
+        "content_length": null
+      },
+      "new": {
+        "etag": "\"b16cfbf4cf634589841f3f29dab1e18c\"",
+        "last_modified": null,
+        "content_length": "5294342"
+      }
+    },
+    {
+      "at": "2026-12-24T07:45:27.453749+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adrules",
+      "source_name": "AdRules",
+      "repository": "https://github.com/Cats-Team/AdRules",
+      "url": "https://adrules.top/adblock.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "W/\"350d24be8a2c843c5afa867a5cceb082\"",
+        "last_modified": null,
+        "content_length": null
+      },
+      "new": {
+        "etag": "\"350d24be8a2c843c5afa867a5cceb082\"",
+        "last_modified": null,
+        "content_length": "5387990"
+      }
+    },
+    {
+      "at": "2026-12-24T07:45:27.453749+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adrules",
+      "source_name": "AdRules",
+      "repository": "https://github.com/Cats-Team/AdRules",
+      "url": "https://adrules.top/dns.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "W/\"5ed6dc727a4dfc1718a45af713ca31c6\"",
+        "last_modified": null,
+        "content_length": null
+      },
+      "new": {
+        "etag": "\"5ed6dc727a4dfc1718a45af713ca31c6\"",
+        "last_modified": null,
+        "content_length": "5535607"
+      }
+    },
+    {
+      "at": "2026-12-24T07:45:27.453749+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adblock-acceleration",
+      "source_name": "AdBlock-Acceleration",
+      "repository": "https://github.com/Silentely/AdBlock-Acceleration",
+      "url": "https://cdn.jsdelivr.net/gh/Silentely/AdBlock-Acceleration/EasyList_China.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "W/\"785f4-a1003552a96a9fc5\"",
+        "last_modified": null,
+        "content_length": null
+      },
+      "new": {
+        "etag": "W/\"786bb-75633782fcf67f43\"",
+        "last_modified": null,
+        "content_length": "493243"
+      }
+    },
+    {
+      "at": "2026-12-24T07:45:27.453749+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adguard-sdns-filter",
+      "source_name": "AdGuard DNS filter",
+      "repository": "https://github.com/AdguardTeam/AdGuardSDNSFilter",
+      "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"6b2cb89f-4df741\"",
+        "last_modified": "Thu, 24 Dec 2026 06:15:59 GMT",
+        "content_length": "5109569"
+      },
+      "new": {
+        "etag": "\"6b2cb89e-4df741\"",
+        "last_modified": "Thu, 24 Dec 2026 06:15:58 GMT",
+        "content_length": "5109569"
+      }
+    },
+    {
+      "at": "2026-12-24T07:45:27.453749+00:00",
+      "type": "endpoint_headers",
+      "source_id": "easylist",
+      "source_name": "EasyList",
+      "repository": "https://github.com/easylist/easylist",
+      "url": "https://easylist-downloads.adblockplus.org/easylist.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"f1086263445f0e4d1415e924bb0a7b2d:1798097243.54376\"",
+        "last_modified": "Thu, 24 Dec 2026 07:22:16 GMT",
+        "content_length": "2220891"
+      },
+      "new": {
+        "etag": "\"ca84e3ee5227971734ffb16221d08f9b:1798097819.734013\"",
+        "last_modified": "Thu, 24 Dec 2026 07:32:18 GMT",
+        "content_length": "2220939"
+      }
+    },
+    {
+      "at": "2026-12-24T07:45:27.453749+00:00",
+      "type": "endpoint_headers",
+      "source_id": "easylist",
+      "source_name": "EasyList",
+      "repository": "https://github.com/easylist/easylist",
+      "url": "https://easylist-downloads.adblockplus.org/easylistchina.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"cf0d64b48a595cfc6aab24d3495a9776:1798097244.768903\"",
+        "last_modified": "Thu, 24 Dec 2026 07:22:17 GMT",
+        "content_length": "493243"
+      },
+      "new": {
+        "etag": "\"537f381316708ace871853e2bbd7b75d:1798097820.175863\"",
+        "last_modified": "Thu, 24 Dec 2026 07:32:20 GMT",
+        "content_length": "493243"
+      }
+    },
+    {
+      "at": "2026-12-24T07:45:27.453749+00:00",
+      "type": "endpoint_headers",
+      "source_id": "easylist",
+      "source_name": "EasyList",
+      "repository": "https://github.com/easylist/easylist",
+      "url": "https://easylist-downloads.adblockplus.org/easyprivacy.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"e8e3a6481b34cb895df76be7768288d7:1798097247.310031\"",
+        "last_modified": "Thu, 24 Dec 2026 07:22:16 GMT",
+        "content_length": "1458829"
+      },
+      "new": {
+        "etag": "\"8e378bf5b3a2dcd625e89436b50a0dff:1798097822.203829\"",
+        "last_modified": "Thu, 24 Dec 2026 07:32:18 GMT",
+        "content_length": "1458829"
+      }
+    },
+    {
+      "at": "2026-12-24T07:45:27.453749+00:00",
+      "type": "endpoint_headers",
+      "source_id": "shadowrocket-adblock-forever",
+      "source_name": "Shadowrocket-ADBlock-Rules-Forever",
+      "repository": "https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever",
+      "url": "https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_cnip_ad.conf",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"6b2c533a-245512\"",
+        "last_modified": "Wed, 23 Dec 2026 23:03:22 GMT",
+        "content_length": "2381074"
+      },
+      "new": {
+        "etag": "\"6b2c5338-245512\"",
+        "last_modified": "Wed, 23 Dec 2026 23:03:20 GMT",
+        "content_length": "2381074"
+      }
+    },
     {
       "at": "2026-12-24T07:32:28.042918+00:00",
       "type": "endpoint_headers",

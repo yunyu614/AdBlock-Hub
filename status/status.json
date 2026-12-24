@@ -1,26 +1,21 @@
 {
-  "checked_at": "2026-12-24T07:32:28.042918+00:00",
+  "checked_at": "2026-12-24T07:45:27.453749+00:00",
   "note": "GitHub repository metadata tracks archive state and maintenance timestamps. All entry availability checks use HEAD only and never fall back to GET. HTTP availability checks do not test rule correctness, safety or compatibility. failure_streak counts consecutive failed checks.",
   "results": [
     {
       "id": "adblock-pro",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-24T06:55:48Z",
-          "updated_at": "2026-12-23T15:57:26Z",
-          "created_at": "2026-10-13T10:03:10Z",
-          "default_branch": "main",
-          "stars": 70,
-          "forks": 0,
-          "open_issues": 3,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-24T07:43:45Z",
+        "updated_at": "2026-12-23T15:57:26Z",
+        "created_at": "2026-10-13T10:03:10Z",
+        "default_branch": "main",
+        "stars": 70,
+        "forks": 2,
+        "open_issues": 3,
+        "checked_at": "2026-12-24T07:45:27.916659+00:00"
       },
       "checks": [
         {
@@ -34,8 +29,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "AdBlock-Pro-v0.15.5-arm64.zip",
@@ -44,12 +39,12 @@
           "ok": true,
           "method": "HEAD",
           "http_status": 200,
-          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1416817129/61ab17ac-a7c2-4f8f-b34c-f9abbad90fea?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A31%3A36Z&rscd=attachment%3B+filename%3DAdBlock-Pro-v0.15.5-arm64.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A30%3A48Z&ske=2026-12-24T08%3A31%3A36Z&sks=b&skv=2018-11-09&sig=T78PvcOBaCiWmihuHz9zjnotxKA%2BUWLI6OecuLKR7C4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5OTM1MywibmJmIjoxNzk4MDk3NTUzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qTtjc7gb6TnHYe2NOVKegvxwZSzSUeUdhRbGIErx784&response-content-disposition=attachment%3B%20filename%3DAdBlock-Pro-v0.15.5-arm64.zip&response-content-type=application%2Foctet-stream",
+          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1416817129/61ab17ac-a7c2-4f8f-b34c-f9abbad90fea?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A33%3A10Z&rscd=attachment%3B+filename%3DAdBlock-Pro-v0.15.5-arm64.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A32%3A34Z&ske=2026-12-24T08%3A33%3A10Z&sks=b&skv=2018-11-09&sig=X6fd9adyj4sPlf3qcltfJR2vIbfWEeTVPGl6tiZy0oY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODEwMDEyOCwibmJmIjoxNzk4MDk4MzI4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.ZLoAIxfc06mxxnuGZrMD5TEWPF_uZGwVBceIWlaKP6g&response-content-disposition=attachment%3B%20filename%3DAdBlock-Pro-v0.15.5-arm64.zip&response-content-type=application%2Foctet-stream",
           "content_type": "application/octet-stream",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -60,21 +55,16 @@
       "id": "adguard-home-magisk-mod",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-13T02:35:57Z",
-          "updated_at": "2026-12-24T04:12:21Z",
-          "created_at": "2024-11-29T12:03:59Z",
-          "default_branch": "main",
-          "stars": 1862,
-          "forks": 0,
-          "open_issues": 37,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-13T02:35:57Z",
+        "updated_at": "2026-12-24T07:13:43Z",
+        "created_at": "2024-11-29T12:03:59Z",
+        "default_branch": "main",
+        "stars": 1863,
+        "forks": 75,
+        "open_issues": 37,
+        "checked_at": "2026-12-24T07:45:29.692271+00:00"
       },
       "checks": [
         {
@@ -88,8 +78,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "AdGuard.Home.For.Android.20261213.zip",
@@ -98,12 +88,12 @@
           "ok": true,
           "method": "HEAD",
           "http_status": 200,
-          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/896030308/ee0eadb4-4ea6-4732-b781-a9167375fe3a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A29%3A44Z&rscd=attachment%3B+filename%3DAdGuard.Home.For.Android.20261213.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A28%3A59Z&ske=2026-12-24T08%3A29%3A44Z&sks=b&skv=2018-11-09&sig=H6Z4b1IaODJxmX1UEiukGXzG2IFfuIRn5CFcsF9JqG0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5Nzg1NywibmJmIjoxNzk4MDk3NTU3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.vIaPtBGUUTi94vgR93ZhyG5GkaFj4z1-rsGo4tMk-PE&response-content-disposition=attachment%3B%20filename%3DAdGuard.Home.For.Android.20261213.zip&response-content-type=application%2Foctet-stream",
+          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/896030308/ee0eadb4-4ea6-4732-b781-a9167375fe3a?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A27%3A58Z&rscd=attachment%3B+filename%3DAdGuard.Home.For.Android.20261213.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A27%3A01Z&ske=2026-12-24T08%3A27%3A58Z&sks=b&skv=2018-11-09&sig=E%2BwpjN5gKO2U0HL%2F2d%2FB%2FVFJw8pmW%2BLD11AcuEoD9T0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5ODYzMCwibmJmIjoxNzk4MDk4MzMwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KPpDFWmc_F92IScnGFtBWlCYTi6krxFZIg3xQP2kcdY&response-content-disposition=attachment%3B%20filename%3DAdGuard.Home.For.Android.20261213.zip&response-content-type=application%2Foctet-stream",
           "content_type": "application/octet-stream",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -114,21 +104,16 @@
       "id": "adguardhome-for-root",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-22T09:52:54Z",
-          "updated_at": "2026-12-24T05:49:00Z",
-          "created_at": "2023-11-22T14:48:00Z",
-          "default_branch": "main",
-          "stars": 1672,
-          "forks": 0,
-          "open_issues": 4,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-22T09:52:54Z",
+        "updated_at": "2026-12-24T05:49:00Z",
+        "created_at": "2023-11-22T14:48:00Z",
+        "default_branch": "main",
+        "stars": 1672,
+        "forks": 76,
+        "open_issues": 4,
+        "checked_at": "2026-12-24T07:45:31.220995+00:00"
       },
       "checks": [
         {
@@ -142,8 +127,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "AdGuardHomeForRoot_arm64.zip",
@@ -152,12 +137,12 @@
           "ok": true,
           "method": "HEAD",
           "http_status": 200,
-          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/722153127/39c8e055-ecec-43d3-b5e1-e95a11f4f98e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A17%3A27Z&rscd=attachment%3B+filename%3DAdGuardHomeForRoot_arm64.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A16%3A37Z&ske=2026-12-24T08%3A17%3A27Z&sks=b&skv=2018-11-09&sig=CuZb0el3br1y65P4ofIAkgHrsLxOdnAwkbVmpAwOaKY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5OTM2MCwibmJmIjoxNzk4MDk3NTYwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.OC4HOevpiL63pb-4zqmnGnJsOX3lstU7AQWq8lM1pR0&response-content-disposition=attachment%3B%20filename%3DAdGuardHomeForRoot_arm64.zip&response-content-type=application%2Foctet-stream",
+          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/722153127/39c8e055-ecec-43d3-b5e1-e95a11f4f98e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A40%3A11Z&rscd=attachment%3B+filename%3DAdGuardHomeForRoot_arm64.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A39%3A49Z&ske=2026-12-24T08%3A40%3A11Z&sks=b&skv=2018-11-09&sig=4R8zIyN04LC%2FHOJWbISEF3KOtA7AF6ipc2MUVQ7%2F0JY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODEwMDEzMiwibmJmIjoxNzk4MDk4MzMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MQojHUAipGfhH6a7CKv_4_syFknGvaJ8EX4kImwj6ik&response-content-disposition=attachment%3B%20filename%3DAdGuardHomeForRoot_arm64.zip&response-content-type=application%2Foctet-stream",
           "content_type": "application/octet-stream",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "AdGuardHomeForRoot_armv7.zip",
@@ -166,12 +151,12 @@
           "ok": true,
           "method": "HEAD",
           "http_status": 200,
-          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/722153127/3b7e0075-3626-487f-92ed-e9cf8980e612?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A32%3A23Z&rscd=attachment%3B+filename%3DAdGuardHomeForRoot_armv7.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A32%3A02Z&ske=2026-12-24T08%3A32%3A23Z&sks=b&skv=2018-11-09&sig=J48nWbWbFMMHhIzzJfd2NYknhWO%2FJHYi5fLazpNXhJE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5OTM2MSwibmJmIjoxNzk4MDk3NTYxLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.qhQGrlHaPiiZsycMbL2BOPr7cGGkSUUrpij8HNhJFRU&response-content-disposition=attachment%3B%20filename%3DAdGuardHomeForRoot_armv7.zip&response-content-type=application%2Foctet-stream",
+          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/722153127/3b7e0075-3626-487f-92ed-e9cf8980e612?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A44%3A40Z&rscd=attachment%3B+filename%3DAdGuardHomeForRoot_armv7.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A44%3A19Z&ske=2026-12-24T08%3A44%3A40Z&sks=b&skv=2018-11-09&sig=SFre9ZBn2SHSKAo5WFfDgH3qGoq0X0AeZUIFq2x%2B1yY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODEwMDEzMiwibmJmIjoxNzk4MDk4MzMyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.MQojHUAipGfhH6a7CKv_4_syFknGvaJ8EX4kImwj6ik&response-content-disposition=attachment%3B%20filename%3DAdGuardHomeForRoot_armv7.zip&response-content-type=application%2Foctet-stream",
           "content_type": "application/octet-stream",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -182,21 +167,16 @@
       "id": "adguard-home-gogogo",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-23T08:25:52Z",
-          "updated_at": "2026-12-22T18:19:20Z",
-          "created_at": "2026-10-11T04:01:53Z",
-          "default_branch": "main",
-          "stars": 42,
-          "forks": 0,
-          "open_issues": 3,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-23T08:25:52Z",
+        "updated_at": "2026-12-22T18:19:20Z",
+        "created_at": "2026-10-11T04:01:53Z",
+        "default_branch": "main",
+        "stars": 42,
+        "forks": 1,
+        "open_issues": 3,
+        "checked_at": "2026-12-24T07:45:33.120334+00:00"
       },
       "checks": [
         {
@@ -210,8 +190,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "AdGuard_Home_gogogo_20261223.2.zip",
@@ -220,12 +200,12 @@
           "ok": true,
           "method": "HEAD",
           "http_status": 200,
-          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1413906773/c22dd252-96d4-4532-98ec-23dfaaf37860?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A25%3A42Z&rscd=attachment%3B+filename%3DAdGuard_Home_gogogo_20261223.2.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A25%3A07Z&ske=2026-12-24T08%3A25%3A42Z&sks=b&skv=2018-11-09&sig=8GMvv6mETnssWuHmf0oi0nZsrwpknvJ32KcS8CWvHKk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5OTM2NSwibmJmIjoxNzk4MDk3NTY1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.wGOCVPRsj0vVtXs8ErlMMzp_xilFmugDHgHg-ghmzp4&response-content-disposition=attachment%3B%20filename%3DAdGuard_Home_gogogo_20261223.2.zip&response-content-type=application%2Foctet-stream",
+          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1413906773/c22dd252-96d4-4532-98ec-23dfaaf37860?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A28%3A51Z&rscd=attachment%3B+filename%3DAdGuard_Home_gogogo_20261223.2.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A28%3A24Z&ske=2026-12-24T08%3A28%3A51Z&sks=b&skv=2018-11-09&sig=T95duboYuuiUnmTo%2FQQCtfXcim06lm8PgnNpF%2FQTyN0%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODEwMDEzNCwibmJmIjoxNzk4MDk4MzM0LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.szOEJD9edu88saum_u6cGIcmo8QSatTqXqkpfOko66w&response-content-disposition=attachment%3B%20filename%3DAdGuard_Home_gogogo_20261223.2.zip&response-content-type=application%2Foctet-stream",
           "content_type": "application/octet-stream",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -236,21 +216,16 @@
       "id": "stevenblock",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-22T08:13:48Z",
-          "updated_at": "2026-12-22T07:42:27Z",
-          "created_at": "2024-03-20T17:27:37Z",
-          "default_branch": "main",
-          "stars": 338,
-          "forks": 0,
-          "open_issues": 0,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-22T08:13:48Z",
+        "updated_at": "2026-12-22T07:42:27Z",
+        "created_at": "2024-03-20T17:27:37Z",
+        "default_branch": "main",
+        "stars": 338,
+        "forks": 6,
+        "open_issues": 0,
+        "checked_at": "2026-12-24T07:45:34.714899+00:00"
       },
       "checks": [
         {
@@ -264,8 +239,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "StevenBlock.zip",
@@ -274,12 +249,12 @@
           "ok": true,
           "method": "HEAD",
           "http_status": 200,
-          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/775060117/a5277160-6d34-4ab7-b8a6-449e15fa5e33?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A30%3A54Z&rscd=attachment%3B+filename%3DStevenBlock.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A30%3A21Z&ske=2026-12-24T08%3A30%3A54Z&sks=b&skv=2018-11-09&sig=L%2B0fchBCyE6clMGsPxwnYjtY2M16ukLCMb%2FJQ6uqhzM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5Nzg2OSwibmJmIjoxNzk4MDk3NTY5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.u6f47GCoUc5_gdXDLvUAkr11KMcodBR4SJdpjSYdzK4&response-content-disposition=attachment%3B%20filename%3DStevenBlock.zip&response-content-type=application%2Foctet-stream",
+          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/775060117/a5277160-6d34-4ab7-b8a6-449e15fa5e33?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A39%3A23Z&rscd=attachment%3B+filename%3DStevenBlock.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A38%3A44Z&ske=2026-12-24T08%3A39%3A23Z&sks=b&skv=2018-11-09&sig=dLVB2UL2k8ibxRJC4tOP7Wy%2B%2BUafv96%2BC2Ski7RSqr4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5ODYzNSwibmJmIjoxNzk4MDk4MzM1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.KCjQVcZWuqgS5XmOoRU9-C_x7ijENl5KGqMoe47pa0c&response-content-disposition=attachment%3B%20filename%3DStevenBlock.zip&response-content-type=application%2Foctet-stream",
           "content_type": "application/octet-stream",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -290,21 +265,16 @@
       "id": "systemless-hosts-ksu",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2025-09-26T05:41:04Z",
-          "updated_at": "2026-12-21T19:55:56Z",
-          "created_at": "2023-06-30T10:31:40Z",
-          "default_branch": "main",
-          "stars": 657,
-          "forks": 0,
-          "open_issues": 9,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2025-09-26T05:41:04Z",
+        "updated_at": "2026-12-21T19:55:56Z",
+        "created_at": "2023-06-30T10:31:40Z",
+        "default_branch": "main",
+        "stars": 657,
+        "forks": 34,
+        "open_issues": 9,
+        "checked_at": "2026-12-24T07:45:36.418639+00:00"
       },
       "checks": [
         {
@@ -318,8 +288,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "systemless-hosts-KernelSU-module.zip",
@@ -328,12 +298,12 @@
           "ok": true,
           "method": "HEAD",
           "http_status": 200,
-          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/660582016/f578017d-f607-4384-b7ae-7dbc5e4d707d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A14%3A38Z&rscd=attachment%3B+filename%3Dsystemless-hosts-KernelSU-module.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A14%3A33Z&ske=2026-12-24T08%3A14%3A38Z&sks=b&skv=2018-11-09&sig=Xu9GjYfvtQ1V5lBUjRloBCiBZM3AaSCfa2MTzDOGJiQ%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5Nzg3MiwibmJmIjoxNzk4MDk3NTcyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.PTSwBkiXi_IlG-EXJHVL5YqsXTQCYpDazq9e3-EQVUk&response-content-disposition=attachment%3B%20filename%3Dsystemless-hosts-KernelSU-module.zip&response-content-type=application%2Foctet-stream",
+          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/660582016/f578017d-f607-4384-b7ae-7dbc5e4d707d?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A44%3A05Z&rscd=attachment%3B+filename%3Dsystemless-hosts-KernelSU-module.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A44%3A00Z&ske=2026-12-24T08%3A44%3A05Z&sks=b&skv=2018-11-09&sig=WF9f2VzMGFVs6yninkINNrG3zIqq5fm40FAhqyQp1iM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5ODYzNywibmJmIjoxNzk4MDk4MzM3LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ge82YYhK_s-a4Z8lzrj5-I-Jyv_K8aBk0QWpiYZBCOk&response-content-disposition=attachment%3B%20filename%3Dsystemless-hosts-KernelSU-module.zip&response-content-type=application%2Foctet-stream",
           "content_type": "application/octet-stream",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -344,21 +314,16 @@
       "id": "adaway",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-11-11T10:34:54Z",
-          "updated_at": "2026-12-24T05:27:58Z",
-          "created_at": "2012-07-15T15:34:47Z",
-          "default_branch": "master",
-          "stars": 9769,
-          "forks": 0,
-          "open_issues": 678,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-11-11T10:34:54Z",
+        "updated_at": "2026-12-24T05:27:58Z",
+        "created_at": "2012-07-15T15:34:47Z",
+        "default_branch": "master",
+        "stars": 9769,
+        "forks": 743,
+        "open_issues": 678,
+        "checked_at": "2026-12-24T07:45:37.993046+00:00"
       },
       "checks": [
         {
@@ -372,8 +337,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "AdAway-6.1.4-20241027.apk",
@@ -382,12 +347,12 @@
           "ok": true,
           "method": "HEAD",
           "http_status": 200,
-          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/5057173/aa8d38b3-e12b-4822-a70c-1d6cac60868e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A16%3A20Z&rscd=attachment%3B+filename%3DAdAway-6.1.4-20241027.apk&rsct=application%2Fvnd.android.package-archive&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A16%3A19Z&ske=2026-12-24T08%3A16%3A20Z&sks=b&skv=2018-11-09&sig=7Uugwwn%2F1nuWdMa8i8TaPVaelnr6b1nPt%2B%2FjPoXx0hk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5OTM3NSwibmJmIjoxNzk4MDk3NTc1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.WeGWZfa7Ldrx-xVqT8BPNKKpTSu7SDxwFDKrbDoD1_A&response-content-disposition=attachment%3B%20filename%3DAdAway-6.1.4-20241027.apk&response-content-type=application%2Fvnd.android.package-archive",
+          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/5057173/aa8d38b3-e12b-4822-a70c-1d6cac60868e?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A30%3A46Z&rscd=attachment%3B+filename%3DAdAway-6.1.4-20241027.apk&rsct=application%2Fvnd.android.package-archive&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A29%3A59Z&ske=2026-12-24T08%3A30%3A46Z&sks=b&skv=2018-11-09&sig=poeRu67fluirWo8ehmpwSyniYgwLjJT8X%2B1R0ZEKgH4%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODEwMDEzOCwibmJmIjoxNzk4MDk4MzM4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.BVNHFpEI0Q5lNTzMB1_Nc6gfjOSlJJso1WmV42YFqf4&response-content-disposition=attachment%3B%20filename%3DAdAway-6.1.4-20241027.apk&response-content-type=application%2Fvnd.android.package-archive",
           "content_type": "application/vnd.android.package-archive",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -398,21 +363,16 @@
       "id": "blockads",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-16T03:30:37Z",
-          "updated_at": "2026-12-16T13:23:25Z",
-          "created_at": "2021-10-14T01:41:33Z",
-          "default_branch": "main",
-          "stars": 219,
-          "forks": 0,
-          "open_issues": 2,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-16T03:30:37Z",
+        "updated_at": "2026-12-16T13:23:25Z",
+        "created_at": "2021-10-14T01:41:33Z",
+        "default_branch": "main",
+        "stars": 219,
+        "forks": 12,
+        "open_issues": 2,
+        "checked_at": "2026-12-24T07:45:39.523049+00:00"
       },
       "checks": [
         {
@@ -426,8 +386,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "BlockAds-v2.77.zip",
@@ -436,12 +396,12 @@
           "ok": true,
           "method": "HEAD",
           "http_status": 200,
-          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/416953064/697678cb-bdc6-4bd0-9dbd-12a51819567b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A27%3A45Z&rscd=attachment%3B+filename%3DBlockAds-v2.77.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A27%3A00Z&ske=2026-12-24T08%3A27%3A45Z&sks=b&skv=2018-11-09&sig=CUbR9hGkgRSnbEn1OA%2F19Au7%2BPF9q1v8jKDPc1d%2FO%2Bk%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5Nzg3OSwibmJmIjoxNzk4MDk3NTc5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.o0F4a5hZq-zi8u9tKVnDCipZCL-S1pKv3IzC21IYMes&response-content-disposition=attachment%3B%20filename%3DBlockAds-v2.77.zip&response-content-type=application%2Foctet-stream",
+          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/416953064/697678cb-bdc6-4bd0-9dbd-12a51819567b?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A20%3A59Z&rscd=attachment%3B+filename%3DBlockAds-v2.77.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A20%3A54Z&ske=2026-12-24T08%3A20%3A59Z&sks=b&skv=2018-11-09&sig=ckjCYwn6z6II5SDC8QEonovSCcdYIVb6WtY3b3bQMoA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5ODY0MCwibmJmIjoxNzk4MDk4MzQwLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.A9YeuWnXvLoNKzaC3uvRwi8JtPmjhcXsjIG-ms5lEaM&response-content-disposition=attachment%3B%20filename%3DBlockAds-v2.77.zip&response-content-type=application%2Foctet-stream",
           "content_type": "application/octet-stream",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -452,21 +412,16 @@
       "id": "re-malwack",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-04T05:17:32Z",
-          "updated_at": "2026-12-24T01:46:12Z",
-          "created_at": "2024-08-26T20:14:40Z",
-          "default_branch": "main",
-          "stars": 529,
-          "forks": 0,
-          "open_issues": 3,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-04T05:17:32Z",
+        "updated_at": "2026-12-24T01:46:12Z",
+        "created_at": "2024-08-26T20:14:40Z",
+        "default_branch": "main",
+        "stars": 529,
+        "forks": 33,
+        "open_issues": 3,
+        "checked_at": "2026-12-24T07:45:41.153364+00:00"
       },
       "checks": [
         {
@@ -480,8 +435,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "Re-Malwack_v8.2.zip",
@@ -490,12 +445,12 @@
           "ok": true,
           "method": "HEAD",
           "http_status": 200,
-          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/847929350/0416c50c-ce96-4050-b372-5011d002c8ec?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A23%3A22Z&rscd=attachment%3B+filename%3DRe-Malwack_v8.2.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A23%3A06Z&ske=2026-12-24T08%3A23%3A22Z&sks=b&skv=2018-11-09&sig=HrwTCLcndUQNVyRnBXIgCdcU6dc2xBPKXMayIuauGjE%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5Nzg4MiwibmJmIjoxNzk4MDk3NTgyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.xD2ah7B02zjGrj-M_dc84hoPfmGXBxD9Xi5c1Kx6XxU&response-content-disposition=attachment%3B%20filename%3DRe-Malwack_v8.2.zip&response-content-type=application%2Foctet-stream",
+          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/847929350/0416c50c-ce96-4050-b372-5011d002c8ec?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A40%3A02Z&rscd=attachment%3B+filename%3DRe-Malwack_v8.2.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A39%3A03Z&ske=2026-12-24T08%3A40%3A02Z&sks=b&skv=2018-11-09&sig=Sf9AXftS4ZoFjJjjJfRD%2FRoffV5dTB0VikGpL%2FYgUIM%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5ODY0MiwibmJmIjoxNzk4MDk4MzQyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4z8OolFNqYLg_tRnQ6MUyDxyZOl6722o-5r-umwJRTs&response-content-disposition=attachment%3B%20filename%3DRe-Malwack_v8.2.zip&response-content-type=application%2Foctet-stream",
           "content_type": "application/octet-stream",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -506,21 +461,16 @@
       "id": "ihateads",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-24T06:36:13Z",
-          "updated_at": "2026-12-22T16:32:34Z",
-          "created_at": "2026-11-29T15:55:03Z",
-          "default_branch": "main",
-          "stars": 15,
-          "forks": 0,
-          "open_issues": 0,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-24T07:36:36Z",
+        "updated_at": "2026-12-22T16:32:34Z",
+        "created_at": "2026-11-29T15:55:03Z",
+        "default_branch": "main",
+        "stars": 15,
+        "forks": 3,
+        "open_issues": 0,
+        "checked_at": "2026-12-24T07:45:42.685052+00:00"
       },
       "checks": [
         {
@@ -534,8 +484,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "ihateads-v1.0.140-universal.zip",
@@ -544,12 +494,12 @@
           "ok": true,
           "method": "HEAD",
           "http_status": 200,
-          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1476794745/1a4c3af1-ff9a-40c3-87b1-b241e054fe34?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A23%3A25Z&rscd=attachment%3B+filename%3Dihateads-v1.0.140-universal.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A23%3A01Z&ske=2026-12-24T08%3A23%3A25Z&sks=b&skv=2018-11-09&sig=%2FyZF3TCVA48D7ETV68wNutwy0EdC6o84nj2QpTEUNWo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5OTM4NSwibmJmIjoxNzk4MDk3NTg1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Ub3Yk2jWtlEcrWMMM5fUxezJWekZKiaB6xCrLixsQwY&response-content-disposition=attachment%3B%20filename%3Dihateads-v1.0.140-universal.zip&response-content-type=application%2Foctet-stream",
+          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1476794745/1a4c3af1-ff9a-40c3-87b1-b241e054fe34?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A25%3A15Z&rscd=attachment%3B+filename%3Dihateads-v1.0.140-universal.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A24%3A49Z&ske=2026-12-24T08%3A25%3A15Z&sks=b&skv=2018-11-09&sig=DrzvLTtPcPPvCl9kd75wJ0MnVD3OilMghl1gbfexpgA%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODEwMDE0MywibmJmIjoxNzk4MDk4MzQzLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.clG_carOXGfIMj6hS8rIi3AB4xEPCMIygNFngXmWC18&response-content-disposition=attachment%3B%20filename%3Dihateads-v1.0.140-universal.zip&response-content-type=application%2Foctet-stream",
           "content_type": "application/octet-stream",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -560,21 +510,16 @@
       "id": "anti-fraud-ads",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-09-20T19:20:25Z",
-          "updated_at": "2026-11-07T18:04:27Z",
-          "created_at": "2026-06-08T15:42:24Z",
-          "default_branch": "main",
-          "stars": 15,
-          "forks": 0,
-          "open_issues": 3,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-09-20T19:20:25Z",
+        "updated_at": "2026-11-07T18:04:27Z",
+        "created_at": "2026-06-08T15:42:24Z",
+        "default_branch": "main",
+        "stars": 15,
+        "forks": 2,
+        "open_issues": 3,
+        "checked_at": "2026-12-24T07:45:44.345899+00:00"
       },
       "checks": [
         {
@@ -588,8 +533,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "anti_fraud_ads_v260828.zip",
@@ -598,12 +543,12 @@
           "ok": true,
           "method": "HEAD",
           "http_status": 200,
-          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1263074530/42816059-f002-48e2-af08-85163cffb92c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A27%3A10Z&rscd=attachment%3B+filename%3Danti_fraud_ads_v260828.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A26%3A32Z&ske=2026-12-24T08%3A27%3A10Z&sks=b&skv=2018-11-09&sig=h06d1sA4TuyXi16AmUuH7n5DYd91q38rzZh3jeu%2FAt8%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5Nzg4OSwibmJmIjoxNzk4MDk3NTg5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.CXrSrXBaV3xDCr96IWNxJBMUUPn77yfiS1Q2dimM6W8&response-content-disposition=attachment%3B%20filename%3Danti_fraud_ads_v260828.zip&response-content-type=application%2Foctet-stream",
+          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1263074530/42816059-f002-48e2-af08-85163cffb92c?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A37%3A41Z&rscd=attachment%3B+filename%3Danti_fraud_ads_v260828.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A37%3A33Z&ske=2026-12-24T08%3A37%3A41Z&sks=b&skv=2018-11-09&sig=krzxX0ETX%2BqmrF2OHVvu35qFMDMkZof3uLuMnWsDY3o%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5ODY0NSwibmJmIjoxNzk4MDk4MzQ1LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GWRPJtmy2c53Auf2Qc2tVgnrVAcZQHBawbsFs3K7Muw&response-content-disposition=attachment%3B%20filename%3Danti_fraud_ads_v260828.zip&response-content-type=application%2Foctet-stream",
           "content_type": "application/octet-stream",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -614,21 +559,16 @@
       "id": "systemless-adblocker",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2025-02-22T14:19:31Z",
-          "updated_at": "2026-10-10T20:24:18Z",
-          "created_at": "2024-06-08T16:49:47Z",
-          "default_branch": "main",
-          "stars": 37,
-          "forks": 0,
-          "open_issues": 0,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2025-02-22T14:19:31Z",
+        "updated_at": "2026-10-10T20:24:18Z",
+        "created_at": "2024-06-08T16:49:47Z",
+        "default_branch": "main",
+        "stars": 37,
+        "forks": 3,
+        "open_issues": 0,
+        "checked_at": "2026-12-24T07:45:45.878001+00:00"
       },
       "checks": [
         {
@@ -642,8 +582,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "Systemless_Adblocker_V1.11.zip",
@@ -652,12 +592,12 @@
           "ok": true,
           "method": "HEAD",
           "http_status": 200,
-          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/812356388/5f99a28f-28e7-4d5a-a1e1-d8ff501a1f24?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A30%3A39Z&rscd=attachment%3B+filename%3DSystemless_Adblocker_V1.11.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A29%3A49Z&ske=2026-12-24T08%3A30%3A39Z&sks=b&skv=2018-11-09&sig=Valp7v%2F3FXaTDnTxFLbATdI0xG53udkKslwc9YNNhbg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5Nzg5MiwibmJmIjoxNzk4MDk3NTkyLCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.kvFOWZ1Vte6EB6eG1BKSdE6NuB3nw0abfvXsUDw_4Z4&response-content-disposition=attachment%3B%20filename%3DSystemless_Adblocker_V1.11.zip&response-content-type=application%2Foctet-stream",
+          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/812356388/5f99a28f-28e7-4d5a-a1e1-d8ff501a1f24?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A23%3A08Z&rscd=attachment%3B+filename%3DSystemless_Adblocker_V1.11.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A23%3A03Z&ske=2026-12-24T08%3A23%3A08Z&sks=b&skv=2018-11-09&sig=n2pWM05AL2SSKAhoEbGES4BS%2BXw2NA8ldMtXkZhRWFg%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5ODY0NiwibmJmIjoxNzk4MDk4MzQ2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.GyQwTeZdXAcpezhco1vKENB7rO2y5V_yr9zK0SWrGzE&response-content-disposition=attachment%3B%20filename%3DSystemless_Adblocker_V1.11.zip&response-content-type=application%2Foctet-stream",
           "content_type": "application/octet-stream",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -668,21 +608,16 @@
       "id": "adguard-home-manager-mod",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-12T09:14:23Z",
-          "updated_at": "2026-12-22T03:44:35Z",
-          "created_at": "2026-08-11T14:23:08Z",
-          "default_branch": "main",
-          "stars": 111,
-          "forks": 0,
-          "open_issues": 0,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-12T09:14:23Z",
+        "updated_at": "2026-12-22T03:44:35Z",
+        "created_at": "2026-08-11T14:23:08Z",
+        "default_branch": "main",
+        "stars": 111,
+        "forks": 1,
+        "open_issues": 0,
+        "checked_at": "2026-12-24T07:45:47.442655+00:00"
       },
       "checks": [
         {
@@ -696,8 +631,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "adguard-home-manager-mod-v2.24.5.apk",
@@ -706,12 +641,12 @@
           "ok": true,
           "method": "HEAD",
           "http_status": 200,
-          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1331011808/269722a5-b57c-4b7c-9e21-e2f72f2539c1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A21%3A06Z&rscd=attachment%3B+filename%3Dadguard-home-manager-mod-v2.24.5.apk&rsct=application%2Fvnd.android.package-archive&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A20%3A43Z&ske=2026-12-24T08%3A21%3A06Z&sks=b&skv=2018-11-09&sig=HW6jyjX8h3vcwV%2FZvkLhft2AxJB315FAXqcbcnSk9Wo%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5Nzg5NiwibmJmIjoxNzk4MDk3NTk2LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.4YUYXwdNgHCOXnvjXjVWKyIVpF4RxGPT3_F5a13nowI&response-content-disposition=attachment%3B%20filename%3Dadguard-home-manager-mod-v2.24.5.apk&response-content-type=application%2Fvnd.android.package-archive",
+          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/1331011808/269722a5-b57c-4b7c-9e21-e2f72f2539c1?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A35%3A34Z&rscd=attachment%3B+filename%3Dadguard-home-manager-mod-v2.24.5.apk&rsct=application%2Fvnd.android.package-archive&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A34%3A55Z&ske=2026-12-24T08%3A35%3A34Z&sks=b&skv=2018-11-09&sig=9y4Lyx2YjaA%2FdHd1j75Gr%2F%2FpuOWZKbT1eNVE3Zd41pY%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5ODY0OCwibmJmIjoxNzk4MDk4MzQ4LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.otPtP4x9C6lyBn6cUa342Ey4apShhhsBmpBHj4VcUIM&response-content-disposition=attachment%3B%20filename%3Dadguard-home-manager-mod-v2.24.5.apk&response-content-type=application%2Fvnd.android.package-archive",
           "content_type": "application/vnd.android.package-archive",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -722,21 +657,16 @@
       "id": "adguardhome-magisk-410154425",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2024-05-17T05:46:57Z",
-          "updated_at": "2026-12-23T03:47:50Z",
-          "created_at": "2021-09-26T01:24:54Z",
-          "default_branch": "main",
-          "stars": 622,
-          "forks": 0,
-          "open_issues": 8,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2024-05-17T05:46:57Z",
+        "updated_at": "2026-12-23T03:47:50Z",
+        "created_at": "2021-09-26T01:24:54Z",
+        "default_branch": "main",
+        "stars": 622,
+        "forks": 24,
+        "open_issues": 8,
+        "checked_at": "2026-12-24T07:45:49.134102+00:00"
       },
       "checks": [
         {
@@ -750,8 +680,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "AdHome_Magisk_20240422.zip",
@@ -760,12 +690,12 @@
           "ok": true,
           "method": "HEAD",
           "http_status": 200,
-          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/410419376/c7e21496-9de0-4140-9bf1-64b98f2d9534?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A12%3A19Z&rscd=attachment%3B+filename%3DAdHome_Magisk_20240422.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A12%3A09Z&ske=2026-12-24T08%3A12%3A19Z&sks=b&skv=2018-11-09&sig=bhMpY1y6RQITD5PWKRxxlJEQhx2Z7eKY3WxWYrxfTyI%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODA5OTM5OSwibmJmIjoxNzk4MDk3NTk5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.VV_Q_goHT3hj9jMLWVjrGOPFXRYxZyCi6uSki-wrbRY&response-content-disposition=attachment%3B%20filename%3DAdHome_Magisk_20240422.zip&response-content-type=application%2Foctet-stream",
+          "final_url": "https://release-assets.githubusercontent.com/github-production-release-asset/410419376/c7e21496-9de0-4140-9bf1-64b98f2d9534?sp=r&sv=2018-11-09&sr=b&spr=https&se=2026-12-24T08%3A19%3A26Z&rscd=attachment%3B+filename%3DAdHome_Magisk_20240422.zip&rsct=application%2Foctet-stream&skoid=96c2d410-5711-43a1-aedd-ab1947aa7ab0&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skt=2026-12-24T07%3A18%3A55Z&ske=2026-12-24T08%3A19%3A26Z&sks=b&skv=2018-11-09&sig=MI6TDODUjT7LqXhVHrwweqdLU5FUZ%2F4wWS6gs%2BjO2xc%3D&jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmVsZWFzZS1hc3NldHMuZ2l0aHVidXNlcmNvbnRlbnQuY29tIiwia2V5Ijoia2V5MSIsImV4cCI6MTc5ODEwMDE0OSwibmJmIjoxNzk4MDk4MzQ5LCJwYXRoIjoicmVsZWFzZWFzc2V0cHJvZHVjdGlvbi5ibG9iLmNvcmUud2luZG93cy5uZXQifQ.Dmos6kR-tc4eUAuwnHSge78Eq59AHEJ6nKWi6MQOd30&response-content-disposition=attachment%3B%20filename%3DAdHome_Magisk_20240422.zip&response-content-type=application%2Foctet-stream",
           "content_type": "application/octet-stream",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -776,21 +706,16 @@
       "id": "10007",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-10-01T02:37:11Z",
-          "updated_at": "2026-12-23T16:47:22Z",
-          "created_at": "2022-09-23T01:03:42Z",
-          "default_branch": "main",
-          "stars": 1099,
-          "forks": 0,
-          "open_issues": 15,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-10-01T02:37:11Z",
+        "updated_at": "2026-12-23T16:47:22Z",
+        "created_at": "2022-09-23T01:03:42Z",
+        "default_branch": "main",
+        "stars": 1099,
+        "forks": 27,
+        "open_issues": 15,
+        "checked_at": "2026-12-24T07:45:50.438021+00:00"
       },
       "checks": [
         {
@@ -804,8 +729,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "all（合并版 hosts）",
@@ -822,15 +747,15 @@
             "etag": "\"fb53a191093eca8c353ccb45dbd369319b792e071972d004ddd141093ff42e0c\"",
             "last_modified": null,
             "content_length": "500821",
-            "checked_at": "2026-12-24T07:33:21.687173+00:00",
+            "checked_at": "2026-12-24T07:45:51.302640+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "adb.txt（精简版）",
@@ -847,15 +772,15 @@
             "etag": "\"af7723a523c321a219ce314ab3db61a5c16e7805f6f20a5cf180f1c9c10a92ef\"",
             "last_modified": null,
             "content_length": "435431",
-            "checked_at": "2026-12-24T07:33:23.100138+00:00",
+            "checked_at": "2026-12-24T07:45:51.795391+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "reward（白名单）",
@@ -872,15 +797,15 @@
             "etag": "\"84b622d0019907a9fe422116eaba7ba54711ebc0b6c905a97c0cd9bc3596af62\"",
             "last_modified": null,
             "content_length": "498795",
-            "checked_at": "2026-12-24T07:33:25.847847+00:00",
+            "checked_at": "2026-12-24T07:45:52.323780+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -891,21 +816,16 @@
       "id": "10007-auto",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-24T05:18:49Z",
-          "updated_at": "2026-12-19T07:30:29Z",
-          "created_at": "2022-09-23T04:13:32Z",
-          "default_branch": "master",
-          "stars": 644,
-          "forks": 0,
-          "open_issues": 0,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-24T05:18:49Z",
+        "updated_at": "2026-12-19T07:30:29Z",
+        "created_at": "2022-09-23T04:13:32Z",
+        "default_branch": "master",
+        "stars": 644,
+        "forks": 18,
+        "open_issues": 0,
+        "checked_at": "2026-12-24T07:45:52.998827+00:00"
       },
       "checks": [
         {
@@ -919,8 +839,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "hosts",
@@ -937,15 +857,15 @@
             "etag": "\"bccf0608e8ef140192b5ebe7e56edbc3cff4b4a87a9e1eac9803f0390c9067bb\"",
             "last_modified": null,
             "content_length": "412684",
-            "checked_at": "2026-12-24T07:33:29.461166+00:00",
+            "checked_at": "2026-12-24T07:45:54.073963+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "10007.rule（AdGuard）",
@@ -962,15 +882,15 @@
             "etag": "\"c0e2df5be9f6d1c2292235ac7fd424b457b1cd51606e11ea53484fbb274802dd\"",
             "last_modified": null,
             "content_length": "419008",
-            "checked_at": "2026-12-24T07:33:30.856989+00:00",
+            "checked_at": "2026-12-24T07:45:54.593173+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "adb.txt",
@@ -987,15 +907,15 @@
             "etag": "\"3b20530eb19add0dd1195a236718936c486c5fd4438968bbc91a3ca17609574a\"",
             "last_modified": null,
             "content_length": "362151",
-            "checked_at": "2026-12-24T07:33:33.479637+00:00",
+            "checked_at": "2026-12-24T07:45:55.357383+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -1006,21 +926,16 @@
       "id": "chengfeng-rule",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-03-20T08:08:42Z",
-          "updated_at": "2026-12-23T09:05:57Z",
-          "created_at": "2015-06-26T04:55:39Z",
-          "default_branch": "master",
-          "stars": 2416,
-          "forks": 0,
-          "open_issues": 81,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-03-20T08:08:42Z",
+        "updated_at": "2026-12-23T09:05:57Z",
+        "created_at": "2015-06-26T04:55:39Z",
+        "default_branch": "master",
+        "stars": 2416,
+        "forks": 287,
+        "open_issues": 81,
+        "checked_at": "2026-12-24T07:45:56.005664+00:00"
       },
       "checks": [
         {
@@ -1034,8 +949,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "rule.txt",
@@ -1052,15 +967,15 @@
             "etag": "\"90321663f3cb8c6d3782b05e4754b025d3b27e4f19de7bebbf3a0c61782bf7ca\"",
             "last_modified": null,
             "content_length": "28271",
-            "checked_at": "2026-12-24T07:33:37.309361+00:00",
+            "checked_at": "2026-12-24T07:45:56.738053+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "mv.txt（视频专项）",
@@ -1077,15 +992,15 @@
             "etag": "\"45068fd2252dd6ef3d9c0e2c0c1ea738d326ce39e91d08000111b151974507f4\"",
             "last_modified": null,
             "content_length": "6533",
-            "checked_at": "2026-12-24T07:33:39.021284+00:00",
+            "checked_at": "2026-12-24T07:45:57.170891+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "minority-mv.txt",
@@ -1102,15 +1017,15 @@
             "etag": "\"7059139e0f9002da02047b6fc9ff16f0ff97771e877fd3aec9be65de55ad70eb\"",
             "last_modified": null,
             "content_length": "3789",
-            "checked_at": "2026-12-24T07:33:40.726759+00:00",
+            "checked_at": "2026-12-24T07:45:57.587221+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -1121,21 +1036,16 @@
       "id": "hagezi",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-23T23:32:39Z",
-          "updated_at": "2026-12-24T06:55:21Z",
-          "created_at": "2022-04-25T07:13:09Z",
-          "default_branch": "main",
-          "stars": 30091,
-          "forks": 0,
-          "open_issues": 7,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-23T23:32:39Z",
+        "updated_at": "2026-12-24T07:14:04Z",
+        "created_at": "2022-04-25T07:13:09Z",
+        "default_branch": "main",
+        "stars": 30093,
+        "forks": 912,
+        "open_issues": 7,
+        "checked_at": "2026-12-24T07:45:58.262239+00:00"
       },
       "checks": [
         {
@@ -1149,8 +1059,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "Pro（Adblock / AdGuard 格式）",
@@ -1167,15 +1077,15 @@
             "etag": "\"10466ceed7b5be2ee970e60fc42b62a5fc1fd0ff1eb034d8e004115623f4c154\"",
             "last_modified": null,
             "content_length": "5546680",
-            "checked_at": "2026-12-24T07:33:44.190360+00:00",
+            "checked_at": "2026-12-24T07:45:59.441718+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "Light（Adblock / AdGuard 格式）",
@@ -1192,15 +1102,15 @@
             "etag": "\"90f446b1ba2778fb9b682a8b9fe374cbff1d0cb07aa361ff2b025e876e64f534\"",
             "last_modified": null,
             "content_length": "2417570",
-            "checked_at": "2026-12-24T07:33:46.313652+00:00",
+            "checked_at": "2026-12-24T07:46:00.107055+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "Ultimate（Adblock / AdGuard 格式）",
@@ -1217,15 +1127,15 @@
             "etag": "\"c328ca544b96cb78958399f5e5db722dafabbb6d403a31ad7dc55ce091faab58\"",
             "last_modified": null,
             "content_length": "6754787",
-            "checked_at": "2026-12-24T07:33:47.644840+00:00",
+            "checked_at": "2026-12-24T07:46:00.637188+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -1236,21 +1146,16 @@
       "id": "anti-ad",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-22T23:24:50Z",
-          "updated_at": "2026-12-24T04:38:36Z",
-          "created_at": "2015-10-22T08:59:28Z",
-          "default_branch": "master",
-          "stars": 11066,
-          "forks": 0,
-          "open_issues": 4,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-22T23:24:50Z",
+        "updated_at": "2026-12-24T04:38:36Z",
+        "created_at": "2015-10-22T08:59:28Z",
+        "default_branch": "master",
+        "stars": 11066,
+        "forks": 795,
+        "open_issues": 4,
+        "checked_at": "2026-12-24T07:46:01.329329+00:00"
       },
       "checks": [
         {
@@ -1264,8 +1169,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "domains",
@@ -1282,15 +1187,15 @@
             "etag": "\"0d39c19edec4d6032a5edd3c886dc8c0522b7f52f3ab010d84920b6370b6a5db\"",
             "last_modified": null,
             "content_length": "2164537",
-            "checked_at": "2026-12-24T07:33:51.215216+00:00",
+            "checked_at": "2026-12-24T07:46:02.536670+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "adguard",
@@ -1307,15 +1212,15 @@
             "etag": "\"1a9fe3a8d7163058a591dafca779f96576821895b570d9c979d3a0f12b78bc5a\"",
             "last_modified": null,
             "content_length": "2301675",
-            "checked_at": "2026-12-24T07:33:53.878702+00:00",
+            "checked_at": "2026-12-24T07:46:03.284505+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "dnsmasq",
@@ -1332,15 +1237,15 @@
             "etag": "\"99a109e137e3fdefc3ace0b6c50a6186bb9373382703142585bb25517c11765a\"",
             "last_modified": null,
             "content_length": "3047133",
-            "checked_at": "2026-12-24T07:33:55.724537+00:00",
+            "checked_at": "2026-12-24T07:46:04.216950+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -1351,21 +1256,16 @@
       "id": "adblockfilters",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-24T05:36:55Z",
-          "updated_at": "2026-12-24T05:11:40Z",
-          "created_at": "2022-05-19T06:58:44Z",
-          "default_branch": "main",
-          "stars": 8003,
-          "forks": 0,
-          "open_issues": 32,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-24T05:36:55Z",
+        "updated_at": "2026-12-24T05:11:40Z",
+        "created_at": "2022-05-19T06:58:44Z",
+        "default_branch": "main",
+        "stars": 8003,
+        "forks": 438,
+        "open_issues": 32,
+        "checked_at": "2026-12-24T07:46:04.903839+00:00"
       },
       "checks": [
         {
@@ -1379,8 +1279,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "adblockdns.txt",
@@ -1397,15 +1297,15 @@
             "etag": "\"7c546744e139150ba1cafce1c30723bcf485bc6495f29ee5ab1e1c6606ce4183\"",
             "last_modified": null,
             "content_length": "5802346",
-            "checked_at": "2026-12-24T07:33:59.537658+00:00",
+            "checked_at": "2026-12-24T07:46:06.148525+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "adblockhosts.txt",
@@ -1422,15 +1322,15 @@
             "etag": "\"457aabffc29496cecff1d3780dfa4ec0b76db5789d91f0c2848e5ceb78d5ec5b\"",
             "last_modified": null,
             "content_length": "7006251",
-            "checked_at": "2026-12-24T07:34:01.157440+00:00",
+            "checked_at": "2026-12-24T07:46:06.849303+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "adblockdomain.txt",
@@ -1447,15 +1347,15 @@
             "etag": "\"d9159e2ef3aa5cd16478687006e204b75dec0833f6db306753d0a03b91fb18ad\"",
             "last_modified": null,
             "content_length": "5072307",
-            "checked_at": "2026-12-24T07:34:02.655491+00:00",
+            "checked_at": "2026-12-24T07:46:07.576874+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -1466,21 +1366,16 @@
       "id": "awavenue",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-02T03:21:57Z",
-          "updated_at": "2026-12-24T07:00:33Z",
-          "created_at": "2023-03-03T07:32:42Z",
-          "default_branch": "main",
-          "stars": 7066,
-          "forks": 0,
-          "open_issues": 2,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-02T03:21:57Z",
+        "updated_at": "2026-12-24T07:00:33Z",
+        "created_at": "2023-03-03T07:32:42Z",
+        "default_branch": "main",
+        "stars": 7066,
+        "forks": 182,
+        "open_issues": 2,
+        "checked_at": "2026-12-24T07:46:08.210111+00:00"
       },
       "checks": [
         {
@@ -1494,8 +1389,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "AWAvenue-Ads-Rule.txt",
@@ -1512,15 +1407,15 @@
             "etag": "\"9c290deda22f7b3a584cd20851efa1ac97dfe28ea95969496a2ed4fa6698e579\"",
             "last_modified": null,
             "content_length": "23775",
-            "checked_at": "2026-12-24T07:34:06.143001+00:00",
+            "checked_at": "2026-12-24T07:46:09.061175+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "Adblock 版",
@@ -1537,15 +1432,15 @@
             "etag": "\"9c290deda22f7b3a584cd20851efa1ac97dfe28ea95969496a2ed4fa6698e579\"",
             "last_modified": null,
             "content_length": "23775",
-            "checked_at": "2026-12-24T07:34:07.527772+00:00",
+            "checked_at": "2026-12-24T07:46:09.646893+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "Clash 版",
@@ -1562,15 +1457,15 @@
             "etag": "\"f36ca18b130c6568eaf3a1c2e802ee48c5595dc88090bae967e14cd1987dd9c0\"",
             "last_modified": null,
             "content_length": "26661",
-            "checked_at": "2026-12-24T07:34:09.382111+00:00",
+            "checked_at": "2026-12-24T07:46:10.084262+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -1581,21 +1476,16 @@
       "id": "adrules",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-24T04:33:05Z",
-          "updated_at": "2026-12-23T20:00:34Z",
-          "created_at": "2021-08-06T03:20:11Z",
-          "default_branch": "script",
-          "stars": 3717,
-          "forks": 0,
-          "open_issues": 1,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-24T04:33:05Z",
+        "updated_at": "2026-12-23T20:00:34Z",
+        "created_at": "2021-08-06T03:20:11Z",
+        "default_branch": "script",
+        "stars": 3717,
+        "forks": 226,
+        "open_issues": 1,
+        "checked_at": "2026-12-24T07:46:10.785290+00:00"
       },
       "checks": [
         {
@@ -1609,8 +1499,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "adrules_domainset.txt",
@@ -1624,18 +1514,18 @@
           "endpoint_metadata": {
             "ok": true,
             "http_status": 200,
-            "etag": "W/\"b16cfbf4cf634589841f3f29dab1e18c\"",
+            "etag": "\"b16cfbf4cf634589841f3f29dab1e18c\"",
             "last_modified": null,
-            "content_length": null,
-            "checked_at": "2026-12-24T07:34:12.522765+00:00",
+            "content_length": "5294342",
+            "checked_at": "2026-12-24T07:46:11.803752+00:00",
             "available": true,
-            "changed": null,
-            "change_state": "baseline"
+            "changed": true,
+            "change_state": "changed"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "adblock.txt",
@@ -1649,18 +1539,18 @@
           "endpoint_metadata": {
             "ok": true,
             "http_status": 200,
-            "etag": "W/\"350d24be8a2c843c5afa867a5cceb082\"",
+            "etag": "\"350d24be8a2c843c5afa867a5cceb082\"",
             "last_modified": null,
-            "content_length": null,
-            "checked_at": "2026-12-24T07:34:13.989020+00:00",
+            "content_length": "5387990",
+            "checked_at": "2026-12-24T07:46:12.581832+00:00",
             "available": true,
-            "changed": null,
-            "change_state": "baseline"
+            "changed": true,
+            "change_state": "changed"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "dns.txt",
@@ -1674,18 +1564,18 @@
           "endpoint_metadata": {
             "ok": true,
             "http_status": 200,
-            "etag": "W/\"5ed6dc727a4dfc1718a45af713ca31c6\"",
+            "etag": "\"5ed6dc727a4dfc1718a45af713ca31c6\"",
             "last_modified": null,
-            "content_length": null,
-            "checked_at": "2026-12-24T07:34:15.573467+00:00",
+            "content_length": "5535607",
+            "checked_at": "2026-12-24T07:46:13.315995+00:00",
             "available": true,
-            "changed": null,
-            "change_state": "baseline"
+            "changed": true,
+            "change_state": "changed"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -1696,21 +1586,16 @@
       "id": "goodbyeads",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-10-24T04:01:37Z",
-          "updated_at": "2026-12-24T02:42:33Z",
-          "created_at": "2022-04-21T14:15:44Z",
-          "default_branch": "master",
-          "stars": 1980,
-          "forks": 0,
-          "open_issues": 9,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-10-24T04:01:37Z",
+        "updated_at": "2026-12-24T02:42:33Z",
+        "created_at": "2022-04-21T14:15:44Z",
+        "default_branch": "master",
+        "stars": 1980,
+        "forks": 71,
+        "open_issues": 9,
+        "checked_at": "2026-12-24T07:46:14.016668+00:00"
       },
       "checks": [
         {
@@ -1724,8 +1609,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "adblock.txt",
@@ -1742,15 +1627,15 @@
             "etag": "\"f7d1d2680ac4993c1f434385cbc357577f4a6a87ee86ed552cf120736cf8c3f7\"",
             "last_modified": null,
             "content_length": "9408231",
-            "checked_at": "2026-12-24T07:34:18.951811+00:00",
+            "checked_at": "2026-12-24T07:46:15.116612+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "dns.txt",
@@ -1767,15 +1652,15 @@
             "etag": "\"36d173c2d781f7aebf87498816d77ede5f50683a203ca915ac53a4792564c1df\"",
             "last_modified": null,
             "content_length": "2853224",
-            "checked_at": "2026-12-24T07:34:20.908222+00:00",
+            "checked_at": "2026-12-24T07:46:15.725085+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "ad-domain.txt",
@@ -1792,15 +1677,15 @@
             "etag": "\"1c6c4359a53285211f2f6cc2b7f47351b856e479e4658d8df1d6097b4ade27c8\"",
             "last_modified": null,
             "content_length": "2487045",
-            "checked_at": "2026-12-24T07:34:22.145484+00:00",
+            "checked_at": "2026-12-24T07:46:16.445834+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -1811,21 +1696,16 @@
       "id": "adguardhomerules-blueskyxn",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2025-12-23T09:34:50Z",
-          "updated_at": "2026-12-22T07:48:05Z",
-          "created_at": "2020-12-19T02:55:02Z",
-          "default_branch": "master",
-          "stars": 2166,
-          "forks": 0,
-          "open_issues": 3,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2025-12-23T09:34:50Z",
+        "updated_at": "2026-12-22T07:48:05Z",
+        "created_at": "2020-12-19T02:55:02Z",
+        "default_branch": "master",
+        "stars": 2166,
+        "forks": 192,
+        "open_issues": 3,
+        "checked_at": "2026-12-24T07:46:17.148002+00:00"
       },
       "checks": [
         {
@@ -1839,8 +1719,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "all.txt",
@@ -1857,15 +1737,15 @@
             "etag": "\"875dae040d3cd70c0b749212c708bde8abff929ec158984d9641e034ec11f7fb\"",
             "last_modified": null,
             "content_length": "30751609",
-            "checked_at": "2026-12-24T07:34:27.428207+00:00",
+            "checked_at": "2026-12-24T07:46:18.332579+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "all-lite.txt",
@@ -1882,15 +1762,15 @@
             "etag": "\"f7c8a549390ec62ff6b2851c5133b3ab08eba3a83c0956b230e829bbeab35b72\"",
             "last_modified": null,
             "content_length": "23385973",
-            "checked_at": "2026-12-24T07:34:30.008832+00:00",
+            "checked_at": "2026-12-24T07:46:19.829468+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -1901,21 +1781,16 @@
       "id": "adhosts-otobtc",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-09-01T15:05:05Z",
-          "updated_at": "2026-12-24T04:02:59Z",
-          "created_at": "2018-09-04T08:13:46Z",
-          "default_branch": "master",
-          "stars": 1634,
-          "forks": 0,
-          "open_issues": 7,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-09-01T15:05:05Z",
+        "updated_at": "2026-12-24T04:02:59Z",
+        "created_at": "2018-09-04T08:13:46Z",
+        "default_branch": "master",
+        "stars": 1634,
+        "forks": 161,
+        "open_issues": 7,
+        "checked_at": "2026-12-24T07:46:20.540119+00:00"
       },
       "checks": [
         {
@@ -1929,8 +1804,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "hosts",
@@ -1947,15 +1822,15 @@
             "etag": "\"6ac810ab7d4989e6fbedb97be34172a2012dcdfc648997baa78a296d7eb47b06\"",
             "last_modified": null,
             "content_length": "5255",
-            "checked_at": "2026-12-24T07:34:33.401128+00:00",
+            "checked_at": "2026-12-24T07:46:21.441398+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -1966,21 +1841,16 @@
       "id": "adguard-rule-hululu",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-24T04:55:15Z",
-          "updated_at": "2026-12-18T06:54:56Z",
-          "created_at": "2023-01-18T13:05:21Z",
-          "default_branch": "main",
-          "stars": 425,
-          "forks": 0,
-          "open_issues": 0,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-24T04:55:15Z",
+        "updated_at": "2026-12-18T06:54:56Z",
+        "created_at": "2023-01-18T13:05:21Z",
+        "default_branch": "main",
+        "stars": 425,
+        "forks": 83,
+        "open_issues": 0,
+        "checked_at": "2026-12-24T07:46:22.122942+00:00"
       },
       "checks": [
         {
@@ -1994,8 +1864,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "adgh.txt",
@@ -2012,15 +1882,15 @@
             "etag": "\"05c42c00036bfbb5380e74d77891d98507b265ef0f0fd6c5e11a624d35e5c574\"",
             "last_modified": null,
             "content_length": "8647505",
-            "checked_at": "2026-12-24T07:34:37.168780+00:00",
+            "checked_at": "2026-12-24T07:46:23.951254+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "domain.txt",
@@ -2037,15 +1907,15 @@
             "etag": "\"9b7f8881223a95d76a6c0eafe43aebe5021242dad3235fd6cd17bb58aeda2b9c\"",
             "last_modified": null,
             "content_length": "8645000",
-            "checked_at": "2026-12-24T07:34:38.993689+00:00",
+            "checked_at": "2026-12-24T07:46:24.628980+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "hosts.txt",
@@ -2062,15 +1932,15 @@
             "etag": "\"193777dae467e0501e2ca44e189864fdfc2c2474d88427732c7696a43af0a070\"",
             "last_modified": null,
             "content_length": "277051",
-            "checked_at": "2026-12-24T07:34:40.589293+00:00",
+            "checked_at": "2026-12-24T07:46:25.131452+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -2081,21 +1951,16 @@
       "id": "adblock-list-zhiyuan",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-24T06:58:45Z",
-          "updated_at": "2026-12-21T15:16:36Z",
-          "created_at": "2020-08-24T07:48:11Z",
-          "default_branch": "master",
-          "stars": 769,
-          "forks": 0,
-          "open_issues": 2,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-24T06:58:45Z",
+        "updated_at": "2026-12-21T15:16:36Z",
+        "created_at": "2020-08-24T07:48:11Z",
+        "default_branch": "master",
+        "stars": 769,
+        "forks": 40,
+        "open_issues": 2,
+        "checked_at": "2026-12-24T07:46:25.784037+00:00"
       },
       "checks": [
         {
@@ -2109,8 +1974,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "adblock.txt",
@@ -2127,15 +1992,15 @@
             "etag": "\"b50e73b2b9434b31bfdffb7209ee6b6e09e34d254994e93a690715e9ae9ac91b\"",
             "last_modified": null,
             "content_length": "743156",
-            "checked_at": "2026-12-24T07:34:44.087346+00:00",
+            "checked_at": "2026-12-24T07:46:26.898662+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "adblock_lite.txt",
@@ -2152,15 +2017,15 @@
             "etag": "\"e658f4d39eb4f59dc1ea3153d64c22e94ff1c38bc85878e89628c17442b60955\"",
             "last_modified": null,
             "content_length": "687050",
-            "checked_at": "2026-12-24T07:34:45.332174+00:00",
+            "checked_at": "2026-12-24T07:46:27.707605+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -2171,21 +2036,16 @@
       "id": "halflife-list",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-21T00:04:19Z",
-          "updated_at": "2026-12-17T11:20:41Z",
-          "created_at": "2021-06-10T03:11:01Z",
-          "default_branch": "master",
-          "stars": 1221,
-          "forks": 0,
-          "open_issues": 0,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-21T00:04:19Z",
+        "updated_at": "2026-12-17T11:20:41Z",
+        "created_at": "2021-06-10T03:11:01Z",
+        "default_branch": "master",
+        "stars": 1221,
+        "forks": 102,
+        "open_issues": 0,
+        "checked_at": "2026-12-24T07:46:28.391915+00:00"
       },
       "checks": [
         {
@@ -2199,8 +2059,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "ad.txt",
@@ -2217,15 +2077,15 @@
             "etag": "\"375c83fd9009b55ea5f13e7156f5973d33f7aac464c3de052de1e04511d89443\"",
             "last_modified": null,
             "content_length": "582491",
-            "checked_at": "2026-12-24T07:34:48.975085+00:00",
+            "checked_at": "2026-12-24T07:46:29.640345+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "ad-pc.txt",
@@ -2242,15 +2102,15 @@
             "etag": "\"8f2aab52468c212059f161187d4d82b102c82edc599143986a6bbe73d7e1b349\"",
             "last_modified": null,
             "content_length": "4200920",
-            "checked_at": "2026-12-24T07:34:50.502848+00:00",
+            "checked_at": "2026-12-24T07:46:30.565099+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "ad-mo.txt",
@@ -2267,15 +2127,15 @@
             "etag": "\"e52ffd79b80f94ac7db03ff2858a457e685325b173179605e462d3be497a9955\"",
             "last_modified": null,
             "content_length": "4189969",
-            "checked_at": "2026-12-24T07:34:52.065626+00:00",
+            "checked_at": "2026-12-24T07:46:31.091093+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -2286,21 +2146,16 @@
       "id": "dd-ad",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-24T04:12:24Z",
-          "updated_at": "2026-12-06T17:59:39Z",
-          "created_at": "2023-03-15T10:29:32Z",
-          "default_branch": "main",
-          "stars": 452,
-          "forks": 0,
-          "open_issues": 0,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-24T04:12:24Z",
+        "updated_at": "2026-12-06T17:59:39Z",
+        "created_at": "2023-03-15T10:29:32Z",
+        "default_branch": "main",
+        "stars": 452,
+        "forks": 19,
+        "open_issues": 0,
+        "checked_at": "2026-12-24T07:46:31.780341+00:00"
       },
       "checks": [
         {
@@ -2314,8 +2169,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "DD-AD.txt",
@@ -2332,15 +2187,15 @@
             "etag": "\"1e5283259dd5c98ddbc406712d0845a6444b270ebef78331e1e9fe1e325043af\"",
             "last_modified": null,
             "content_length": "38456",
-            "checked_at": "2026-12-24T07:34:54.979571+00:00",
+            "checked_at": "2026-12-24T07:46:32.539122+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "hosts",
@@ -2357,15 +2212,15 @@
             "etag": "\"6f6e09b8e5423ccc32acc21f6ded592dd6078dc90e7a3a9c396524faada2d243\"",
             "last_modified": null,
             "content_length": "597166",
-            "checked_at": "2026-12-24T07:34:56.904775+00:00",
+            "checked_at": "2026-12-24T07:46:33.249329+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -2376,21 +2231,16 @@
       "id": "adblock-acceleration",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-24T04:30:30Z",
-          "updated_at": "2026-12-23T20:57:35Z",
-          "created_at": "2020-04-07T12:30:17Z",
-          "default_branch": "main",
-          "stars": 555,
-          "forks": 0,
-          "open_issues": 1,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-24T04:30:30Z",
+        "updated_at": "2026-12-23T20:57:35Z",
+        "created_at": "2020-04-07T12:30:17Z",
+        "default_branch": "main",
+        "stars": 555,
+        "forks": 58,
+        "open_issues": 1,
+        "checked_at": "2026-12-24T07:46:33.945698+00:00"
       },
       "checks": [
         {
@@ -2404,8 +2254,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "EasyList China",
@@ -2419,18 +2269,18 @@
           "endpoint_metadata": {
             "ok": true,
             "http_status": 200,
-            "etag": "W/\"785f4-a1003552a96a9fc5\"",
+            "etag": "W/\"786bb-75633782fcf67f43\"",
             "last_modified": null,
-            "content_length": null,
-            "checked_at": "2026-12-24T07:35:00.620014+00:00",
+            "content_length": "493243",
+            "checked_at": "2026-12-24T07:46:37.313301+00:00",
             "available": true,
-            "changed": null,
-            "change_state": "baseline"
+            "changed": true,
+            "change_state": "changed"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "AWAvenue",
@@ -2446,16 +2296,16 @@
             "http_status": 200,
             "etag": "W/\"5cdf-22d44a85e8288836\"",
             "last_modified": null,
-            "content_length": null,
-            "checked_at": "2026-12-24T07:35:01.978226+00:00",
+            "content_length": "23775",
+            "checked_at": "2026-12-24T07:46:39.204808+00:00",
             "available": true,
-            "changed": null,
-            "change_state": "baseline"
+            "changed": false,
+            "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -2466,21 +2316,16 @@
       "id": "neodevhost",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-23T15:33:14Z",
-          "updated_at": "2026-12-19T21:48:33Z",
-          "created_at": "2020-05-19T09:37:01Z",
-          "default_branch": "master",
-          "stars": 1373,
-          "forks": 0,
-          "open_issues": 0,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-23T15:33:14Z",
+        "updated_at": "2026-12-19T21:48:33Z",
+        "created_at": "2020-05-19T09:37:01Z",
+        "default_branch": "master",
+        "stars": 1373,
+        "forks": 83,
+        "open_issues": 0,
+        "checked_at": "2026-12-24T07:46:39.823091+00:00"
       },
       "checks": [
         {
@@ -2494,8 +2339,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "host",
@@ -2512,15 +2357,15 @@
             "etag": "\"71fffb005cb32c9029bcd1ea0953c074a0ea5d00e246cec786ecccd4c9aeaaab\"",
             "last_modified": null,
             "content_length": "7359254",
-            "checked_at": "2026-12-24T07:35:05.782776+00:00",
+            "checked_at": "2026-12-24T07:46:41.080781+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "domain",
@@ -2537,15 +2382,15 @@
             "etag": "\"99cd736ce1ca73055b1607e7dd696feb0d1773c6d58e964a0c923c269ddc327e\"",
             "last_modified": null,
             "content_length": "5114033",
-            "checked_at": "2026-12-24T07:35:07.404902+00:00",
+            "checked_at": "2026-12-24T07:46:41.813616+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "dnsmasq.conf",
@@ -2562,15 +2407,15 @@
             "etag": "\"d51dc325be2ee3c2648459c8453ea0149f3b3132627683b433e9f0973a8e93aa\"",
             "last_modified": null,
             "content_length": "9355006",
-            "checked_at": "2026-12-24T07:35:08.695615+00:00",
+            "checked_at": "2026-12-24T07:46:42.430504+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -2581,21 +2426,16 @@
       "id": "onehosts",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-09-03T12:28:12Z",
-          "updated_at": "2026-12-23T19:19:16Z",
-          "created_at": "2019-10-13T14:26:14Z",
-          "default_branch": "master",
-          "stars": 2299,
-          "forks": 0,
-          "open_issues": 1118,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-09-03T12:28:12Z",
+        "updated_at": "2026-12-23T19:19:16Z",
+        "created_at": "2019-10-13T14:26:14Z",
+        "default_branch": "master",
+        "stars": 2299,
+        "forks": 129,
+        "open_issues": 1118,
+        "checked_at": "2026-12-24T07:46:43.120772+00:00"
       },
       "checks": [
         {
@@ -2609,8 +2449,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "Lite domains",
@@ -2627,15 +2467,15 @@
             "etag": "\"9578aa5350068623edd589d9fec5498310b9533b60dfb31b4e295d5b83bfbdb0\"",
             "last_modified": null,
             "content_length": "4933386",
-            "checked_at": "2026-12-24T07:35:12.986685+00:00",
+            "checked_at": "2026-12-24T07:46:43.955868+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "Lite hosts",
@@ -2652,15 +2492,15 @@
             "etag": "\"71b6106302e7b6ef16de6ba24275657fb4381a42698b4f39f73c77d4d108be6e\"",
             "last_modified": null,
             "content_length": "6557314",
-            "checked_at": "2026-12-24T07:35:14.441432+00:00",
+            "checked_at": "2026-12-24T07:46:44.522735+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "Xtra domains",
@@ -2677,15 +2517,15 @@
             "etag": "\"6b7fe9e086e308fbc1e033c7d4a284d4042c65849f391f569b4c6514fa4912d9\"",
             "last_modified": null,
             "content_length": "22366581",
-            "checked_at": "2026-12-24T07:35:17.107348+00:00",
+            "checked_at": "2026-12-24T07:46:45.241306+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -2696,21 +2536,16 @@
       "id": "stevenblack-hosts",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-23T03:10:46Z",
-          "updated_at": "2026-12-24T06:26:34Z",
-          "created_at": "2012-04-12T20:22:50Z",
-          "default_branch": "master",
-          "stars": 31639,
-          "forks": 0,
-          "open_issues": 175,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-23T03:10:46Z",
+        "updated_at": "2026-12-24T07:42:11Z",
+        "created_at": "2012-04-12T20:22:50Z",
+        "default_branch": "master",
+        "stars": 31641,
+        "forks": 2467,
+        "open_issues": 175,
+        "checked_at": "2026-12-24T07:46:45.919367+00:00"
       },
       "checks": [
         {
@@ -2724,8 +2559,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "hosts",
@@ -2742,15 +2577,15 @@
             "etag": "\"362c2b5877352c1e6ea224391ab30bb4d2d7a08903e48138cf029f706c67995e\"",
             "last_modified": null,
             "content_length": "2768677",
-            "checked_at": "2026-12-24T07:35:20.308640+00:00",
+            "checked_at": "2026-12-24T07:46:46.630185+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -2761,21 +2596,16 @@
       "id": "adguard-sdns-filter",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-24T06:15:05Z",
-          "updated_at": "2026-12-23T18:16:56Z",
-          "created_at": "2018-08-30T13:34:41Z",
-          "default_branch": "master",
-          "stars": 1476,
-          "forks": 0,
-          "open_issues": 8,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-24T06:15:05Z",
+        "updated_at": "2026-12-23T18:16:56Z",
+        "created_at": "2018-08-30T13:34:41Z",
+        "default_branch": "master",
+        "stars": 1476,
+        "forks": 209,
+        "open_issues": 8,
+        "checked_at": "2026-12-24T07:46:47.330743+00:00"
       },
       "checks": [
         {
@@ -2789,8 +2619,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "filter.txt",
@@ -2804,18 +2634,18 @@
           "endpoint_metadata": {
             "ok": true,
             "http_status": 200,
-            "etag": "\"6b2cb89f-4df741\"",
-            "last_modified": "Thu, 24 Dec 2026 06:15:59 GMT",
+            "etag": "\"6b2cb89e-4df741\"",
+            "last_modified": "Thu, 24 Dec 2026 06:15:58 GMT",
             "content_length": "5109569",
-            "checked_at": "2026-12-24T07:35:23.497045+00:00",
+            "checked_at": "2026-12-24T07:46:48.245365+00:00",
             "available": true,
-            "changed": false,
-            "change_state": "unchanged"
+            "changed": true,
+            "change_state": "changed"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -2826,21 +2656,16 @@
       "id": "easylist",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-24T06:59:41Z",
-          "updated_at": "2026-12-24T05:03:30Z",
-          "created_at": "2016-05-15T18:01:18Z",
-          "default_branch": "master",
-          "stars": 3263,
-          "forks": 0,
-          "open_issues": 1788,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-24T07:39:29Z",
+        "updated_at": "2026-12-24T05:03:30Z",
+        "created_at": "2016-05-15T18:01:18Z",
+        "default_branch": "master",
+        "stars": 3263,
+        "forks": 945,
+        "open_issues": 1788,
+        "checked_at": "2026-12-24T07:46:48.974440+00:00"
       },
       "checks": [
         {
@@ -2854,8 +2679,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "easylist.txt",
@@ -2869,18 +2694,18 @@
           "endpoint_metadata": {
             "ok": true,
             "http_status": 200,
-            "etag": "\"f1086263445f0e4d1415e924bb0a7b2d:1798097243.54376\"",
-            "last_modified": "Thu, 24 Dec 2026 07:22:16 GMT",
-            "content_length": "2220891",
-            "checked_at": "2026-12-24T07:35:26.898616+00:00",
+            "etag": "\"ca84e3ee5227971734ffb16221d08f9b:1798097819.734013\"",
+            "last_modified": "Thu, 24 Dec 2026 07:32:18 GMT",
+            "content_length": "2220939",
+            "checked_at": "2026-12-24T07:46:50.101313+00:00",
             "available": true,
             "changed": true,
             "change_state": "changed"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "easylistchina.txt",
@@ -2894,18 +2719,18 @@
           "endpoint_metadata": {
             "ok": true,
             "http_status": 200,
-            "etag": "\"cf0d64b48a595cfc6aab24d3495a9776:1798097244.768903\"",
-            "last_modified": "Thu, 24 Dec 2026 07:22:17 GMT",
+            "etag": "\"537f381316708ace871853e2bbd7b75d:1798097820.175863\"",
+            "last_modified": "Thu, 24 Dec 2026 07:32:20 GMT",
             "content_length": "493243",
-            "checked_at": "2026-12-24T07:35:28.347429+00:00",
+            "checked_at": "2026-12-24T07:46:50.906304+00:00",
             "available": true,
-            "changed": false,
-            "change_state": "unchanged"
+            "changed": true,
+            "change_state": "changed"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "easyprivacy.txt",
@@ -2919,18 +2744,18 @@
           "endpoint_metadata": {
             "ok": true,
             "http_status": 200,
-            "etag": "\"e8e3a6481b34cb895df76be7768288d7:1798097247.310031\"",
-            "last_modified": "Thu, 24 Dec 2026 07:22:16 GMT",
+            "etag": "\"8e378bf5b3a2dcd625e89436b50a0dff:1798097822.203829\"",
+            "last_modified": "Thu, 24 Dec 2026 07:32:18 GMT",
             "content_length": "1458829",
-            "checked_at": "2026-12-24T07:35:31.769497+00:00",
+            "checked_at": "2026-12-24T07:46:51.741483+00:00",
             "available": true,
-            "changed": false,
-            "change_state": "unchanged"
+            "changed": true,
+            "change_state": "changed"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -2941,21 +2766,16 @@
       "id": "shadowrocket-adblock-forever",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-23T23:02:29Z",
-          "updated_at": "2026-12-24T06:40:02Z",
-          "created_at": "2021-12-06T09:06:28Z",
-          "default_branch": "release",
-          "stars": 33196,
-          "forks": 0,
-          "open_issues": 28,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-23T23:02:29Z",
+        "updated_at": "2026-12-24T07:39:58Z",
+        "created_at": "2021-12-06T09:06:28Z",
+        "default_branch": "release",
+        "stars": 33198,
+        "forks": 2176,
+        "open_issues": 28,
+        "checked_at": "2026-12-24T07:46:52.476979+00:00"
       },
       "checks": [
         {
@@ -2969,8 +2789,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "sr_ad_only.conf",
@@ -2987,15 +2807,15 @@
             "etag": "\"6b2c533a-24140f\"",
             "last_modified": "Wed, 23 Dec 2026 23:03:22 GMT",
             "content_length": "2364431",
-            "checked_at": "2026-12-24T07:35:35.550387+00:00",
+            "checked_at": "2026-12-24T07:46:53.510925+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "sr_cnip_ad.conf",
@@ -3009,18 +2829,18 @@
           "endpoint_metadata": {
             "ok": true,
             "http_status": 200,
-            "etag": "\"6b2c533a-245512\"",
-            "last_modified": "Wed, 23 Dec 2026 23:03:22 GMT",
+            "etag": "\"6b2c5338-245512\"",
+            "last_modified": "Wed, 23 Dec 2026 23:03:20 GMT",
             "content_length": "2381074",
-            "checked_at": "2026-12-24T07:35:37.627463+00:00",
+            "checked_at": "2026-12-24T07:46:54.071704+00:00",
             "available": true,
-            "changed": false,
-            "change_state": "unchanged"
+            "changed": true,
+            "change_state": "changed"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -3031,21 +2851,16 @@
       "id": "acl4ssr",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-19T03:29:40Z",
-          "updated_at": "2026-12-24T04:01:23Z",
-          "created_at": "2023-03-23T06:27:21Z",
-          "default_branch": "master",
-          "stars": 7100,
-          "forks": 0,
-          "open_issues": 122,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-19T03:29:40Z",
+        "updated_at": "2026-12-24T04:01:23Z",
+        "created_at": "2023-03-23T06:27:21Z",
+        "default_branch": "master",
+        "stars": 7100,
+        "forks": 2044,
+        "open_issues": 122,
+        "checked_at": "2026-12-24T07:46:54.722794+00:00"
       },
       "checks": [
         {
@@ -3059,8 +2874,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "onlybanAD.acl",
@@ -3077,15 +2892,15 @@
             "etag": "\"3dd6be6ee850606c7c5ac20af347f076dcebbb1f98a45ecee896393cda192a1a\"",
             "last_modified": null,
             "content_length": "45828",
-            "checked_at": "2026-12-24T07:35:40.629903+00:00",
+            "checked_at": "2026-12-24T07:46:55.588631+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "BanEasyListChina.yaml",
@@ -3102,15 +2917,15 @@
             "etag": "\"043b2b5c2d8b21f9593cab9edf7c923b4ccb96bccdffb8b2e914a68a0aae91ab\"",
             "last_modified": null,
             "content_length": "182319",
-            "checked_at": "2026-12-24T07:35:41.959368+00:00",
+            "checked_at": "2026-12-24T07:46:56.251747+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -3121,21 +2936,16 @@
       "id": "adguardhome-rules-5whys",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-23T19:48:11Z",
-          "updated_at": "2026-11-12T09:39:42Z",
-          "created_at": "2023-01-02T04:25:20Z",
-          "default_branch": "main",
-          "stars": 41,
-          "forks": 0,
-          "open_issues": 1,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-24T07:22:05Z",
+        "updated_at": "2026-11-12T09:39:42Z",
+        "created_at": "2023-01-02T04:25:20Z",
+        "default_branch": "main",
+        "stars": 41,
+        "forks": 3,
+        "open_issues": 1,
+        "checked_at": "2026-12-24T07:46:56.903541+00:00"
       },
       "checks": [
         {
@@ -3149,8 +2959,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "output_medium.txt",
@@ -3167,15 +2977,15 @@
             "etag": "\"0994a1e4a307475f5a496ba8928628d85d6a3b195440f30b88a0dc646d99c9a2\"",
             "last_modified": null,
             "content_length": "8320457",
-            "checked_at": "2026-12-24T07:35:45.330715+00:00",
+            "checked_at": "2026-12-24T07:46:58.435914+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "output_full.txt",
@@ -3192,15 +3002,15 @@
             "etag": "\"7327403a611b50aa61eef26163321a3ff3ee2816ed7eb5c3e8d819e1e579b4b8\"",
             "last_modified": null,
             "content_length": "12958599",
-            "checked_at": "2026-12-24T07:35:47.273210+00:00",
+            "checked_at": "2026-12-24T07:46:59.709872+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -3211,21 +3021,16 @@
       "id": "quarklist",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2023-11-11T14:32:50Z",
-          "updated_at": "2026-11-27T04:41:42Z",
-          "created_at": "2018-03-25T07:50:04Z",
-          "default_branch": "master",
-          "stars": 64,
-          "forks": 0,
-          "open_issues": 1,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2023-11-11T14:32:50Z",
+        "updated_at": "2026-11-27T04:41:42Z",
+        "created_at": "2018-03-25T07:50:04Z",
+        "default_branch": "master",
+        "stars": 64,
+        "forks": 2,
+        "open_issues": 1,
+        "checked_at": "2026-12-24T07:47:00.397379+00:00"
       },
       "checks": [
         {
@@ -3239,8 +3044,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "quarklist.txt",
@@ -3257,15 +3062,15 @@
             "etag": "\"8183aa0fb6d6082623721b5c0d654d02186c6f452d263f068b0396ed86d89419\"",
             "last_modified": null,
             "content_length": "14619",
-            "checked_at": "2026-12-24T07:35:51.137845+00:00",
+            "checked_at": "2026-12-24T07:47:01.392802+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "hosts",
@@ -3282,15 +3087,15 @@
             "etag": "\"a38a1eb0a2bb690b66512519d6594320d064c19e42534d57c6f9161edd03df2a\"",
             "last_modified": null,
             "content_length": "16441",
-            "checked_at": "2026-12-24T07:35:52.583482+00:00",
+            "checked_at": "2026-12-24T07:47:01.900875+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -3301,21 +3106,16 @@
       "id": "anudeep-blacklist",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2025-12-27T06:09:55Z",
-          "updated_at": "2026-12-23T08:06:17Z",
-          "created_at": "2017-07-11T07:26:27Z",
-          "default_branch": "master",
-          "stars": 1326,
-          "forks": 0,
-          "open_issues": 21,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2025-12-27T06:09:55Z",
+        "updated_at": "2026-12-23T08:06:17Z",
+        "created_at": "2017-07-11T07:26:27Z",
+        "default_branch": "master",
+        "stars": 1326,
+        "forks": 113,
+        "open_issues": 21,
+        "checked_at": "2026-12-24T07:47:02.589657+00:00"
       },
       "checks": [
         {
@@ -3329,8 +3129,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "adservers.txt",
@@ -3347,15 +3147,15 @@
             "etag": "\"af5591778951cd5c9107d37676ec1046beb7134acdc57161f0cad82bd21d095b\"",
             "last_modified": null,
             "content_length": "1354227",
-            "checked_at": "2026-12-24T07:35:57.460153+00:00",
+            "checked_at": "2026-12-24T07:47:03.497820+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "CoinMiner.txt",
@@ -3372,15 +3172,15 @@
             "etag": "\"fabae4399f38a35e8808b7da236f0efa26a7707e077908bc4c5809d031383421\"",
             "last_modified": null,
             "content_length": "147523",
-            "checked_at": "2026-12-24T07:35:59.652080+00:00",
+            "checked_at": "2026-12-24T07:47:04.170080+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -3391,21 +3191,16 @@
       "id": "nocoin",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-09-12T06:31:16Z",
-          "updated_at": "2026-12-07T04:08:21Z",
-          "created_at": "2017-09-17T20:10:24Z",
-          "default_branch": "master",
-          "stars": 1526,
-          "forks": 0,
-          "open_issues": 0,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-09-12T06:31:16Z",
+        "updated_at": "2026-12-07T04:08:21Z",
+        "created_at": "2017-09-17T20:10:24Z",
+        "default_branch": "master",
+        "stars": 1526,
+        "forks": 115,
+        "open_issues": 0,
+        "checked_at": "2026-12-24T07:47:04.856941+00:00"
       },
       "checks": [
         {
@@ -3419,8 +3214,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "hosts.txt",
@@ -3437,15 +3232,15 @@
             "etag": "\"34a8ba7a89bc7c7d8f4f1bf49030ef98eb93c36265cf0ef68413266bdd969675\"",
             "last_modified": null,
             "content_length": "8150",
-            "checked_at": "2026-12-24T07:36:03.545030+00:00",
+            "checked_at": "2026-12-24T07:47:05.626844+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -3456,21 +3251,16 @@
       "id": "mullvad-dns-blocklists",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-22T07:27:32Z",
-          "updated_at": "2026-12-23T03:01:38Z",
-          "created_at": "2021-06-07T09:36:56Z",
-          "default_branch": "main",
-          "stars": 2015,
-          "forks": 0,
-          "open_issues": 3,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-22T07:27:32Z",
+        "updated_at": "2026-12-23T03:01:38Z",
+        "created_at": "2021-06-07T09:36:56Z",
+        "default_branch": "main",
+        "stars": 2015,
+        "forks": 104,
+        "open_issues": 3,
+        "checked_at": "2026-12-24T07:47:06.265099+00:00"
       },
       "checks": [
         {
@@ -3484,8 +3274,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "relay_adblock.txt",
@@ -3502,15 +3292,15 @@
             "etag": "\"e88cfae144f630f24802db1991e3aed4c0e0ad909ec6de28f2af23e5f8bde86a\"",
             "last_modified": null,
             "content_length": "10053308",
-            "checked_at": "2026-12-24T07:36:07.032057+00:00",
+            "checked_at": "2026-12-24T07:47:07.708574+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "relay_privacy.txt",
@@ -3527,15 +3317,15 @@
             "etag": "\"d12d459014aa5b1017482fc0b0a6f8948825302f95ead82b01b2f953ec348ab7\"",
             "last_modified": null,
             "content_length": "1177608",
-            "checked_at": "2026-12-24T07:36:08.530104+00:00",
+            "checked_at": "2026-12-24T07:47:08.285122+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
@@ -3546,21 +3336,16 @@
       "id": "youtube-ads-pihole",
       "declared_status": "listed",
       "repo_metadata": {
-        "ok": false,
-        "http_status": 403,
-        "error": "HTTP Error 403: rate limit exceeded",
-        "previous": {
-          "ok": true,
-          "archived": false,
-          "pushed_at": "2026-12-23T18:08:11Z",
-          "updated_at": "2026-12-23T23:10:31Z",
-          "created_at": "2018-08-05T19:37:36Z",
-          "default_branch": "master",
-          "stars": 2733,
-          "forks": 0,
-          "open_issues": 2,
-          "checked_at": "2026-12-24T07:25:35.388568+00:00"
-        }
+        "ok": true,
+        "archived": false,
+        "pushed_at": "2026-12-23T18:08:11Z",
+        "updated_at": "2026-12-23T23:10:31Z",
+        "created_at": "2018-08-05T19:37:36Z",
+        "default_branch": "master",
+        "stars": 2733,
+        "forks": 245,
+        "open_issues": 2,
+        "checked_at": "2026-12-24T07:47:08.965179+00:00"
       },
       "checks": [
         {
@@ -3574,8 +3359,8 @@
           "content_type": "text/html; charset=utf-8",
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         },
         {
           "label": "youtubelist.txt",
@@ -3592,15 +3377,15 @@
             "etag": "\"4e138a58651efe8f4786c7ee5e0e494a21e1232d5b52600bf96cb0a67e935f27\"",
             "last_modified": null,
             "content_length": "534110",
-            "checked_at": "2026-12-24T07:36:11.964430+00:00",
+            "checked_at": "2026-12-24T07:47:10.237737+00:00",
             "available": true,
             "changed": false,
             "change_state": "unchanged"
           },
           "failure_streak": 0,
           "first_failed_at": null,
-          "last_success_at": "2026-12-24T07:32:28.042918+00:00",
-          "checked_at": "2026-12-24T07:32:28.042918+00:00"
+          "last_success_at": "2026-12-24T07:45:27.453749+00:00",
+          "checked_at": "2026-12-24T07:45:27.453749+00:00"
         }
       ],
       "repository_checks_ok": true,
