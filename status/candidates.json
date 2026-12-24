@@ -32,6 +32,22 @@
       ]
     },
     {
+      "full_name": "felixonmars/dnsmasq-china-list",
+      "repository": "https://github.com/felixonmars/dnsmasq-china-list",
+      "description": "Chinese-specific configuration to improve your favorite DNS server. Best partner for chnroutes.",
+      "stars": 6171,
+      "pushed_at": "2026-12-22T16:38:27Z",
+      "language": "Ruby",
+      "audit_decision": "exclude",
+      "audit_label": "非广告规则",
+      "audit_reason": "该项目的重点是国内域名加速而非去广告，未收录。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "上游 README 引用"
+      ]
+    },
+    {
       "full_name": "blocklistproject/Lists",
       "repository": "https://github.com/blocklistproject/Lists",
       "description": "Primary Block Lists",
@@ -187,6 +203,22 @@
       ]
     },
     {
+      "full_name": "rocketshipapps/adblockfast",
+      "repository": "https://github.com/rocketshipapps/adblockfast",
+      "description": "Adblock Fast is a faster ad blocker for Windows, Android, iOS, Chrome, and Opera.",
+      "stars": 792,
+      "pushed_at": "2026-12-23T20:27:15Z",
+      "language": "Objective-C",
+      "audit_decision": "exclude",
+      "audit_label": "未找到发布包",
+      "audit_reason": "仓库没有提供可下载的发布包，未作为应用收录。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "上游 README 引用"
+      ]
+    },
+    {
       "full_name": "E7KMbb/AD-hosts",
       "repository": "https://github.com/E7KMbb/AD-hosts",
       "description": "规则订阅",
@@ -195,6 +227,21 @@
       "audit_decision": "exclude",
       "audit_label": "未通过验证",
       "audit_reason": "README 指向的 hosts 地址实测返回 HTTP 404，仓库自 2022-01 起无推送。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "人工验证"
+      ]
+    },
+    {
+      "full_name": "mig4ng/ublock-origin-filters",
+      "repository": "https://github.com/mig4ng/ublock-origin-filters",
+      "description": "规则订阅",
+      "stars": 463,
+      "pushed_at": "2024-07-05T01:27:17Z",
+      "audit_decision": "exclude",
+      "audit_label": "未通过验证",
+      "audit_reason": "可访问的规则文件有效规则不足 10 条，未作为规则订阅收录。",
       "audit_checked_at": "2026-12-24",
       "discovery_sources": [
         "GitHub 搜索",
@@ -249,6 +296,22 @@
       ]
     },
     {
+      "full_name": "Sinfonietta/hostfiles",
+      "repository": "https://github.com/Sinfonietta/hostfiles",
+      "description": "A collection of category-specific host files",
+      "stars": 182,
+      "pushed_at": "2026-11-28T01:33:46Z",
+      "language": null,
+      "audit_decision": "exclude",
+      "audit_label": "非广告规则",
+      "audit_reason": "仓库现只提供赌博、成人、社交等分类 hosts，没有广告拦截清单，未收录。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "上游 README 引用"
+      ]
+    },
+    {
       "full_name": "hufilter/hufilter",
       "repository": "https://github.com/hufilter/hufilter",
       "description": "规则订阅",
@@ -294,6 +357,21 @@
       ]
     },
     {
+      "full_name": "guandasheng/TheBestAdrules",
+      "repository": "https://github.com/guandasheng/TheBestAdrules",
+      "description": "规则订阅",
+      "stars": 106,
+      "pushed_at": "2024-07-13T15:25:40Z",
+      "audit_decision": "exclude",
+      "audit_label": "未通过验证",
+      "audit_reason": "README 给出的 all.txt 实测返回 HTTP 404，且仓库自 2024-07 起无推送，未找到可验证的规则入口。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "人工验证"
+      ]
+    },
+    {
       "full_name": "CHIZI-0618/AdGuardHomeForMagisk",
       "repository": "https://github.com/CHIZI-0618/AdGuardHomeForMagisk",
       "description": "Build AdGuard Home DNS server by Magisk.",
@@ -307,21 +385,6 @@
       "discovery_sources": [
         "GitHub 搜索",
         "上游 README 引用"
-      ]
-    },
-    {
-      "full_name": "guandasheng/TheBestAdrules",
-      "repository": "https://github.com/guandasheng/TheBestAdrules",
-      "description": "规则订阅",
-      "stars": 62,
-      "pushed_at": "2024-07-13T15:25:40Z",
-      "audit_decision": "exclude",
-      "audit_label": "未通过验证",
-      "audit_reason": "README 给出的 all.txt 实测返回 HTTP 404，且仓库自 2024-07 起无推送，未找到可验证的规则入口。",
-      "audit_checked_at": "2026-12-24",
-      "discovery_sources": [
-        "GitHub 搜索",
-        "人工验证"
       ]
     },
     {
@@ -389,8 +452,8 @@
     }
   ],
   "audit": {
-    "checked_at": "2026-12-24T09:32:18.954764+00:00",
-    "promoted_count": 127,
+    "checked_at": "2026-12-24T10:12:23.776578+00:00",
+    "promoted_count": 163,
     "note": "验证记录：已检查但未进入正式目录的项目及原因。"
   }
 }
