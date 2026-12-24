@@ -9,7 +9,7 @@ ID_PATTERN = re.compile(r"^[a-z0-9][a-z0-9._-]*$")
 RESOURCE_TYPES = {"module", "subscription"}
 STATUSES = {"listed", "needs_review", "archived", "restricted", "broken"}
 REPOSITORY_PATTERN = re.compile(r"^https://github\.com/[^/]+/[^/]+/?$")
-FORMATS = {"hosts", "domains", "adguard", "dnsmasq", "clash", "allow", "acl", "shadowrocket"}
+FORMATS = {"hosts", "domains", "adguard", "dnsmasq", "clash", "allow", "acl", "shadowrocket", "singbox"}
 
 
 def load(path):
