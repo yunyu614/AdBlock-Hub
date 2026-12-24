@@ -1,16 +1,48 @@
 {
   "candidates": [
     {
-      "full_name": "guandasheng/TheBestAdrules",
-      "repository": "https://github.com/guandasheng/TheBestAdrules",
-      "description": "规则订阅",
-      "stars": 62,
-      "pushed_at": null,
+      "full_name": "blocklistproject/Lists",
+      "repository": "https://github.com/blocklistproject/Lists",
+      "description": "Primary Block Lists",
+      "stars": 5165,
+      "pushed_at": "2026-10-27T07:45:07Z",
+      "language": "Python",
       "audit_decision": "exclude",
-      "audit_label": "未通过验证",
-      "audit_reason": "README 给出的 all.txt 实测返回 HTTP 404，且仓库自 2024-07 起无推送，未找到可验证的规则入口。",
+      "audit_label": "上游已归档",
+      "audit_reason": "上游仓库已归档（2026-10），不再作为活跃来源收录。",
       "audit_checked_at": "2026-12-24",
       "discovery_sources": [
+        "GitHub 搜索",
+        "上游 README 引用"
+      ]
+    },
+    {
+      "full_name": "app2smile/rules",
+      "repository": "https://github.com/app2smile/rules",
+      "description": "规则订阅",
+      "stars": 4192,
+      "pushed_at": "2026-03-04T09:07:36Z",
+      "audit_decision": "exclude",
+      "audit_label": "未通过验证",
+      "audit_reason": "仓库以 Quantumult X 重写配置为主，单个文件只有 2 到 4 行，不是规则列表，未作为规则订阅收录。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "人工验证"
+      ]
+    },
+    {
+      "full_name": "EnergizedProtection/block",
+      "repository": "https://github.com/EnergizedProtection/block",
+      "description": "规则订阅",
+      "stars": 2845,
+      "pushed_at": "2026-12-24T06:11:54Z",
+      "audit_decision": "exclude",
+      "audit_label": "未通过验证",
+      "audit_reason": "规则入口在本轮验证时 TLS 连接中断，无法确认内容，暂不收录，待后续复验。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
         "人工验证"
       ]
     },
@@ -19,85 +51,26 @@
       "repository": "https://github.com/DandelionSprout/adfilt",
       "description": "规则订阅",
       "stars": 2345,
-      "pushed_at": null,
+      "pushed_at": "2026-12-24T05:57:32Z",
       "audit_decision": "exclude",
       "audit_label": "未通过验证",
       "audit_reason": "规则文件按主题分散且入口较多，本轮未逐个验证，暂不提供订阅入口。",
       "audit_checked_at": "2026-12-24",
       "discovery_sources": [
-        "人工验证"
-      ]
-    },
-    {
-      "full_name": "E7KMbb/AD-hosts",
-      "repository": "https://github.com/E7KMbb/AD-hosts",
-      "description": "规则订阅",
-      "stars": 673,
-      "pushed_at": null,
-      "audit_decision": "exclude",
-      "audit_label": "未通过验证",
-      "audit_reason": "README 指向的 hosts 地址实测返回 HTTP 404，仓库自 2022-01 起无推送。",
-      "audit_checked_at": "2026-12-24",
-      "discovery_sources": [
-        "人工验证"
-      ]
-    },
-    {
-      "full_name": "neoFelhz/neohosts",
-      "repository": "https://github.com/neoFelhz/neohosts",
-      "description": "规则订阅",
-      "stars": 1756,
-      "pushed_at": null,
-      "audit_decision": "exclude",
-      "audit_label": "未通过验证",
-      "audit_reason": "仓库内未找到可用的 hosts 规则文件，实测返回 HTTP 404，仓库自 2021-06 起无推送。",
-      "audit_checked_at": "2026-12-24",
-      "discovery_sources": [
-        "人工验证"
-      ]
-    },
-    {
-      "full_name": "liuzq2002/AdGuardHomeForMagisk",
-      "repository": "https://github.com/liuzq2002/AdGuardHomeForMagisk",
-      "description": "404",
-      "stars": null,
-      "pushed_at": null,
-      "language": null,
-      "audit_decision": "exclude",
-      "audit_label": "地址不存在",
-      "audit_reason": "README 中引用的该地址已不存在（HTTP 404），作者已转向 Adguard-Home-For-Magisk-Mod。",
-      "audit_checked_at": "2026-12-24",
-      "discovery_sources": [
         "GitHub 搜索",
-        "上游 README 引用"
+        "人工验证"
       ]
     },
     {
-      "full_name": "AdguardFilters/AdGuardFilters",
-      "repository": "https://github.com/AdguardFilters/AdGuardFilters",
-      "description": "404",
-      "stars": null,
-      "pushed_at": null,
+      "full_name": "notracking/hosts-blocklists",
+      "repository": "https://github.com/notracking/hosts-blocklists",
+      "description": "Automatically updated, moderated and optimized lists for blocking ads, trackers, malware and other garbage",
+      "stars": 2300,
+      "pushed_at": "2023-06-26T14:10:47Z",
       "language": null,
       "audit_decision": "exclude",
-      "audit_label": "地址不存在",
-      "audit_reason": "仓库地址不存在（HTTP 404），AdGuard 过滤规则实际由 AdguardTeam/FiltersRegistry 维护，未纳入本轮验证。",
-      "audit_checked_at": "2026-12-24",
-      "discovery_sources": [
-        "GitHub 搜索",
-        "上游 README 引用"
-      ]
-    },
-    {
-      "full_name": "EasyListChina/easylistchina",
-      "repository": "https://github.com/EasyListChina/easylistchina",
-      "description": "404",
-      "stars": null,
-      "pushed_at": null,
-      "language": null,
-      "audit_decision": "exclude",
-      "audit_label": "地址不存在",
-      "audit_reason": "仓库地址不存在（HTTP 404）；EasyList China 通过 easylist-downloads.adblockplus.org 分发，已收录在 EasyList 条目下。",
+      "audit_label": "上游已归档",
+      "audit_reason": "上游仓库已归档（2023-06）。",
       "audit_checked_at": "2026-12-24",
       "discovery_sources": [
         "GitHub 搜索",
@@ -121,19 +94,33 @@
       ]
     },
     {
-      "full_name": "CHIZI-0618/AdGuardHomeForMagisk",
-      "repository": "https://github.com/CHIZI-0618/AdGuardHomeForMagisk",
-      "description": "Build AdGuard Home DNS server by Magisk.",
-      "stars": 65,
-      "pushed_at": "2022-03-03T08:12:28Z",
-      "language": "Shell",
+      "full_name": "neoFelhz/neohosts",
+      "repository": "https://github.com/neoFelhz/neohosts",
+      "description": "规则订阅",
+      "stars": 1756,
+      "pushed_at": "2021-06-14T08:03:59Z",
       "audit_decision": "exclude",
-      "audit_label": "上游已归档",
-      "audit_reason": "上游仓库已归档（2022-03），由其他 AdGuard Home 模块取代。",
+      "audit_label": "未通过验证",
+      "audit_reason": "仓库内未找到可用的 hosts 规则文件，实测返回 HTTP 404，仓库自 2021-06 起无推送。",
       "audit_checked_at": "2026-12-24",
       "discovery_sources": [
         "GitHub 搜索",
-        "上游 README 引用"
+        "人工验证"
+      ]
+    },
+    {
+      "full_name": "E7KMbb/AD-hosts",
+      "repository": "https://github.com/E7KMbb/AD-hosts",
+      "description": "规则订阅",
+      "stars": 673,
+      "pushed_at": "2022-01-17T10:19:04Z",
+      "audit_decision": "exclude",
+      "audit_label": "未通过验证",
+      "audit_reason": "README 指向的 hosts 地址实测返回 HTTP 404，仓库自 2022-01 起无推送。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "人工验证"
       ]
     },
     {
@@ -153,15 +140,78 @@
       ]
     },
     {
-      "full_name": "notracking/hosts-blocklists",
-      "repository": "https://github.com/notracking/hosts-blocklists",
-      "description": "Automatically updated, moderated and optimized lists for blocking ads, trackers, malware and other garbage",
-      "stars": 2300,
-      "pushed_at": "2023-06-26T14:10:47Z",
-      "language": null,
+      "full_name": "CHIZI-0618/AdGuardHomeForMagisk",
+      "repository": "https://github.com/CHIZI-0618/AdGuardHomeForMagisk",
+      "description": "Build AdGuard Home DNS server by Magisk.",
+      "stars": 65,
+      "pushed_at": "2022-03-03T08:12:28Z",
+      "language": "Shell",
       "audit_decision": "exclude",
       "audit_label": "上游已归档",
-      "audit_reason": "上游仓库已归档（2023-06）。",
+      "audit_reason": "上游仓库已归档（2022-03），由其他 AdGuard Home 模块取代。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "上游 README 引用"
+      ]
+    },
+    {
+      "full_name": "guandasheng/TheBestAdrules",
+      "repository": "https://github.com/guandasheng/TheBestAdrules",
+      "description": "规则订阅",
+      "stars": 62,
+      "pushed_at": "2024-07-13T15:25:40Z",
+      "audit_decision": "exclude",
+      "audit_label": "未通过验证",
+      "audit_reason": "README 给出的 all.txt 实测返回 HTTP 404，且仓库自 2024-07 起无推送，未找到可验证的规则入口。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "人工验证"
+      ]
+    },
+    {
+      "full_name": "liuzq2002/AdGuardHomeForMagisk",
+      "repository": "https://github.com/liuzq2002/AdGuardHomeForMagisk",
+      "description": "地址不存在",
+      "stars": null,
+      "pushed_at": null,
+      "language": null,
+      "audit_decision": "exclude",
+      "audit_label": "地址不存在",
+      "audit_reason": "README 中引用的该地址已不存在（HTTP 404），作者已转向 Adguard-Home-For-Magisk-Mod。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "上游 README 引用"
+      ]
+    },
+    {
+      "full_name": "AdguardFilters/AdGuardFilters",
+      "repository": "https://github.com/AdguardFilters/AdGuardFilters",
+      "description": "地址不存在",
+      "stars": null,
+      "pushed_at": null,
+      "language": null,
+      "audit_decision": "exclude",
+      "audit_label": "地址不存在",
+      "audit_reason": "仓库地址不存在（HTTP 404）；AdGuard 过滤规则实际由 AdguardTeam/AdguardFilters 维护，已收录。",
+      "audit_checked_at": "2026-12-24",
+      "discovery_sources": [
+        "GitHub 搜索",
+        "上游 README 引用"
+      ]
+    },
+    {
+      "full_name": "EasyListChina/easylistchina",
+      "repository": "https://github.com/EasyListChina/easylistchina",
+      "description": "地址不存在",
+      "stars": null,
+      "pushed_at": null,
+      "language": null,
+      "audit_decision": "exclude",
+      "audit_label": "地址不存在",
+      "audit_reason": "仓库地址不存在（HTTP 404）；EasyList China 通过 easylist-downloads.adblockplus.org 分发，已收录在 EasyList 条目下。",
       "audit_checked_at": "2026-12-24",
       "discovery_sources": [
         "GitHub 搜索",
@@ -170,8 +220,8 @@
     }
   ],
   "audit": {
-    "checked_at": "2026-12-24T07:25:35.388568+00:00",
-    "promoted_count": 43,
+    "checked_at": "2026-12-24T08:22:06.436056+00:00",
+    "promoted_count": 69,
     "note": "验证记录：已检查但未进入正式目录的项目及原因。"
   }
 }

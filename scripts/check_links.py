@@ -19,6 +19,8 @@ def main():
             if target.startswith(SKIP):
                 continue
             path = target.split("#", 1)[0].split("?", 1)[0]
+            if path.endswith("feed.xml"):  # built by CI before deployment
+                continue
             if not path:
                 continue
             count += 1

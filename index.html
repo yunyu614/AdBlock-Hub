@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#ffffff"><meta name="description" content="去广告资源中心：检索 Android Root 去广告模块与去广告规则订阅，核对许可证、查看入口状态。">
+<meta name="theme-color" content="#ffffff"><meta name="description" content="去广告资源中心：按热度排序的 Android Root 去广告模块与去广告规则订阅索引，每一条都经过逐项验证。">
 <title>资源目录 · 去广告资源中心</title>
 <link rel="alternate" type="application/rss+xml" title="AdBlock Hub · 维护动态" href="./feed.xml">
 <link rel="stylesheet" href="./assets/rebuild-v5.css">
@@ -13,22 +13,26 @@
 <body>
 <main class="wrap catalog-page">
 <section class="dashboard-head"><div><h1>资源目录</h1><p id="catalogSummary">正在读取目录…</p></div><div class="dashboard-date" id="today"></div></section>
-<form class="dashboard-search" id="quickSearch"><svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><input id="search" name="q" type="search" placeholder="搜索名称、仓库、分类或用途" autocomplete="off"><button type="submit">搜索</button></form>
+<form class="dashboard-search" id="quickSearch"><svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><input id="search" name="q" type="search" placeholder="搜索名称、用途、可用工具或仓库" autocomplete="off"><button type="submit">搜索</button></form>
 <section class="dashboard-stats" aria-label="资源概览">
- <div class="dashboard-stat"><div class="dashboard-stat-value" id="moduleCount">—</div><div class="dashboard-stat-label">Root 模块</div></div>
+ <div class="dashboard-stat"><div class="dashboard-stat-value" id="moduleCount">—</div><div class="dashboard-stat-label">Root 模块与应用</div></div>
  <div class="dashboard-stat"><div class="dashboard-stat-value" id="subCount">—</div><div class="dashboard-stat-label">规则订阅</div></div>
  <div class="dashboard-stat"><div class="dashboard-stat-value" id="entryCount">—</div><div class="dashboard-stat-label">可用入口</div></div>
  <div class="dashboard-stat"><div class="dashboard-stat-value" id="failedCount">—</div><div class="dashboard-stat-label">入口异常</div></div>
 </section>
+<section class="dashboard-catalog top-block" id="top">
+ <div class="sectionhead"><div><h2>热度前十</h2><p>按 GitHub Star 数排序，点击查看详情</p></div></div>
+ <div id="topList" class="top-list"><div class="empty">正在加载…</div></div>
+</section>
 <section class="dashboard-catalog" id="catalog">
- <div class="sectionhead"><h2>资源目录</h2><p id="resultCount">正在读取目录…</p></div>
+ <div class="sectionhead"><h2>全部资源</h2><p id="resultCount">正在读取目录…</p></div>
  <div class="catalog-filters">
   <div class="chips" id="typeChips" role="group" aria-label="按资源类型筛选"></div>
   <div class="chips" id="categoryChips" role="group" aria-label="按分类筛选"></div>
-  <label class="sort-field">排序<select class="field" id="sort"><option value="default">默认</option><option value="stars">Star 数</option><option value="pushed">最近推送</option><option value="name">名称</option></select></label>
+  <label class="sort-field">排序<select class="field" id="sort"><option value="stars">综合排序（Star 优先）</option><option value="pushed">最近推送</option><option value="name">名称</option></select></label>
  </div>
  <div id="catalogRows" class="source-grid catalog-list"><div class="empty">正在加载目录…</div></div>
- <p class="catalog-footnote">每个条目都经过逐项验证：模块的发布包可下载，订阅地址可访问且文件内确有规则内容。入口可用不代表规则安全、有效或兼容，使用前请阅读详情页的许可证与风险提示。</p>
+ <p class="catalog-footnote">默认排序：先看 GitHub Star 数，Star 相同时最近推送的在前；卡片上的 # 编号即全站名次。每个条目都经过逐项验证：模块的发布包可下载，订阅地址可访问且文件内确有规则内容。热度高不代表适合你的设备，请结合「适合」和「可用于」两项选择。</p>
 </section>
 </main>
 <footer class="sitefoot wrap"><span>去广告资源索引 · 独立社区项目，与各上游作者无隶属关系</span><span>数据以公开仓库与作者声明为准 · <a href="./guide.html#review">收录与验证原则</a></span></footer>

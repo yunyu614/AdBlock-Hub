@@ -8,14 +8,18 @@
 
 ## 收录内容
 
-截至 2026-12-24，正式目录共 **43 个项目**：
+截至 2026-12-24，正式目录共 **69 个项目**：
 
 | 类型 | 数量 | 可用入口 | 说明 |
 |---|---|---|---|
-| Root 去广告模块 | 14 | 15 个下载直链 | KernelSU / Magisk / APatch 模块与 AdAway，下载直指上游 GitHub Release |
-| 去广告规则订阅 | 29 | 67 个规则地址 | Hosts、DNS 域名、AdGuard / Adblock、dnsmasq、Clash 等格式 |
+| Root 去广告模块与应用 | 21 | 22 个下载直链 | KernelSU / Magisk / APatch 模块、AdGuard Home 核心、免 Root 应用与 LSPosed 模块，下载直指上游 GitHub Release |
+| 去广告规则订阅 | 48 | 103 个规则地址 | Hosts、DNS 域名、AdGuard / Adblock、dnsmasq、Clash 等格式 |
 
-另有 **11 条验证记录**：已检查但未收录的项目及原因（订阅地址 404、仓库地址不存在、上游已归档等）。
+另有 **14 条验证记录**：已检查但未收录的项目及原因（订阅地址 404、仓库地址不存在、上游已归档等）。
+
+## 排序规则
+
+目录默认按 **GitHub Star 数从高到低**排列，Star 相同时最近推送的在前；卡片上的 `#编号` 即全站名次。首页另有「热度前十」。维护状态（持续维护 / 更新较少 / 已停更）、许可证和适用工具在卡片和详情页单独标出，方便结合自身设备选择。
 
 ## 每个项目是怎么验证的
 
@@ -26,7 +30,7 @@
 
 ## 快速开始
 
-1. 打开[资源目录](https://yunyu614.github.io/AdBlock-Hub/)，按「Root 模块」或「规则订阅」筛选。
+1. 打开[资源目录](https://yunyu614.github.io/AdBlock-Hub/)，默认按 Star 数排序；可按「Root 模块与应用」或「规则订阅」筛选。
 2. 点击项目进入详情页，查看许可证、最近推送、入口状态和注意事项。
 3. 模块：点击下载跳转到作者的 GitHub Release；订阅：复制地址后粘贴到 AdGuard Home、AdGuard、Clash 等工具。
 4. 详细步骤和规则格式说明见[使用手册](https://yunyu614.github.io/AdBlock-Hub/guide.html)。
@@ -35,7 +39,7 @@
 
 | 模块 | 页面 | 功能 |
 |---|---|---|
-| 工作台 | [资源目录](https://yunyu614.github.io/AdBlock-Hub/) | 按类型、分类筛选；搜索；查看入口状态并复制或下载 |
+| 工作台 | [资源目录](https://yunyu614.github.io/AdBlock-Hub/) | 热度前十；按 Star 排序的完整目录；按类型、分类筛选和搜索 |
 | 工作台 | [资源详情](https://yunyu614.github.io/AdBlock-Hub/source.html?id=anti-ad) | 订阅 / 下载入口、许可证、风险提示、入口检测与维护历史 |
 | 数据管理 | [资源对比](https://yunyu614.github.io/AdBlock-Hub/compare.html) | 最多选择三个项目并排比较 |
 | 数据管理 | [我的收藏](https://yunyu614.github.io/AdBlock-Hub/favorites.html) | 收藏只保存在当前浏览器 |

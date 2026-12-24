@@ -6,7 +6,8 @@ const date=v=>v?String(v).replace("T"," ").replace("Z"," UTC").slice(0,16):"未�
 const day=v=>v?String(v).slice(0,10):"未记录";
 const fmt=n=>n>=1000000?(n/1000000).toFixed(2)+"M":n>=10000?(n/1000).toFixed(1)+"万":String(n??"");
 const size=b=>b>=1048576?(b/1048576).toFixed(2)+" MB":b>=1024?(b/1024).toFixed(1)+" KB":b+" B";
-const TYPE={module:"Root 模块",subscription:"规则订阅"};
+const TYPE={module:"Root 模块 / 应用",subscription:"规则订阅"};
+const ACTIVITY={active:["持续维护","ok"],low:["更新较少","warn"],stale:["已停更","bad"],unknown:["维护状态未知",""]};
 const authorLabels={restricted:"作者明确限制传播",not_stated:"未发现明确传播限制",unknown:"传播限制待核验"};
 function kv(k,v){return '<div class="kv-row"><dt>'+k+'</dt><dd>'+v+'</dd></div>'}
 function link(url,text){return '<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(text)+' ↗</a>'}
@@ -15,12 +16,11 @@ function render(source,status,history){
   const isMod=source.resource_type==="module";
   const urls=source.subscription_urls||[],downloads=source.download_urls||[];
   const entryVerified=source.status==="listed"&&source.verification_status==="verified"&&(urls.length+downloads.length)>0;
-  const recommendation=source.recommendation_status==="recommended",caution=source.recommendation_status==="caution";
   const specialBadges=(source.special_badges||[]).map(x=>'<span class="pill">'+esc(x)+'</span>').join("");
   $("name").textContent=source.name;
   $("description").textContent=[TYPE[source.resource_type]||source.resource_type,source.category,source.repository].filter(Boolean).join(" · ");
-  $("badges").innerHTML='<span class="pill ok">已验证</span>'+(entryVerified?'<span class="pill ok">'+(isMod?"下载入口已验证":"订阅入口已验证")+'</span>':'')+(recommendation?'<span class="pill ok">推荐</span>':'')+(caution?'<span class="pill caution">需谨慎</span>':'')+specialBadges;
-  let out='<p class="notice">'+esc(source.summary||"")+'</p>';
+  $("badges").innerHTML='<span class="pill ok">已验证</span>'+(entryVerified?'<span class="pill ok">'+(isMod?"下载入口已验证":"订阅入口已验证")+'</span>':'')+specialBadges+(source.rank?'<span class="pill">全站第 '+esc(source.rank)+' 名</span>':'');
+  let out='<section class="panel"><h2>项目概览</h2><p>'+esc(source.summary||"")+'</p><dl class="kv">'+kv("全站名次","#"+esc(source.rank||"—")+"（GitHub ★ "+esc(Number(source.stars||0).toLocaleString())+"）")+kv("维护状态",esc((ACTIVITY[source.activity]||ACTIVITY.unknown)[0])+" · "+esc(day(source.pushed_at))+" 推送")+kv("适合",esc(source.use_case||"—"))+kv("可用于",esc((source.tools||[]).join("、")||"—"))+kv("分类",esc(source.category))+'</dl></section>';
   // Entry panel
   out+='<section class="panel"><h2>'+(isMod?"下载入口":"订阅入口")+'</h2>';
   if(entryVerified){
@@ -58,7 +58,7 @@ function render(source,status,history){
   if(status){
     const checks=status.checks||[],repoCheck=checks.find(x=>x.type==="repository");
     out+=kv("最近检测时间",esc(date(status.checked_at)))+kv("仓库页面",repoCheck&&repoCheck.ok?"可访问":"暂无仓库检测");
-    if(meta.ok||meta.previous){const m=meta.ok?meta:meta.previous;out+=kv("最近推送",esc(day(m.pushed_at)))+kv("GitHub Star",esc(Number(m.stars||0).toLocaleString()))+kv("GitHub 归档状态",m.archived?"已归档":"未归档")}
+    if(meta.ok||meta.previous){const m=meta.ok?meta:meta.previous;out+=kv("最近推送",esc(day(m.pushed_at||source.pushed_at)))+kv("GitHub Star",esc(Number(source.stars||m.stars||0).toLocaleString()))+kv("GitHub 归档状态",m.archived?"已归档":"未归档")}
     else out+=kv("仓库元数据","暂不可用");
   }
   out+='</dl><p class="hint">HTTP 检测只观察入口可访问性，不构成安全审计。</p></section>';
