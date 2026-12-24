@@ -1,0 +1,83 @@
+# 去广告资源中心（AdBlock Hub）
+
+**逐项验证过的 Android Root 去广告模块与去广告规则订阅索引。**
+
+- **[打开去广告资源中心](https://yunyu614.github.io/AdBlock-Hub/)**
+- **[使用手册](https://yunyu614.github.io/AdBlock-Hub/guide.html)**
+- **[验证记录](https://yunyu614.github.io/AdBlock-Hub/candidates.html)**
+
+## 收录内容
+
+截至 2026-12-24，正式目录共 **43 个项目**：
+
+| 类型 | 数量 | 可用入口 | 说明 |
+|---|---|---|---|
+| Root 去广告模块 | 14 | 15 个下载直链 | KernelSU / Magisk / APatch 模块与 AdAway，下载直指上游 GitHub Release |
+| 去广告规则订阅 | 29 | 67 个规则地址 | Hosts、DNS 域名、AdGuard / Adblock、dnsmasq、Clash 等格式 |
+
+另有 **11 条验证记录**：已检查但未收录的项目及原因（订阅地址 404、仓库地址不存在、上游已归档等）。
+
+## 每个项目是怎么验证的
+
+- **模块**：确认仓库存在且未归档，找到最新 Release 中与架构匹配的安装包，实测该文件可以下载。
+- **订阅**：实测每个规则地址返回 HTTP 200，并确认文件内容确实是规则而不是错误页面，同时记录当天的近似规则条数。
+- **未通过验证的不提供入口**：地址失效、无法确认内容或上游已停止维护的项目只记录在「验证记录」中。
+- 验证只说明入口此刻可用，**不代表**规则安全、有效或兼容。
+
+## 快速开始
+
+1. 打开[资源目录](https://yunyu614.github.io/AdBlock-Hub/)，按「Root 模块」或「规则订阅」筛选。
+2. 点击项目进入详情页，查看许可证、最近推送、入口状态和注意事项。
+3. 模块：点击下载跳转到作者的 GitHub Release；订阅：复制地址后粘贴到 AdGuard Home、AdGuard、Clash 等工具。
+4. 详细步骤和规则格式说明见[使用手册](https://yunyu614.github.io/AdBlock-Hub/guide.html)。
+
+## 页面导航
+
+| 模块 | 页面 | 功能 |
+|---|---|---|
+| 工作台 | [资源目录](https://yunyu614.github.io/AdBlock-Hub/) | 按类型、分类筛选；搜索；查看入口状态并复制或下载 |
+| 工作台 | [资源详情](https://yunyu614.github.io/AdBlock-Hub/source.html?id=anti-ad) | 订阅 / 下载入口、许可证、风险提示、入口检测与维护历史 |
+| 数据管理 | [资源对比](https://yunyu614.github.io/AdBlock-Hub/compare.html) | 最多选择三个项目并排比较 |
+| 数据管理 | [我的收藏](https://yunyu614.github.io/AdBlock-Hub/favorites.html) | 收藏只保存在当前浏览器 |
+| 数据管理 | [数据导出](https://yunyu614.github.io/AdBlock-Hub/export.html) | 下载 JSON / CSV，备份或恢复收藏 |
+| 运行维护 | [运行状态](https://yunyu614.github.io/AdBlock-Hub/status.html) | 查看每个入口的 HTTP 检测与上游仓库维护状态 |
+| 运行维护 | [维护历史](https://yunyu614.github.io/AdBlock-Hub/history.html) | 入口可用性、响应头与仓库推送的变化事件 |
+| 运行维护 | [RSS 维护动态](https://yunyu614.github.io/AdBlock-Hub/feed.xml) | 订阅公开维护事件 |
+| 验证与说明 | [验证记录](https://yunyu614.github.io/AdBlock-Hub/candidates.html) | 已检查但未收录的项目及原因 |
+| 验证与说明 | [使用手册](https://yunyu614.github.io/AdBlock-Hub/guide.html) | 模块与订阅的区别、导入步骤、格式说明、验证原则 |
+
+## 数据与自动化
+
+- `data/sources.json`：正式目录，含每个项目的入口地址、格式、验证日期与许可证信息。
+- `status/status.json`：最近一次仓库与入口检测结果。
+- `status/history.json`：维护变化事件。
+- `status/candidates.json`：验证记录（未收录项目及原因）。
+
+GitHub Actions 每天用 HTTP HEAD 检查全部入口，记录变化并部署网站。检测不下载、不保存任何第三方规则文件。
+
+## 本地检查
+
+```bash
+python scripts/validate_data.py
+python scripts/check_links.py
+python scripts/check_sources.py   # 需要 GITHUB_TOKEN 以提高 API 限额
+python scripts/build_feed.py
+python -m unittest discover -s tests -v
+```
+
+## 收录与验证原则
+
+详见[使用手册](https://yunyu614.github.io/AdBlock-Hub/guide.html#review)。要点：
+
+- 只整理公开项目元数据和作者公开发布的入口，不下载、修改或托管第三方规则文件或模块安装包。
+- 项目必须通过逐项验证才进入正式目录；未通过的记录原因，不提供入口。
+- 仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。
+- HTTP 可访问、Star 数高或最近有更新，都不能单独作为推荐依据。
+
+## 反馈与贡献
+
+欢迎提交新的去广告模块或规则订阅线索、修正失效入口或补充许可证信息。请提供上游仓库地址、作者公开发布的入口及出处。详见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+## 项目声明
+
+本项目是独立社区索引，与各上游作者及 AdGuard、Magisk、KernelSU 等项目没有隶属或背书关系。各模块与规则订阅的版权、许可和维护责任归其各自权利人。本站不保证任何第三方资源的安全性、准确性、有效性或兼容性。
