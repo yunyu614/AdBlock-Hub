@@ -59,7 +59,7 @@
 - `status/history.json`：维护变化事件。
 - `status/candidates.json`：验证记录（未收录项目及原因）。
 
-GitHub Actions 每天用 HTTP HEAD 检查全部入口，记录变化并部署网站。检测不下载、不保存任何第三方规则文件。
+GitHub Actions 每天用 HTTP HEAD 检查全部入口，记录变化并部署网站；同时通过 GitHub 仓库元数据刷新目录中的 Star、最近推送、维护状态、特殊标记和排名并写回 `data/sources.json`。日常自动检测只做可用性与响应头监测，不重新下载或解析规则正文；规则内容核验发生在收录时。检测不下载、不保存任何第三方规则文件。
 
 ## 本地检查
 
@@ -68,6 +68,7 @@ python scripts/validate_data.py
 python scripts/check_links.py
 python scripts/check_sources.py   # 需要 GITHUB_TOKEN 以提高 API 限额
 python scripts/build_feed.py
+node tests/test_catalog_model.js
 python -m unittest discover -s tests -v
 ```
 
@@ -76,7 +77,7 @@ python -m unittest discover -s tests -v
 详见[使用手册](https://yunyu614.github.io/AdBlock-Hub/guide.html#review)。要点：
 
 - 只整理公开项目元数据和作者公开发布的入口，不下载、修改或托管第三方规则文件或模块安装包。
-- 项目必须通过逐项验证才进入正式目录；未通过的记录原因，不提供入口。
+- 入口通过核验才提供可用入口；许可证或传播限制尚未确认的条目标为 `needs_review`，只作档案记录且不提供入口。入口不可用或无法核验的项目记录原因，不进入目录。
 - 仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。
 - HTTP 可访问、Star 数高或最近有更新，都不能单独作为推荐依据。
 

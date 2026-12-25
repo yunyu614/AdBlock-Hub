@@ -3,6 +3,7 @@
 import os
 import re
 from pathlib import Path
+from urllib.parse import unquote
 
 ROOT = Path(__file__).resolve().parents[1]
 SKIP = ("http://", "https://", "mailto:", "#", "data:")
@@ -15,16 +16,21 @@ def main():
     count = 0
     for page in pages:
         text = page.read_text(encoding="utf-8")
-        for target in re.findall(r'(?:href|src)="([^"]+)"', text):
+        for target in re.findall(r'(?:href|src|data-file)="([^"]+)"', text):
             if target.startswith(SKIP):
                 continue
-            path = target.split("#", 1)[0].split("?", 1)[0]
+            path = unquote(target.split("#", 1)[0].split("?", 1)[0])
             if path.endswith("feed.xml"):  # built by CI before deployment
                 continue
             if not path:
                 continue
+            if path.startswith("./"):
+                path = path[2:]
+            path = path.lstrip("/")
+            if not path:
+                continue
             count += 1
-            resolved = ROOT / path.lstrip("./")
+            resolved = ROOT / path
             if not resolved.exists():
                 missing.append(f"{page.name}: {target}")
     scripts = list((ROOT / "assets").glob("*.js"))

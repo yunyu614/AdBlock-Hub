@@ -107,6 +107,74 @@ def check_endpoint_metadata(url, previous=None):
     return current
 
 
+DYNAMIC_BADGES = {"特定地区规则", "更新较少", "已停更", "持续维护", "许可证待核验", "1000+ Star", "5000+ Star"}
+
+
+def activity_for(pushed_at, now):
+    if not pushed_at:
+        return "unknown"
+    try:
+        pushed = datetime.fromisoformat(str(pushed_at).replace("Z", "+00:00"))
+    except (TypeError, ValueError):
+        return "unknown"
+    if pushed.tzinfo is None:
+        pushed = pushed.replace(tzinfo=timezone.utc)
+    days = (now - pushed).days
+    if days < 180:
+        return "active"
+    if days < 730:
+        return "low"
+    return "stale"
+
+
+def badges_for(source, stars, activity):
+    badges = []
+    if source.get("region") == "regional":
+        badges.append("特定地区规则")
+    if activity == "low":
+        badges.append("更新较少")
+    elif activity == "stale":
+        badges.append("已停更")
+    if (source.get("review") or {}).get("license_status") == "unknown":
+        badges.append("许可证待核验")
+    if stars >= 5000:
+        badges.append("5000+ Star")
+    elif stars >= 1000:
+        badges.append("1000+ Star")
+    badges.extend(item for item in source.get("special_badges", []) if item not in DYNAMIC_BADGES)
+    return badges
+
+
+def sync_catalog_metadata(sources, results, now=None):
+    """Refresh catalog metadata and ranking from the latest repository snapshot."""
+    now = now or datetime.now(timezone.utc)
+    by_id = {result["id"]: result for result in results}
+    for source in sources:
+        repo_metadata = (by_id.get(source["id"]) or {}).get("repo_metadata") or {}
+        if repo_metadata.get("ok"):
+            stars = repo_metadata.get("stars")
+            if isinstance(stars, int) and stars >= 0:
+                source["stars"] = stars
+            if repo_metadata.get("pushed_at"):
+                source["pushed_at"] = repo_metadata["pushed_at"]
+        stars = int(source.get("stars") or 0)
+        weight = float(source.get("sort_weight") or 1)
+        source["sort_score"] = round(stars * weight, 3)
+        activity = activity_for(source.get("pushed_at"), now)
+        source["activity"] = activity
+        badges = badges_for(source, stars, activity)
+        if badges:
+            source["special_badges"] = badges
+        else:
+            source.pop("special_badges", None)
+    ordered = sorted(sources, key=lambda item: str(item.get("id", "")))
+    ordered.sort(key=lambda item: str(item.get("pushed_at") or ""), reverse=True)
+    ordered.sort(key=lambda item: float(item.get("sort_score", 0)), reverse=True)
+    for index, source in enumerate(ordered, 1):
+        source["rank"] = index
+    sources[:] = ordered
+
+
 def main():
     sources = load_sources()
     previous, old_by_id = {}, {}
@@ -133,7 +201,7 @@ def main():
         for item in urls:
             current = {**item, **check(item["url"])}
             old = previous.get((source["id"], item["url"]), {})
-            if item["type"] == "subscription":
+            if item["type"] in {"subscription", "download"}:
                 current["endpoint_metadata"] = check_endpoint_metadata(item["url"], old.get("endpoint_metadata"))
                 time.sleep(0.15)
             if current["ok"]:
@@ -157,6 +225,7 @@ def main():
                         "repository_checks_ok": all(c["ok"] for c in checks if c["type"] == "repository"),
                         "subscription_checks_ok": all(c["ok"] for c in entry_checks) if entry_checks else None,
                         "all_checks_ok": all(c["ok"] for c in checks)})
+    sync_catalog_metadata(sources, results)
     history = {"events": []}
     if HISTORY.exists():
         try:
@@ -173,21 +242,25 @@ def main():
         if old_repo.get("archived") is not None and new_repo.get("archived") is not None and old_repo.get("archived") != new_repo.get("archived"):
             events.append({"at": checked_at, "type": "repository_archive", "source_id": result["id"], "source_name": source.get("name"), "repository": source.get("repository"), "summary": "GitHub 仓库归档状态发生变化", "old": {"archived": old_repo.get("archived")}, "new": {"archived": new_repo.get("archived")}})
         for current in result.get("checks", []):
-            if current.get("type") != "subscription":
+            if current.get("type") not in {"subscription", "download"}:
                 continue
+            entry_label = "订阅入口" if current.get("type") == "subscription" else "下载入口"
             old = previous.get((result["id"], current.get("url")), {})
             old_meta, new_meta = old.get("endpoint_metadata") or {}, current.get("endpoint_metadata") or {}
             keys = ("etag", "last_modified", "content_length")
             if new_meta.get("change_state") == "changed":
-                events.append({"at": checked_at, "type": "endpoint_headers", "source_id": result["id"], "source_name": source.get("name"), "repository": source.get("repository"), "url": current.get("url"), "summary": "订阅入口响应头发生变化（可能有上游更新）", "old": {k: old_meta.get(k) for k in keys}, "new": {k: new_meta.get(k) for k in keys}})
+                events.append({"at": checked_at, "type": "endpoint_headers", "source_id": result["id"], "source_name": source.get("name"), "repository": source.get("repository"), "url": current.get("url"), "summary": entry_label + "响应头发生变化（可能有上游更新）", "old": {k: old_meta.get(k) for k in keys}, "new": {k: new_meta.get(k) for k in keys}})
             if old.get("ok") is not None and current.get("ok") is not None and old["ok"] != current["ok"]:
                 events.append({"at": checked_at, "type": "endpoint_availability", "source_id": result["id"], "source_name": source.get("name"), "repository": source.get("repository"), "url": current.get("url"), "summary": "入口 HTTP 可用状态发生变化", "old": {"ok": old.get("ok"), "http_status": old.get("http_status")}, "new": {"ok": current.get("ok"), "http_status": current.get("http_status")}})
     events.sort(key=lambda item: item.get("at", ""), reverse=True)
     HISTORY.parent.mkdir(parents=True, exist_ok=True)
     HISTORY.write_text(json.dumps({"generated_at": checked_at, "retained_events": min(len(events), HISTORY_LIMIT), "note": "仅记录仓库维护元数据、入口 URL 的 HTTP 状态和 HEAD 响应头变化；不保存规则文件内容。", "events": events[:HISTORY_LIMIT]}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    sources_text = json.dumps(sources, ensure_ascii=False, indent=2) + "\n"
+    if not SOURCES.exists() or SOURCES.read_text(encoding="utf-8") != sources_text:
+        SOURCES.write_text(sources_text, encoding="utf-8")
     OUTPUT.write_text(json.dumps({
         "checked_at": checked_at,
-        "note": "GitHub repository metadata tracks archive state and maintenance timestamps. All entry availability checks use HEAD only and never fall back to GET. HTTP availability checks do not test rule correctness, safety or compatibility. failure_streak counts consecutive failed checks.",
+        "note": "GitHub repository metadata tracks archive state, maintenance timestamps, stars, activity and ranking. All entry availability checks use HEAD only and never fall back to GET. HTTP availability checks do not test rule correctness, safety or compatibility. failure_streak counts consecutive failed checks.",
         "results": results}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     failed = sum(1 for r in results for c in r["checks"] if not c["ok"])
     print(f"Checked {len(sources)} entries, {sum(len(r['checks']) for r in results)} URLs, {failed} failures.")

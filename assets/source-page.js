@@ -9,18 +9,34 @@ const size=b=>b>=1048576?(b/1048576).toFixed(2)+" MB":b>=1024?(b/1024).toFixed(1
 const TYPE={module:"Root 模块 / 应用",subscription:"规则订阅"};
 const ACTIVITY={active:["持续维护","ok"],low:["更新较少","warn"],stale:["已停更","bad"],unknown:["维护状态未知",""]};
 const authorLabels={restricted:"作者明确限制传播",not_stated:"未发现明确传播限制",unknown:"传播限制待核验"};
+const STATUS_LABEL={listed:"已收录可用",needs_review:"许可证待核验",archived:"已归档",restricted:"限制传播",broken:"入口异常"};
+function activityOf(iso){
+  if(!iso)return "unknown";
+  const days=Math.floor((Date.now()-Date.parse(iso))/86400000);
+  if(Number.isNaN(days))return "unknown";
+  if(days<180)return "active";
+  if(days<730)return "low";
+  return "stale";
+}
+function branchPath(branch){return String(branch||"HEAD").split("/").map(encodeURIComponent).join("/")}
 function kv(k,v){return '<div class="kv-row"><dt>'+k+'</dt><dd>'+v+'</dd></div>'}
 function link(url,text){return '<a href="'+esc(url)+'" target="_blank" rel="noopener">'+esc(text)+' ↗</a>'}
 function render(source,status,history){
-  const r=source.review||{},meta=(status&&status.repo_metadata)||{},flags=r.risk_flags||[];
+  const r=source.review||{},rawMeta=(status&&status.repo_metadata)||{},meta=rawMeta.ok?rawMeta:{},flags=r.risk_flags||[];
   const isMod=source.resource_type==="module";
   const urls=source.subscription_urls||[],downloads=source.download_urls||[];
   const entryVerified=source.status==="listed"&&source.verification_status==="verified"&&(urls.length+downloads.length)>0;
-  const specialBadges=(source.special_badges||[]).map(x=>'<span class="pill">'+esc(x)+'</span>').join("");
+  const liveMeta=meta.ok?meta:(rawMeta.previous||{});
+  const livePushed=liveMeta.pushed_at||source.pushed_at;
+  const liveStars=liveMeta.stars!==undefined&&Number.isFinite(Number(liveMeta.stars))?Number(liveMeta.stars):Number(source.stars||0);
+  const activity=activityOf(livePushed);
+  const statusLabel=STATUS_LABEL[source.status]||source.status;
+  const statusTone=source.status==="listed"?"ok":source.status==="needs_review"?"caution":"";
+  const specialBadges=(source.special_badges||[]).filter(x=>x!==statusLabel).map(x=>'<span class="pill">'+esc(x)+'</span>').join("");
   $("name").textContent=source.name;
   $("description").textContent=[TYPE[source.resource_type]||source.resource_type,source.category,source.repository].filter(Boolean).join(" · ");
-  $("badges").innerHTML='<span class="pill ok">已验证</span>'+(entryVerified?'<span class="pill ok">'+(isMod?"下载入口已验证":"订阅入口已验证")+'</span>':'')+specialBadges+(source.rank?'<span class="pill">全站第 '+esc(source.rank)+' 名</span>':'');
-  let out='<section class="panel"><h2>项目概览</h2><p>'+esc(source.summary||"")+'</p><dl class="kv">'+kv("全站名次","#"+esc(source.rank||"—")+"（GitHub ★ "+esc(Number(source.stars||0).toLocaleString())+"）")+kv("维护状态",esc((ACTIVITY[source.activity]||ACTIVITY.unknown)[0])+" · "+esc(day(source.pushed_at))+" 推送")+kv("适合",esc(source.use_case||"—"))+kv("可用于",esc((source.tools||[]).join("、")||"—"))+kv("分类",esc(source.category)+(source.subcategory&&source.subcategory!==source.category?" · "+esc(source.subcategory):""))+kv("适用地区",esc(source.region_label||"—")+(source.region==="regional"?"（排序权重 ×"+esc(source.sort_weight)+"）":""))+'</dl></section>';
+  $("badges").innerHTML='<span class="pill '+statusTone+'">'+esc(statusLabel)+'</span>'+specialBadges+(source.rank?'<span class="pill">全站第 '+esc(source.rank)+' 名</span>':'');
+  let out='<section class="panel"><h2>项目概览</h2><p>'+esc(source.summary||"")+'</p><dl class="kv">'+kv("全站名次","#"+esc(source.rank||"—")+"（GitHub ★ "+esc(liveStars.toLocaleString())+"）")+kv("维护状态",esc((ACTIVITY[activity]||ACTIVITY.unknown)[0])+" · "+esc(day(livePushed))+" 推送")+kv("适合",esc(source.use_case||"—"))+kv("可用于",esc((source.tools||[]).join("、")||"—"))+kv("分类",esc(source.category)+(source.subcategory&&source.subcategory!==source.category?" · "+esc(source.subcategory):""))+kv("适用地区",esc(source.region_label||"—")+(source.region==="regional"?"（排序权重 ×"+esc(source.sort_weight)+"）":""))+'</dl></section>';
   // Entry panel
   out+='<section class="panel"><h2>'+(isMod?"下载入口":"订阅入口")+'</h2>';
   if(entryVerified){
@@ -41,7 +57,7 @@ function render(source,status,history){
       out+='<p class="hint">规则条数为验证当日的近似统计（按有效行计数），会随上游更新变化。本站只链接作者托管的入口，不复制或镜像规则文件。</p>';
     }
   }else{
-    out+='<p class="notice">该条目当前不提供站内入口。未通过验证的项目不会提供订阅地址或下载链接。</p>';
+    out+='<p class="notice">'+(source.status==="needs_review"?"该条目许可证或传播限制尚待核验，当前只作档案展示，不提供站内入口。":"该条目当前不提供站内入口；未通过验证的项目不会提供订阅地址或下载链接。")+'</p>';
   }
   out+='</section>';
   out+='<div class="grid detail-grid"><section class="panel"><h2>使用前请留意</h2>';
@@ -49,7 +65,7 @@ function render(source,status,history){
   if(isMod)out+='<div class="flag">Root 模块会修改系统网络 / hosts 行为，请先阅读上游安装说明并做好备份</div>';
   out+='<p class="hint">风险提示来自公开说明和人工整理记录，不是代码或规则内容审计。未找到许可证不等于违法，也不代表允许转载或再分发。</p></section>';
   out+='<section class="panel"><h2>许可证与来源</h2><dl class="kv">'+kv("许可证",esc(r.license_label||"待核验"))+kv("作者传播限制",esc(authorLabels[r.author_restriction]||"待核验"))+kv("核验说明",esc(r.evidence_note||"暂无具体说明"))+'</dl><p class="links">';
-  const links=[link(source.repository,"打开上游仓库"),link(source.repository+"/blob/"+encodeURIComponent(meta.default_branch||"HEAD")+"/LICENSE","查看许可证文件（如存在）")];
+  const links=[link(source.repository,"打开上游仓库"),link(source.repository+"/blob/"+branchPath(liveMeta.default_branch)+"/LICENSE","查看许可证文件（若存在）")];
   out+=links.join("")+'</p></section></div>';
   out+='<section class="panel"><h2>目录信息</h2><dl class="kv">'+kv("资源类型",esc(TYPE[source.resource_type]||source.resource_type))+kv("分类",esc(source.category)+(source.subcategory&&source.subcategory!==source.category?" · "+esc(source.subcategory):""))+kv("适用地区",esc(source.region_label||"—")+(source.region==="regional"?"（排序权重 ×"+esc(source.sort_weight)+"）":""))+kv("目录核验来源",esc(source.verified_from||"未记录"))+kv("目录核验日期",esc(day(source.verified_at)))+kv("目录说明",esc(source.notes||"暂无说明"));
   if(source.verification_note)out+=kv("入口核验说明",esc(source.verification_note));
@@ -58,7 +74,7 @@ function render(source,status,history){
   if(status){
     const checks=status.checks||[],repoCheck=checks.find(x=>x.type==="repository");
     out+=kv("最近检测时间",esc(date(status.checked_at)))+kv("仓库页面",repoCheck&&repoCheck.ok?"可访问":"暂无仓库检测");
-    if(meta.ok||meta.previous){const m=meta.ok?meta:meta.previous;out+=kv("最近推送",esc(day(m.pushed_at||source.pushed_at)))+kv("GitHub Star",esc(Number(source.stars||m.stars||0).toLocaleString()))+kv("GitHub 归档状态",m.archived?"已归档":"未归档")}
+    if(meta.ok||rawMeta.previous){const m=liveMeta;out+=kv("最近推送",esc(day(m.pushed_at||livePushed)))+kv("GitHub Star",esc(Number(m.stars!==undefined?m.stars:liveStars).toLocaleString()))+kv("GitHub 归档状态",m.archived?"已归档":"未归档")}
     else out+=kv("仓库元数据","暂不可用");
   }
   out+='</dl><p class="hint">HTTP 检测只观察入口可访问性，不构成安全审计。</p></section>';

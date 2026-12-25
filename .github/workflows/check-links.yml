@@ -32,13 +32,13 @@ jobs:
         run: python scripts/check_sources.py
       - name: Commit status
         run: |
-          git add status/status.json status/history.json
-          if git diff --cached --quiet -- status/status.json status/history.json; then
+          git add data/sources.json status/status.json status/history.json
+          if git diff --cached --quiet -- data/sources.json status/status.json status/history.json; then
             echo "No status changes."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "chore: update entry link status"
+          git commit -m "chore: update entry link status and catalog metadata"
           git pull --rebase origin main
           git push

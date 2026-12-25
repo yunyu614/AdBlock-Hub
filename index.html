@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#ffffff"><meta name="description" content="去广告资源中心：按热度排序的 Android Root 去广告模块与去广告规则订阅索引，每一条都经过逐项验证。">
+<meta name="theme-color" content="#ffffff"><meta name="description" content="去广告资源中心：按热度排序的 Android Root 去广告模块与去广告规则订阅索引，逐项标注入口、验证与许可证状态。">
 <title>资源目录 · 去广告资源中心</title>
 <link rel="alternate" type="application/rss+xml" title="AdBlock Hub · 维护动态" href="./feed.xml">
 <link rel="stylesheet" href="./assets/rebuild-v5.css">
@@ -25,19 +25,24 @@
  <div id="topList" class="top-list"><div class="empty">正在加载…</div></div>
 </section>
 <section class="dashboard-catalog" id="catalog">
- <div class="sectionhead"><h2>全部资源</h2><p id="resultCount">正在读取目录…</p></div>
+ <div class="sectionhead"><h2>全部资源</h2><p id="resultCount" aria-live="polite">正在读取目录…</p></div>
  <div class="catalog-filters">
   <div class="chips" id="typeChips" role="group" aria-label="按资源类型筛选"></div>
   <div class="chips" id="categoryChips" role="group" aria-label="按分类筛选"></div>
-  <label class="sort-field check-field" title="隐藏仅面向特定语种地区的规则"><input type="checkbox" id="hideRegional"> 隐藏特定地区规则</label>
-  <label class="sort-field">排序<select class="field" id="sort"><option value="stars">综合排序（Star × 地区权重）</option><option value="pushed">最近推送</option><option value="name">名称</option></select></label>
+  <div class="catalog-filter-row">
+   <label class="sort-field check-field" title="只显示已核验并开放下载或复制入口的项目"><input type="checkbox" id="onlyUsable"> 仅看可用入口</label>
+   <label class="sort-field check-field" title="隐藏仅面向特定语种地区的规则"><input type="checkbox" id="hideRegional"> 隐藏特定地区规则</label>
+   <label class="sort-field">排序<select class="field" id="sort"><option value="stars">综合排序（Star × 地区权重）</option><option value="pushed">最近推送</option><option value="name">名称</option></select></label>
+   <button class="clear-filters" id="clearFilters" type="button" hidden>清空筛选</button>
+  </div>
  </div>
  <div id="catalogRows" class="source-grid catalog-list"><div class="empty">正在加载目录…</div></div>
- <p class="catalog-footnote">默认排序：GitHub Star 数 × 地区权重，分数相同时最近推送的在前；卡片上的 # 编号即全站名次。国际通用和中文项目权重为 1，只面向某一语种地区的规则（如越南语、土耳其语站点）权重为 0.2，排序靠后，Star 数本身不变。每个条目都经过逐项验证：模块的发布包可下载，订阅地址可访问且文件内确有规则内容。热度高不代表适合你的设备，请结合「适合」和「可用于」两项选择。</p>
+ <p class="catalog-footnote">默认排序：GitHub Star 数 × 地区权重，分数相同时最近推送的在前；卡片上的 # 编号即全站名次，Star 数和最近推送取自最近一次检测快照。国际通用和中文项目权重为 1，只面向某一语种地区的规则（如越南语、土耳其语站点）权重为 0.2，排序靠后，Star 数本身不变。标为「可用入口」的条目已核验并开放下载或复制入口；「许可证待核验」的条目仅作档案展示，不提供入口。热度高不代表适合你的设备，请结合「适合」和「可用于」两项选择。</p>
 </section>
 </main>
 <footer class="sitefoot wrap"><span>去广告资源索引 · 独立社区项目，与各上游作者无隶属关系</span><span>数据以公开仓库与作者声明为准 · <a href="./guide.html#review">收录与验证原则</a></span></footer>
 <script src="./assets/favorites-store.js"></script><script src="./assets/clipboard.js"></script>
+<script src="./assets/catalog-model.js"></script>
 <script src="./assets/index-page.js"></script>
 <script src="./assets/workspace-v6.js"></script>
 </body></html>

@@ -5,13 +5,13 @@
 <link rel="stylesheet" href="./assets/legacy-compat-v10.css">
 <link rel="stylesheet" href="./assets/workspace-v6.css">
 <link rel="stylesheet" href="./assets/site-v11.css"></head>
-<body><header class="hub-top"><div class="hub-shell hub-topin"><a class="hub-brand" href="./"><span class="hub-mark">A</span><span>去广告资源导航<small>SUBSCRIPTION HUB</small></span></a><nav class="hub-nav"><a href="./">订阅目录</a><a href="./status.html">状态中心</a><a href="./guide.html">项目指南</a></nav></div></header>
+<body>
 <main class="hub-shell hub-main"><section class="hub-hero"><div class="hub-kicker">DATA PORTABILITY</div><h1>数据导出与收藏迁移</h1><p>下载本站公开索引数据，或备份 / 恢复保存在当前浏览器中的收藏。收藏数据只保存在本地，不会上传到服务器。</p></section>
 <div class="hub-grid">
-<article class="hub-card"><h3>正式目录 JSON</h3><p class="hub-small hub-muted">公开项目元数据及登记的作者公开入口，不包含规则文件内容。</p><button class="hub-btn primary" data-file="sources.json">下载 JSON</button></article>
-<article class="hub-card"><h3>入口状态 JSON</h3><p class="hub-small hub-muted">最近一次 HTTP 检测与仓库元数据快照。</p><button class="hub-btn primary" data-file="status/status.json">下载 JSON</button></article>
-<article class="hub-card"><h3>维护历史 JSON</h3><p class="hub-small hub-muted">公开线路和上游仓库元数据变化事件。</p><button class="hub-btn primary" data-file="status/history.json">下载 JSON</button></article>
-<article class="hub-card"><h3>验证记录 JSON</h3><p class="hub-small hub-muted">已检查但未收录的项目及原因，不含导入直链。</p><button class="hub-btn primary" data-file="status/candidates.json">下载 JSON</button></article>
+<article class="hub-card"><h3>正式目录 JSON</h3><p class="hub-small hub-muted">公开项目元数据及登记的作者公开入口，不包含规则文件内容。</p><a class="hub-btn primary" href="./data/sources.json" download>下载 JSON</a></article>
+<article class="hub-card"><h3>入口状态 JSON</h3><p class="hub-small hub-muted">最近一次 HTTP 检测与仓库元数据快照。</p><a class="hub-btn primary" href="./status/status.json" download>下载 JSON</a></article>
+<article class="hub-card"><h3>维护历史 JSON</h3><p class="hub-small hub-muted">公开线路和上游仓库元数据变化事件。</p><a class="hub-btn primary" href="./status/history.json" download>下载 JSON</a></article>
+<article class="hub-card"><h3>验证记录 JSON</h3><p class="hub-small hub-muted">已检查但未收录的项目及原因，不含导入直链。</p><a class="hub-btn primary" href="./status/candidates.json" download>下载 JSON</a></article>
 <article class="hub-card"><h3>正式目录 CSV</h3><p class="hub-small hub-muted">适合使用电子表格查看的基础索引字段。</p><button class="hub-btn primary" id="csv">导出 CSV</button></article>
 <article class="hub-card" id="favorites"><h3>我的收藏</h3><p class="hub-small hub-muted">只读写当前浏览器 localStorage 中的收藏 ID。</p><div class="hub-actions"><button class="hub-btn primary" id="fav-export">备份收藏</button><label class="hub-btn" for="fav-import">恢复收藏</label><input id="fav-import" type="file" accept="application/json,.json" class="export-file-input"></div><div class="hub-small hub-muted" id="fav-count">正在读取收藏…</div></article>
 </div>

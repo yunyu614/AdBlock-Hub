@@ -2,7 +2,7 @@
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#ffffff"><meta name="description" content="GKD 社区订阅的线路可用性与仓库维护监测。">
+<meta name="theme-color" content="#ffffff"><meta name="description" content="去广告资源入口的可用性与上游仓库维护状态监测。">
 <title>运行状态 · 去广告资源中心</title>
 <link rel="stylesheet" href="./assets/rebuild-v5.css">
 <link rel="stylesheet" href="./assets/workspace-v6.css">
@@ -10,7 +10,7 @@
 </head>
 <body><main class="wrap status-page">
 <section class="dashboard-head"><div><h1>运行状态</h1><p id="checked">检测时间读取中</p></div><a class="btn" href="./history.html">查看变更历史 →</a></section>
-<div class="dashboard-stats" aria-label="状态概览"><div class="dashboard-stat"><div class="dashboard-stat-value" id="total">—</div><div class="dashboard-stat-label">正式目录项目</div></div><div class="dashboard-stat"><div class="dashboard-stat-value" id="healthy">—</div><div class="dashboard-stat-label">入口正常</div></div><div class="dashboard-stat"><div class="dashboard-stat-value" id="failed">—</div><div class="dashboard-stat-label">入口异常</div></div><div class="dashboard-stat"><div class="dashboard-stat-value" id="archived">—</div><div class="dashboard-stat-label">仓库已归档</div></div></div>
+<div class="dashboard-stats" aria-label="状态概览"><div class="dashboard-stat"><div class="dashboard-stat-value" id="total">—</div><div class="dashboard-stat-label">目录条目</div></div><div class="dashboard-stat"><div class="dashboard-stat-value" id="healthy">—</div><div class="dashboard-stat-label">入口正常</div></div><div class="dashboard-stat"><div class="dashboard-stat-value" id="failed">—</div><div class="dashboard-stat-label">入口异常</div></div><div class="dashboard-stat"><div class="dashboard-stat-value" id="archived">—</div><div class="dashboard-stat-label">仓库已归档</div></div></div>
 <div class="status-tools"><input class="field" id="q" type="search" placeholder="搜索项目 / 作者 / 仓库"><select class="field" id="sort"><option value="name">按名称</option><option value="failed">故障优先</option><option value="checked">最近检测</option><option value="pushed">最近更新</option></select></div>
 <div class="chips" id="filterChips" role="group" aria-label="按线路状态筛选"></div>
 <div class="sectionhead"><h2>资源入口检查清单</h2><p id="count">正在读取状态…</p></div><div id="rows" class="listing"><div class="empty">读取状态数据…</div></div>

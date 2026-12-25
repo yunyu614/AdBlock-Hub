@@ -45,5 +45,7 @@ jobs:
       - name: Check JavaScript syntax
         run: |
           for script in assets/*.js; do node --check "$script"; echo "OK $script"; done
+      - name: Run catalog model tests
+        run: node tests/test_catalog_model.js
       - name: Check internal links
         run: python scripts/check_links.py

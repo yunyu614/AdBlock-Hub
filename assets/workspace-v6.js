@@ -25,10 +25,6 @@
   ecosystem:'<circle cx="12" cy="12" r="3"/><path d="M12 2v4m0 12v4M2 12h4m12 0h4M4.9 4.9l2.8 2.8m8.6 8.6 2.8 2.8m0-14.2-2.8 2.8m-8.6 8.6-2.8 2.8"/>',
   rules:'<path d="m5 12 4 4L19 6"/><circle cx="12" cy="12" r="9"/>',
   export:'<path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/>',
-  export:'<path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/>',
-  export:'<path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/>',
-  export:'<path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/>',
-  export:'<path d="M12 3v12m-5-5 5 5 5-5M4 21h16"/>',
   github:'<path d="M9 19c-4.5 1.5-4.5-2.5-6-3m12 6v-3.9a3.4 3.4 0 0 0-.9-2.7c3-.3 6.1-1.5 6.1-6.7a5.2 5.2 0 0 0-1.4-3.6 4.8 4.8 0 0 0-.1-3.6S17.5 1.2 15 3a13.2 13.2 0 0 0-6 0C6.5 1.2 4.3 2.5 4.3 2.5a4.8 4.8 0 0 0-.1 3.6A5.2 5.2 0 0 0 2.8 9.7c0 5.2 3.1 6.4 6.1 6.7A3.4 3.4 0 0 0 8 19v3"/>'
  };
  const iconSvg=key=>'<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">'+(iconPaths[key]||iconPaths.source)+'</svg>';
