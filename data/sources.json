@@ -76,7 +76,7 @@
     "kind": "subscription",
     "status": "needs_review",
     "activity": "active",
-    "stars": 33219,
+    "stars": 33224,
     "pushed_at": "2026-12-24T23:03:12Z",
     "created_at": "2021-12-06T09:06:28Z",
     "subscription_urls": [
@@ -123,7 +123,7 @@
       "许可证待核验",
       "5000+ Star"
     ],
-    "sort_score": 33219.0,
+    "sort_score": 33224.0,
     "rank": 2
   },
   {
@@ -143,7 +143,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 31649,
+    "stars": 31650,
     "pushed_at": "2026-12-23T03:10:46Z",
     "created_at": "2012-04-12T20:22:50Z",
     "subscription_urls": [
@@ -181,7 +181,7 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 31649.0,
+    "sort_score": 31650.0,
     "rank": 3
   },
   {
@@ -202,7 +202,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 30118,
+    "stars": 30120,
     "pushed_at": "2026-12-24T19:32:21Z",
     "created_at": "2022-04-25T07:13:09Z",
     "subscription_urls": [
@@ -256,7 +256,7 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 30118.0,
+    "sort_score": 30120.0,
     "rank": 4
   },
   {
@@ -274,7 +274,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 29872,
+    "stars": 29873,
     "pushed_at": "2026-12-24T22:37:20Z",
     "created_at": "2020-07-30T23:53:49Z",
     "subscription_urls": [
@@ -312,7 +312,7 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 29872.0,
+    "sort_score": 29873.0,
     "rank": 5
   },
   {
@@ -332,7 +332,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 21279,
+    "stars": 21280,
     "pushed_at": "2026-12-25T01:04:26Z",
     "created_at": "2019-12-10T03:19:35Z",
     "subscription_urls": [
@@ -370,7 +370,7 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 21279.0,
+    "sort_score": 21280.0,
     "rank": 6
   },
   {
@@ -390,7 +390,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "stale",
-    "stars": 11175,
+    "stars": 11176,
     "pushed_at": "2024-03-19T11:51:12Z",
     "created_at": "2016-10-11T08:13:52Z",
     "subscription_urls": [
@@ -440,7 +440,7 @@
       "已停更",
       "5000+ Star"
     ],
-    "sort_score": 11175.0,
+    "sort_score": 11176.0,
     "rank": 7
   },
   {
@@ -462,7 +462,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 11068,
+    "stars": 11069,
     "pushed_at": "2026-12-22T23:24:50Z",
     "created_at": "2015-10-22T08:59:28Z",
     "subscription_urls": [
@@ -518,7 +518,7 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 11068.0,
+    "sort_score": 11069.0,
     "rank": 8
   },
   {
@@ -601,7 +601,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 8004,
+    "stars": 8005,
     "pushed_at": "2026-12-24T21:12:35Z",
     "created_at": "2022-05-19T06:58:44Z",
     "subscription_urls": [
@@ -657,7 +657,7 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 8004.0,
+    "sort_score": 8005.0,
     "rank": 10
   },
   {
@@ -677,7 +677,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 7104,
+    "stars": 7106,
     "pushed_at": "2026-12-19T03:29:40Z",
     "created_at": "2023-03-23T06:27:21Z",
     "subscription_urls": [
@@ -724,7 +724,7 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 7104.0,
+    "sort_score": 7106.0,
     "rank": 11
   },
   {
@@ -745,7 +745,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 7090,
+    "stars": 7091,
     "pushed_at": "2026-12-02T03:21:57Z",
     "created_at": "2023-03-03T07:32:42Z",
     "subscription_urls": [
@@ -800,7 +800,7 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 7090.0,
+    "sort_score": 7091.0,
     "rank": 12
   },
   {
@@ -966,7 +966,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 6011,
-    "pushed_at": "2026-12-24T02:53:01Z",
+    "pushed_at": "2026-12-25T02:44:45Z",
     "created_at": "2023-01-25T12:58:06Z",
     "subscription_urls": [
       {
@@ -1090,7 +1090,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 4688,
-    "pushed_at": "2026-12-24T22:24:18Z",
+    "pushed_at": "2026-12-25T04:32:49Z",
     "created_at": "2014-08-05T09:12:41Z",
     "subscription_urls": [
       {
@@ -1223,7 +1223,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 3719,
-    "pushed_at": "2026-12-24T22:25:29Z",
+    "pushed_at": "2026-12-25T04:12:50Z",
     "created_at": "2021-08-06T03:20:11Z",
     "subscription_urls": [
       {
@@ -1431,8 +1431,8 @@
     "kind": "subscription",
     "status": "needs_review",
     "activity": "active",
-    "stars": 3263,
-    "pushed_at": "2026-12-25T02:22:57Z",
+    "stars": 3264,
+    "pushed_at": "2026-12-25T04:40:05Z",
     "created_at": "2016-05-15T18:01:18Z",
     "subscription_urls": [
       {
@@ -1478,7 +1478,7 @@
       "许可证待核验",
       "1000+ Star"
     ],
-    "sort_score": 3263.0,
+    "sort_score": 3264.0,
     "rank": 22
   },
   {
@@ -1497,7 +1497,7 @@
     "kind": "module",
     "status": "listed",
     "activity": "active",
-    "stars": 3140,
+    "stars": 3144,
     "pushed_at": "2026-12-20T15:22:08Z",
     "created_at": "2026-02-10T04:35:15Z",
     "subscription_urls": [],
@@ -1538,7 +1538,7 @@
         "app-github-arm64-v8a-release.apk"
       ]
     },
-    "sort_score": 3140.0,
+    "sort_score": 3144.0,
     "rank": 23
   },
   {
@@ -1677,7 +1677,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "low",
-    "stars": 2554,
+    "stars": 2555,
     "pushed_at": "2026-04-29T17:49:46Z",
     "created_at": "2022-10-29T14:33:23Z",
     "subscription_urls": [
@@ -1718,7 +1718,7 @@
       "更新较少",
       "1000+ Star"
     ],
-    "sort_score": 2554.0,
+    "sort_score": 2555.0,
     "rank": 26
   },
   {
@@ -1816,7 +1816,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 2379,
-    "pushed_at": "2026-12-25T01:55:36Z",
+    "pushed_at": "2026-12-25T04:20:16Z",
     "created_at": "2025-07-17T02:31:45Z",
     "subscription_urls": [
       {
@@ -2216,7 +2216,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 2015,
+    "stars": 2016,
     "pushed_at": "2026-12-22T07:27:32Z",
     "created_at": "2021-06-07T09:36:56Z",
     "subscription_urls": [
@@ -2262,7 +2262,7 @@
     "special_badges": [
       "1000+ Star"
     ],
-    "sort_score": 2015.0,
+    "sort_score": 2016.0,
     "rank": 34
   },
   {
@@ -2600,7 +2600,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 1477,
-    "pushed_at": "2026-12-25T02:12:49Z",
+    "pushed_at": "2026-12-25T04:11:04Z",
     "created_at": "2018-08-30T13:34:41Z",
     "subscription_urls": [
       {
@@ -3536,7 +3536,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 555,
-    "pushed_at": "2026-12-24T22:25:00Z",
+    "pushed_at": "2026-12-25T04:09:10Z",
     "created_at": "2020-04-07T12:30:17Z",
     "subscription_urls": [
       {
@@ -3843,7 +3843,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 452,
-    "pushed_at": "2026-12-24T21:02:04Z",
+    "pushed_at": "2026-12-25T03:57:37Z",
     "created_at": "2023-03-15T10:29:32Z",
     "subscription_urls": [
       {
@@ -3888,6 +3888,63 @@
     "sort_weight": 1.0,
     "sort_score": 452.0,
     "rank": 59
+  },
+  {
+    "id": "adguardcert",
+    "resource_type": "module",
+    "name": "AdGuard Cert（adguardcert）",
+    "repository": "https://github.com/AdguardTeam/adguardcert",
+    "summary": "AdGuard 官方的 Magisk 模块，把 AdGuard 的 CA 证书装为系统证书，让所有应用都能走 HTTPS 过滤。",
+    "use_case": "想让 AdGuard 过滤 HTTPS 广告的 Root 用户",
+    "tools": [
+      "Magisk",
+      "AdGuard Android"
+    ],
+    "category": "Root 去广告模块",
+    "category_group": "Root 去广告模块",
+    "kind": "module",
+    "status": "listed",
+    "activity": "active",
+    "stars": 437,
+    "pushed_at": "2026-12-04T13:30:43Z",
+    "created_at": "2022-03-28T11:39:23Z",
+    "subscription_urls": [],
+    "download_urls": [
+      {
+        "label": "adguardcert-v2.3.zip",
+        "url": "https://github.com/AdguardTeam/adguardcert/releases/download/v2.3/adguardcert-v2.3.zip",
+        "size": 6070
+      }
+    ],
+    "release": {
+      "tag": "v2.3",
+      "published_at": "2026-12-04T13:30:40Z"
+    },
+    "formats": [],
+    "max_rules": 0,
+    "notes": "配合 AdGuard Android 应用使用。",
+    "review": {
+      "license_status": "declared",
+      "license_label": "MIT",
+      "author_restriction": "not_stated",
+      "risk_flags": [],
+      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（MIT）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
+    },
+    "verified_from": "GitHub Releases 资产",
+    "verified_at": "2026-12-24",
+    "verification_status": "verified",
+    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
+    "subcategory": "前置 / 辅助模块",
+    "region": "global",
+    "region_label": "国际通用",
+    "sort_weight": 1.0,
+    "module": {
+      "assets": [
+        "adguardcert-v2.3.zip"
+      ]
+    },
+    "sort_score": 437.0,
+    "rank": 60
   },
   {
     "id": "cname-cloaked-trackers",
@@ -3949,63 +4006,6 @@
     "region": "global",
     "region_label": "国际通用",
     "sort_weight": 1.0,
-    "sort_score": 436.0,
-    "rank": 60
-  },
-  {
-    "id": "adguardcert",
-    "resource_type": "module",
-    "name": "AdGuard Cert（adguardcert）",
-    "repository": "https://github.com/AdguardTeam/adguardcert",
-    "summary": "AdGuard 官方的 Magisk 模块，把 AdGuard 的 CA 证书装为系统证书，让所有应用都能走 HTTPS 过滤。",
-    "use_case": "想让 AdGuard 过滤 HTTPS 广告的 Root 用户",
-    "tools": [
-      "Magisk",
-      "AdGuard Android"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "listed",
-    "activity": "active",
-    "stars": 436,
-    "pushed_at": "2026-12-04T13:30:43Z",
-    "created_at": "2022-03-28T11:39:23Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "adguardcert-v2.3.zip",
-        "url": "https://github.com/AdguardTeam/adguardcert/releases/download/v2.3/adguardcert-v2.3.zip",
-        "size": 6070
-      }
-    ],
-    "release": {
-      "tag": "v2.3",
-      "published_at": "2026-12-04T13:30:40Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "配合 AdGuard Android 应用使用。",
-    "review": {
-      "license_status": "declared",
-      "license_label": "MIT",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（MIT）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "前置 / 辅助模块",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "module": {
-      "assets": [
-        "adguardcert-v2.3.zip"
-      ]
-    },
     "sort_score": 436.0,
     "rank": 61
   },
@@ -4091,7 +4091,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 425,
-    "pushed_at": "2026-12-24T18:18:26Z",
+    "pushed_at": "2026-12-25T04:41:29Z",
     "created_at": "2023-01-18T13:05:21Z",
     "subscription_urls": [
       {
@@ -4223,7 +4223,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 407,
-    "pushed_at": "2026-12-24T21:59:22Z",
+    "pushed_at": "2026-12-25T02:31:38Z",
     "created_at": "2019-10-04T16:32:40Z",
     "subscription_urls": [
       {
@@ -4395,7 +4395,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 383,
-    "pushed_at": "2026-12-25T01:16:55Z",
+    "pushed_at": "2026-12-25T02:58:22Z",
     "created_at": "2024-08-02T15:44:48Z",
     "subscription_urls": [
       {
@@ -4458,7 +4458,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 376,
-    "pushed_at": "2026-12-25T02:15:42Z",
+    "pushed_at": "2026-12-25T04:39:43Z",
     "created_at": "2018-02-02T11:26:03Z",
     "subscription_urls": [
       {
@@ -4521,7 +4521,7 @@
     "status": "needs_review",
     "activity": "active",
     "stars": 369,
-    "pushed_at": "2026-12-25T01:27:22Z",
+    "pushed_at": "2026-12-25T04:20:26Z",
     "created_at": "2020-09-29T08:51:33Z",
     "subscription_urls": [
       {
@@ -4578,7 +4578,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 338,
-    "pushed_at": "2026-12-24T21:18:13Z",
+    "pushed_at": "2026-12-25T04:08:51Z",
     "created_at": "2023-03-30T03:39:03Z",
     "subscription_urls": [
       {
@@ -4698,7 +4698,7 @@
     "kind": "module",
     "status": "listed",
     "activity": "active",
-    "stars": 336,
+    "stars": 337,
     "pushed_at": "2026-11-08T18:35:43Z",
     "created_at": "2026-10-23T21:42:20Z",
     "subscription_urls": [],
@@ -4736,7 +4736,7 @@
         "Hush-2.0.7.apk"
       ]
     },
-    "sort_score": 336.0,
+    "sort_score": 337.0,
     "rank": 73
   },
   {
@@ -4943,7 +4943,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 292,
-    "pushed_at": "2026-12-25T01:03:35Z",
+    "pushed_at": "2026-12-25T04:37:24Z",
     "created_at": "2023-03-16T19:38:31Z",
     "subscription_urls": [
       {
@@ -5014,7 +5014,7 @@
     "kind": "subscription",
     "status": "needs_review",
     "activity": "active",
-    "stars": 274,
+    "stars": 275,
     "pushed_at": "2026-12-24T07:26:02Z",
     "created_at": "2026-06-24T11:37:20Z",
     "subscription_urls": [
@@ -5052,7 +5052,7 @@
     "special_badges": [
       "许可证待核验"
     ],
-    "sort_score": 274.0,
+    "sort_score": 275.0,
     "rank": 78
   },
   {
@@ -5072,8 +5072,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 273,
-    "pushed_at": "2026-12-25T01:02:46Z",
+    "stars": 274,
+    "pushed_at": "2026-12-25T03:03:48Z",
     "created_at": "2026-10-05T09:43:54Z",
     "subscription_urls": [
       {
@@ -5116,7 +5116,7 @@
     "region": "cn",
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
-    "sort_score": 273.0,
+    "sort_score": 274.0,
     "rank": 79
   },
   {
@@ -5460,7 +5460,7 @@
     "kind": "subscription",
     "status": "needs_review",
     "activity": "stale",
-    "stars": 157,
+    "stars": 158,
     "pushed_at": "2024-12-20T00:59:39Z",
     "created_at": "2019-02-22T09:08:53Z",
     "subscription_urls": [
@@ -5501,7 +5501,7 @@
       "已停更",
       "许可证待核验"
     ],
-    "sort_score": 157.0,
+    "sort_score": 158.0,
     "rank": 85
   },
   {
@@ -5520,7 +5520,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 156,
-    "pushed_at": "2026-12-25T00:43:13Z",
+    "pushed_at": "2026-12-25T04:36:05Z",
     "created_at": "2024-08-21T00:47:04Z",
     "subscription_urls": [
       {
@@ -5804,7 +5804,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 703,
-    "pushed_at": "2026-12-24T04:01:08Z",
+    "pushed_at": "2026-12-25T03:47:33Z",
     "created_at": "2019-01-02T09:00:17Z",
     "subscription_urls": [
       {
@@ -5999,7 +5999,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 124,
-    "pushed_at": "2026-12-25T02:21:49Z",
+    "pushed_at": "2026-12-25T02:31:25Z",
     "created_at": "2024-08-05T19:29:38Z",
     "subscription_urls": [
       {
@@ -6301,7 +6301,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 116,
+    "stars": 117,
     "pushed_at": "2026-12-24T22:39:21Z",
     "created_at": "2022-09-29T06:57:45Z",
     "subscription_urls": [
@@ -6344,7 +6344,7 @@
     "region": "cn",
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
-    "sort_score": 116.0,
+    "sort_score": 117.0,
     "rank": 99
   },
   {
@@ -7214,7 +7214,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 74,
+    "stars": 75,
     "pushed_at": "2026-12-23T08:30:23Z",
     "created_at": "2019-03-04T15:12:44Z",
     "subscription_urls": [
@@ -7249,7 +7249,7 @@
     "region": "global",
     "region_label": "国际通用",
     "sort_weight": 1.0,
-    "sort_score": 74.0,
+    "sort_score": 75.0,
     "rank": 114
   },
   {
@@ -7271,7 +7271,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 70,
-    "pushed_at": "2026-12-24T15:23:58Z",
+    "pushed_at": "2026-12-25T04:37:44Z",
     "created_at": "2026-10-13T10:03:10Z",
     "subscription_urls": [],
     "download_urls": [
