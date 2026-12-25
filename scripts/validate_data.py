@@ -41,6 +41,11 @@ def validate_sources(sources):
                 assert isinstance(entry.get("rule_count"), int) and entry["rule_count"] > 0, f"{item['id']}: missing rule_count"
         review = item.get("review") or {}
         assert review.get("license_status") in {"declared", "unknown"}, f"{item['id']}: bad license_status"
+        if item["status"] == "listed":
+            assert item["verification_status"] == "verified", f"{item['id']}: listed must be verified"
+            assert review.get("license_status") == "declared", f"{item['id']}: listed license must be declared"
+        if item["status"] == "restricted":
+            assert not item.get("subscription_urls") and not item.get("download_urls"), f"{item['id']}: restricted must have no usable entry"
 
 
 def main():
