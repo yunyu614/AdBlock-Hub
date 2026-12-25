@@ -8,12 +8,12 @@
 
 ## 收录内容
 
-截至 2026-12-24，正式目录共 **163 个项目**：
+正式目录共 **163 个项目**，其中 **114 个已核验可用**（listed），另有 **49 个许可证待核验**（needs_review，暂不提供下载/复制入口，不计入可用数）；作者明确禁止传播的项目按 restricted 档案处理（特殊标注、无入口无直链），目前无此类条目：
 
 | 类型 | 数量 | 可用入口 | 说明 |
 |---|---|---|---|
-| Root 去广告模块与应用 | 37 | 38 个下载直链 | KernelSU / Magisk / APatch 模块、AdGuard Home 核心、免 Root 应用与 LSPosed 模块，下载直指上游 GitHub Release |
-| 去广告规则订阅 | 126 | 218 个规则地址 | Hosts、DNS 域名、AdGuard / Adblock、dnsmasq、Clash 等格式 |
+| Root 去广告模块与应用 | 28（另 9 个待核验） | 29 个下载直链 | KernelSU / Magisk / APatch 模块、AdGuard Home 核心、免 Root 应用与 LSPosed 模块，下载直指上游 GitHub Release |
+| 去广告规则订阅 | 86（另 40 个待核验） | 159 个规则地址 | Hosts、DNS 域名、AdGuard / Adblock、dnsmasq、Clash 等格式 |
 
 另有 **30 条验证记录**：已检查但未收录的项目及原因（订阅地址 404、仓库地址不存在、上游已归档等）。
 
