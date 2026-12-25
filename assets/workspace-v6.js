@@ -10,6 +10,7 @@
    {label:'项目与设置',tone:'',items:[['https://github.com/yunyu614/AdBlock-Hub#收录与验证原则','收录规则','✓','rules'],[repo,'GitHub 项目仓库','↗','github']]}
   ];
  const active=path==='index.html'?'home':(path==='feed.xml'?'feed':path.replace('.html',''));
+ const pageTitles={home:'资源目录',source:'资源详情',compare:'资源对比',favorites:'我的收藏',export:'数据导出',status:'运行状态',history:'维护历史',candidates:'验证记录',guide:'使用手册'};
  const iconPaths={
   home:'<path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>',
   source:'<path d="M5 3h14v18H5z"/><path d="M8 7h8M8 11h8M8 15h5"/>',
@@ -36,6 +37,7 @@
  const aside=document.createElement('aside');aside.className='workspace-sidebar';aside.id='workspace-sidebar';aside.setAttribute('aria-label','主导航');
   aside.innerHTML='<div class="workspace-sidebar-brand">'+brand+'</div><nav class="workspace-nav">'+groups.map(g=>'<section class="workspace-nav-group" data-tone="'+g.tone+'"><div class="workspace-nav-label">'+g.label+'</div>'+g.items.map(([href,label,icon,key])=>'<a href="'+href+'" '+(key===active?'aria-current="page"':'')+'><span class="nav-icon">'+iconSvg(key)+'</span><span>'+label+'</span></a>').join('')+'</section>').join('')+'</nav><div class="workspace-sidebar-foot">独立社区索引 · 与各上游作者无隶属关系<br>数据以公开仓库与作者声明为准</div>';
  const top=document.createElement('header');top.className='workspace-topbar';top.innerHTML='<button class="workspace-menu-button" type="button" aria-label="打开站点导航菜单" aria-expanded="false" aria-controls="workspace-sidebar"><span class="menu-glyph" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-label">导航菜单</span></button>'+brand+'<div class="workspace-top-actions"><a href="./">工作台</a><a class="workspace-github workspace-star-cta" data-star-cta href="'+repo+'" target="_blank" rel="noopener noreferrer" aria-label="在 GitHub 打开项目并点 Star">'+star+'<span class="workspace-star-full">给项目 Star</span><span class="workspace-star-short">Star</span><span class="star-cta-arrow" aria-hidden="true">↗</span></a></div>';
+ top.insertAdjacentHTML('afterbegin','<div class="workspace-crumb" aria-current="page">'+(pageTitles[active]||'去广告资源中心')+'</div>');
  const overlay=document.createElement('div');overlay.className='workspace-overlay';overlay.setAttribute('aria-hidden','true');
  document.body.insertBefore(aside,document.body.firstChild);document.body.insertBefore(top,document.body.firstChild);document.body.appendChild(overlay);
  const button=top.querySelector('button');
