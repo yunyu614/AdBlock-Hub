@@ -17,7 +17,7 @@
     "kind": "module",
     "status": "listed",
     "activity": "active",
-    "stars": 39563,
+    "stars": 39584,
     "pushed_at": "2026-12-25T10:50:09Z",
     "created_at": "2016-07-06T10:31:47Z",
     "subscription_urls": [],
@@ -58,7 +58,7 @@
         "AdGuardHome_linux_arm64.tar.gz"
       ]
     },
-    "sort_score": 39563.0,
+    "sort_score": 39584.0,
     "rank": 1
   },
   {
@@ -76,8 +76,8 @@
     "kind": "subscription",
     "status": "needs_review",
     "activity": "active",
-    "stars": 33250,
-    "pushed_at": "2026-12-25T23:02:30Z",
+    "stars": 33265,
+    "pushed_at": "2026-12-26T23:02:28Z",
     "created_at": "2021-12-06T09:06:28Z",
     "subscription_urls": [
       {
@@ -123,7 +123,7 @@
       "许可证待核验",
       "5000+ Star"
     ],
-    "sort_score": 33250.0,
+    "sort_score": 33265.0,
     "rank": 2
   },
   {
@@ -143,8 +143,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 31661,
-    "pushed_at": "2026-12-23T03:10:46Z",
+    "stars": 31666,
+    "pushed_at": "2026-12-26T21:05:04Z",
     "created_at": "2012-04-12T20:22:50Z",
     "subscription_urls": [
       {
@@ -181,7 +181,7 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 31661.0,
+    "sort_score": 31666.0,
     "rank": 3
   },
   {
@@ -202,8 +202,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 30164,
-    "pushed_at": "2026-12-26T08:21:29Z",
+    "stars": 30203,
+    "pushed_at": "2026-12-27T08:17:54Z",
     "created_at": "2022-04-25T07:13:09Z",
     "subscription_urls": [
       {
@@ -256,7 +256,7 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 30164.0,
+    "sort_score": 30203.0,
     "rank": 4
   },
   {
@@ -274,8 +274,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 29878,
-    "pushed_at": "2026-12-25T22:34:56Z",
+    "stars": 29885,
+    "pushed_at": "2026-12-27T05:50:33Z",
     "created_at": "2020-07-30T23:53:49Z",
     "subscription_urls": [
       {
@@ -312,7 +312,7 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 29878.0,
+    "sort_score": 29885.0,
     "rank": 5
   },
   {
@@ -332,8 +332,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 21288,
-    "pushed_at": "2026-12-26T02:38:48Z",
+    "stars": 21295,
+    "pushed_at": "2026-12-26T22:04:55Z",
     "created_at": "2019-12-10T03:19:35Z",
     "subscription_urls": [
       {
@@ -370,7 +370,7 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 21288.0,
+    "sort_score": 21295.0,
     "rank": 6
   },
   {
@@ -390,7 +390,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "stale",
-    "stars": 11176,
+    "stars": 11177,
     "pushed_at": "2024-03-19T11:51:12Z",
     "created_at": "2016-10-11T08:13:52Z",
     "subscription_urls": [
@@ -440,7 +440,7 @@
       "已停更",
       "5000+ Star"
     ],
-    "sort_score": 11176.0,
+    "sort_score": 11177.0,
     "rank": 7
   },
   {
@@ -462,7 +462,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 11070,
+    "stars": 11071,
     "pushed_at": "2026-12-25T23:06:02Z",
     "created_at": "2015-10-22T08:59:28Z",
     "subscription_urls": [
@@ -518,7 +518,7 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 11070.0,
+    "sort_score": 11071.0,
     "rank": 8
   },
   {
@@ -538,8 +538,8 @@
     "kind": "module",
     "status": "listed",
     "activity": "active",
-    "stars": 9776,
-    "pushed_at": "2026-11-11T10:34:54Z",
+    "stars": 9782,
+    "pushed_at": "2026-12-26T19:24:02Z",
     "created_at": "2012-07-15T15:34:47Z",
     "subscription_urls": [],
     "download_urls": [
@@ -579,7 +579,7 @@
         "AdAway-6.1.4-20241027.apk"
       ]
     },
-    "sort_score": 9776.0,
+    "sort_score": 9782.0,
     "rank": 9
   },
   {
@@ -601,8 +601,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 8006,
-    "pushed_at": "2026-12-26T05:21:56Z",
+    "stars": 8010,
+    "pushed_at": "2026-12-27T05:08:07Z",
     "created_at": "2022-05-19T06:58:44Z",
     "subscription_urls": [
       {
@@ -657,75 +657,8 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 8006.0,
+    "sort_score": 8010.0,
     "rank": 10
-  },
-  {
-    "id": "acl4ssr",
-    "resource_type": "subscription",
-    "name": "ACL4SSR",
-    "repository": "https://github.com/ACL4SSR/ACL4SSR",
-    "summary": "SSR 去广告 ACL 规则与 Clash 规则碎片，适合代理工具分流。",
-    "use_case": "使用代理工具并想去广告的用户",
-    "tools": [
-      "SSR",
-      "Clash",
-      "mihomo"
-    ],
-    "category": "代理与路由器规则",
-    "category_group": "代理与路由器规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 7111,
-    "pushed_at": "2026-12-26T04:08:08Z",
-    "created_at": "2023-03-23T06:27:21Z",
-    "subscription_urls": [
-      {
-        "label": "onlybanAD.acl",
-        "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Acl/onlybanAD.acl",
-        "format": "acl",
-        "format_label": "SSR ACL 格式",
-        "rule_count": 1839,
-        "bytes": 45828
-      },
-      {
-        "label": "BanEasyListChina.yaml",
-        "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/BanEasyListChina.yaml",
-        "format": "clash",
-        "format_label": "Clash / mihomo 格式",
-        "rule_count": 5577,
-        "bytes": 182319
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "Clash / mihomo 格式",
-      "SSR ACL 格式"
-    ],
-    "max_rules": 5577,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "CC BY-SA 4.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（CC-BY-SA-4.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "代理工具规则",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "5000+ Star"
-    ],
-    "sort_score": 7111.0,
-    "rank": 11
   },
   {
     "id": "awavenue",
@@ -745,8 +678,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 7102,
-    "pushed_at": "2026-12-26T06:44:20Z",
+    "stars": 7131,
+    "pushed_at": "2026-12-26T16:31:43Z",
     "created_at": "2023-03-03T07:32:42Z",
     "subscription_urls": [
       {
@@ -800,7 +733,74 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 7102.0,
+    "sort_score": 7131.0,
+    "rank": 11
+  },
+  {
+    "id": "acl4ssr",
+    "resource_type": "subscription",
+    "name": "ACL4SSR",
+    "repository": "https://github.com/ACL4SSR/ACL4SSR",
+    "summary": "SSR 去广告 ACL 规则与 Clash 规则碎片，适合代理工具分流。",
+    "use_case": "使用代理工具并想去广告的用户",
+    "tools": [
+      "SSR",
+      "Clash",
+      "mihomo"
+    ],
+    "category": "代理与路由器规则",
+    "category_group": "代理与路由器规则",
+    "kind": "subscription",
+    "status": "listed",
+    "activity": "active",
+    "stars": 7113,
+    "pushed_at": "2026-12-27T03:50:42Z",
+    "created_at": "2023-03-23T06:27:21Z",
+    "subscription_urls": [
+      {
+        "label": "onlybanAD.acl",
+        "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Acl/onlybanAD.acl",
+        "format": "acl",
+        "format_label": "SSR ACL 格式",
+        "rule_count": 1839,
+        "bytes": 45828
+      },
+      {
+        "label": "BanEasyListChina.yaml",
+        "url": "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/master/Clash/Providers/BanEasyListChina.yaml",
+        "format": "clash",
+        "format_label": "Clash / mihomo 格式",
+        "rule_count": 5577,
+        "bytes": 182319
+      }
+    ],
+    "download_urls": [],
+    "release": null,
+    "formats": [
+      "Clash / mihomo 格式",
+      "SSR ACL 格式"
+    ],
+    "max_rules": 5577,
+    "notes": "",
+    "review": {
+      "license_status": "declared",
+      "license_label": "CC BY-SA 4.0",
+      "author_restriction": "not_stated",
+      "risk_flags": [],
+      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（CC-BY-SA-4.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
+    },
+    "verified_from": "上游仓库或官方 CDN 的规则文件",
+    "verified_at": "2026-12-24",
+    "verification_status": "verified",
+    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
+    "subcategory": "代理工具规则",
+    "region": "cn",
+    "region_label": "中文 / 国内优先",
+    "sort_weight": 1.0,
+    "special_badges": [
+      "5000+ Star"
+    ],
+    "sort_score": 7113.0,
     "rank": 12
   },
   {
@@ -821,7 +821,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 6257,
+    "stars": 6262,
     "pushed_at": "2026-12-20T03:27:59Z",
     "created_at": "2022-08-27T15:27:05Z",
     "subscription_urls": [
@@ -867,7 +867,7 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 6257.0,
+    "sort_score": 6262.0,
     "rank": 13
   },
   {
@@ -885,8 +885,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 6231,
-    "pushed_at": "2026-12-26T07:06:15Z",
+    "stars": 6237,
+    "pushed_at": "2026-12-27T08:33:51Z",
     "created_at": "2016-04-01T11:41:37Z",
     "subscription_urls": [
       {
@@ -947,7 +947,7 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 6231.0,
+    "sort_score": 6237.0,
     "rank": 14
   },
   {
@@ -965,8 +965,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 6020,
-    "pushed_at": "2026-12-26T02:31:38Z",
+    "stars": 6025,
+    "pushed_at": "2026-12-27T01:48:03Z",
     "created_at": "2023-01-25T12:58:06Z",
     "subscription_urls": [
       {
@@ -1003,7 +1003,7 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 6020.0,
+    "sort_score": 6025.0,
     "rank": 15
   },
   {
@@ -1023,7 +1023,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 5269,
+    "stars": 5268,
     "pushed_at": "2026-12-10T00:01:18Z",
     "created_at": "2016-03-04T21:03:47Z",
     "subscription_urls": [
@@ -1069,7 +1069,7 @@
     "special_badges": [
       "5000+ Star"
     ],
-    "sort_score": 5269.0,
+    "sort_score": 5268.0,
     "rank": 16
   },
   {
@@ -1089,8 +1089,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 4691,
-    "pushed_at": "2026-12-26T08:18:24Z",
+    "stars": 4693,
+    "pushed_at": "2026-12-27T08:14:36Z",
     "created_at": "2014-08-05T09:12:41Z",
     "subscription_urls": [
       {
@@ -1143,7 +1143,7 @@
     "special_badges": [
       "1000+ Star"
     ],
-    "sort_score": 4691.0,
+    "sort_score": 4693.0,
     "rank": 17
   },
   {
@@ -1164,7 +1164,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 4608,
+    "stars": 4613,
     "pushed_at": "2026-11-30T16:00:25Z",
     "created_at": "2020-10-25T15:10:30Z",
     "subscription_urls": [
@@ -1202,7 +1202,7 @@
     "special_badges": [
       "1000+ Star"
     ],
-    "sort_score": 4608.0,
+    "sort_score": 4613.0,
     "rank": 18
   },
   {
@@ -1223,7 +1223,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 3721,
-    "pushed_at": "2026-12-26T04:10:55Z",
+    "pushed_at": "2026-12-27T03:52:31Z",
     "created_at": "2021-08-06T03:20:11Z",
     "subscription_urls": [
       {
@@ -1296,7 +1296,7 @@
     "kind": "subscription",
     "status": "needs_review",
     "activity": "active",
-    "stars": 3711,
+    "stars": 3710,
     "pushed_at": "2026-10-12T04:51:31Z",
     "created_at": "2021-08-29T18:14:49Z",
     "subscription_urls": [
@@ -1351,7 +1351,7 @@
       "许可证待核验",
       "1000+ Star"
     ],
-    "sort_score": 3711.0,
+    "sort_score": 3710.0,
     "rank": 20
   },
   {
@@ -1371,7 +1371,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 3273,
-    "pushed_at": "2026-12-25T12:27:08Z",
+    "pushed_at": "2026-12-26T13:24:50Z",
     "created_at": "2016-11-19T14:52:07Z",
     "subscription_urls": [],
     "download_urls": [
@@ -1432,7 +1432,7 @@
     "status": "needs_review",
     "activity": "active",
     "stars": 3265,
-    "pushed_at": "2026-12-26T08:39:37Z",
+    "pushed_at": "2026-12-27T08:43:18Z",
     "created_at": "2016-05-15T18:01:18Z",
     "subscription_urls": [
       {
@@ -1497,8 +1497,8 @@
     "kind": "module",
     "status": "listed",
     "activity": "active",
-    "stars": 3147,
-    "pushed_at": "2026-12-20T15:22:08Z",
+    "stars": 3152,
+    "pushed_at": "2026-12-27T05:19:51Z",
     "created_at": "2026-02-10T04:35:15Z",
     "subscription_urls": [],
     "download_urls": [
@@ -1538,7 +1538,7 @@
         "app-github-arm64-v8a-release.apk"
       ]
     },
-    "sort_score": 3147.0,
+    "sort_score": 3152.0,
     "rank": 23
   },
   {
@@ -1557,7 +1557,7 @@
     "kind": "module",
     "status": "listed",
     "activity": "low",
-    "stars": 2830,
+    "stars": 2832,
     "pushed_at": "2026-02-03T09:47:41Z",
     "created_at": "2020-11-09T07:17:35Z",
     "subscription_urls": [],
@@ -1601,7 +1601,7 @@
         "Zhiliao_26.02.03.apk"
       ]
     },
-    "sort_score": 2830.0,
+    "sort_score": 2832.0,
     "rank": 24
   },
   {
@@ -1620,7 +1620,7 @@
     "kind": "subscription",
     "status": "needs_review",
     "activity": "active",
-    "stars": 2737,
+    "stars": 2740,
     "pushed_at": "2026-12-25T16:52:12Z",
     "created_at": "2018-08-05T19:37:36Z",
     "subscription_urls": [
@@ -1659,7 +1659,7 @@
       "许可证待核验",
       "1000+ Star"
     ],
-    "sort_score": 2737.0,
+    "sort_score": 2740.0,
     "rank": 25
   },
   {
@@ -1677,7 +1677,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "low",
-    "stars": 2555,
+    "stars": 2554,
     "pushed_at": "2026-04-29T17:49:46Z",
     "created_at": "2022-10-29T14:33:23Z",
     "subscription_urls": [
@@ -1718,7 +1718,7 @@
       "更新较少",
       "1000+ Star"
     ],
-    "sort_score": 2555.0,
+    "sort_score": 2554.0,
     "rank": 26
   },
   {
@@ -1815,8 +1815,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 2379,
-    "pushed_at": "2026-12-26T08:20:49Z",
+    "stars": 2380,
+    "pushed_at": "2026-12-27T08:26:18Z",
     "created_at": "2025-07-17T02:31:45Z",
     "subscription_urls": [
       {
@@ -1862,7 +1862,7 @@
     "special_badges": [
       "1000+ Star"
     ],
-    "sort_score": 2379.0,
+    "sort_score": 2380.0,
     "rank": 28
   },
   {
@@ -2158,7 +2158,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 2018,
+    "stars": 2019,
     "pushed_at": "2026-12-22T07:27:32Z",
     "created_at": "2021-06-07T09:36:56Z",
     "subscription_urls": [
@@ -2204,7 +2204,7 @@
     "special_badges": [
       "1000+ Star"
     ],
-    "sort_score": 2018.0,
+    "sort_score": 2019.0,
     "rank": 33
   },
   {
@@ -2282,7 +2282,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 1984,
+    "stars": 1985,
     "pushed_at": "2026-10-24T04:01:37Z",
     "created_at": "2022-04-21T14:15:44Z",
     "subscription_urls": [
@@ -2337,7 +2337,7 @@
     "special_badges": [
       "1000+ Star"
     ],
-    "sort_score": 1984.0,
+    "sort_score": 1985.0,
     "rank": 35
   },
   {
@@ -2356,8 +2356,8 @@
     "kind": "module",
     "status": "listed",
     "activity": "active",
-    "stars": 1868,
-    "pushed_at": "2026-12-13T02:35:57Z",
+    "stars": 1875,
+    "pushed_at": "2026-12-27T05:02:39Z",
     "created_at": "2024-11-29T12:03:59Z",
     "subscription_urls": [],
     "download_urls": [
@@ -2397,7 +2397,7 @@
         "AdGuard.Home.For.Android.20261213.zip"
       ]
     },
-    "sort_score": 1868.0,
+    "sort_score": 1875.0,
     "rank": 36
   },
   {
@@ -2418,7 +2418,7 @@
     "kind": "module",
     "status": "listed",
     "activity": "active",
-    "stars": 1678,
+    "stars": 1680,
     "pushed_at": "2026-12-22T09:52:54Z",
     "created_at": "2023-11-22T14:48:00Z",
     "subscription_urls": [],
@@ -2465,7 +2465,7 @@
         "AdGuardHomeForRoot_armv7.zip"
       ]
     },
-    "sort_score": 1678.0,
+    "sort_score": 1680.0,
     "rank": 37
   },
   {
@@ -2483,7 +2483,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 1634,
+    "stars": 1636,
     "pushed_at": "2026-09-01T15:05:05Z",
     "created_at": "2018-09-04T08:13:46Z",
     "subscription_urls": [
@@ -2521,7 +2521,7 @@
     "special_badges": [
       "1000+ Star"
     ],
-    "sort_score": 1634.0,
+    "sort_score": 1636.0,
     "rank": 38
   },
   {
@@ -2541,7 +2541,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 1526,
+    "stars": 1523,
     "pushed_at": "2026-09-12T06:31:16Z",
     "created_at": "2017-09-17T20:10:24Z",
     "subscription_urls": [
@@ -2579,7 +2579,7 @@
     "special_badges": [
       "1000+ Star"
     ],
-    "sort_score": 1526.0,
+    "sort_score": 1523.0,
     "rank": 39
   },
   {
@@ -2599,8 +2599,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 1479,
-    "pushed_at": "2026-12-26T08:09:56Z",
+    "stars": 1480,
+    "pushed_at": "2026-12-27T08:10:27Z",
     "created_at": "2018-08-30T13:34:41Z",
     "subscription_urls": [
       {
@@ -2637,7 +2637,7 @@
     "special_badges": [
       "1000+ Star"
     ],
-    "sort_score": 1479.0,
+    "sort_score": 1480.0,
     "rank": 40
   },
   {
@@ -2658,8 +2658,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 1373,
-    "pushed_at": "2026-12-25T15:34:14Z",
+    "stars": 1374,
+    "pushed_at": "2026-12-26T14:47:05Z",
     "created_at": "2020-05-19T09:37:01Z",
     "subscription_urls": [
       {
@@ -2714,7 +2714,7 @@
     "special_badges": [
       "1000+ Star"
     ],
-    "sort_score": 1373.0,
+    "sort_score": 1374.0,
     "rank": 41
   },
   {
@@ -2862,7 +2862,7 @@
     "kind": "subscription",
     "status": "needs_review",
     "activity": "active",
-    "stars": 1221,
+    "stars": 1222,
     "pushed_at": "2026-12-21T00:04:19Z",
     "created_at": "2021-06-10T03:11:01Z",
     "subscription_urls": [
@@ -2917,7 +2917,7 @@
       "许可证待核验",
       "1000+ Star"
     ],
-    "sort_score": 1221.0,
+    "sort_score": 1222.0,
     "rank": 44
   },
   {
@@ -3075,8 +3075,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 770,
-    "pushed_at": "2026-12-26T06:56:00Z",
+    "stars": 772,
+    "pushed_at": "2026-12-27T06:48:04Z",
     "created_at": "2020-08-24T07:48:11Z",
     "subscription_urls": [
       {
@@ -3118,7 +3118,7 @@
     "region": "cn",
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
-    "sort_score": 770.0,
+    "sort_score": 772.0,
     "rank": 47
   },
   {
@@ -3137,7 +3137,7 @@
     "kind": "module",
     "status": "listed",
     "activity": "low",
-    "stars": 658,
+    "stars": 659,
     "pushed_at": "2025-09-26T05:41:04Z",
     "created_at": "2023-06-30T10:31:40Z",
     "subscription_urls": [],
@@ -3180,7 +3180,7 @@
         "systemless-hosts-KernelSU-module.zip"
       ]
     },
-    "sort_score": 658.0,
+    "sort_score": 659.0,
     "rank": 48
   },
   {
@@ -3200,8 +3200,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 645,
-    "pushed_at": "2026-12-26T04:59:49Z",
+    "stars": 646,
+    "pushed_at": "2026-12-27T05:34:15Z",
     "created_at": "2022-09-23T04:13:32Z",
     "subscription_urls": [
       {
@@ -3252,7 +3252,7 @@
     "region": "cn",
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
-    "sort_score": 645.0,
+    "sort_score": 646.0,
     "rank": 49
   },
   {
@@ -3401,7 +3401,7 @@
     "status": "needs_review",
     "activity": "active",
     "stars": 616,
-    "pushed_at": "2026-12-26T08:13:40Z",
+    "pushed_at": "2026-12-27T06:20:30Z",
     "created_at": "2022-04-29T05:56:22Z",
     "subscription_urls": [
       {
@@ -3474,7 +3474,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 605,
-    "pushed_at": "2026-12-24T16:59:58Z",
+    "pushed_at": "2026-12-27T04:43:56Z",
     "created_at": "2025-03-15T16:23:13Z",
     "subscription_urls": [
       {
@@ -3536,7 +3536,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 556,
-    "pushed_at": "2026-12-26T04:06:53Z",
+    "pushed_at": "2026-12-27T03:49:57Z",
     "created_at": "2020-04-07T12:30:17Z",
     "subscription_urls": [
       {
@@ -3580,6 +3580,79 @@
     "sort_weight": 1.0,
     "sort_score": 556.0,
     "rank": 54
+  },
+  {
+    "id": "ph00lt0-blocklist",
+    "resource_type": "subscription",
+    "name": "Ph00lt0 Blocklist",
+    "repository": "https://github.com/ph00lt0/blocklist",
+    "summary": "为 AdGuard Home、Pi-hole、Little Snitch、Unbound 等准备的广告与跟踪拦截清单。",
+    "use_case": "多设备用户",
+    "tools": [
+      "AdGuard Home",
+      "Pi-hole",
+      "Little Snitch"
+    ],
+    "category": "通用去广告规则",
+    "category_group": "通用去广告规则",
+    "kind": "subscription",
+    "status": "listed",
+    "activity": "active",
+    "stars": 550,
+    "pushed_at": "2026-12-26T21:17:32Z",
+    "created_at": "2021-12-06T17:11:17Z",
+    "subscription_urls": [
+      {
+        "label": "blocklist.txt（AdGuard）",
+        "url": "https://raw.githubusercontent.com/ph00lt0/blocklist/master/blocklist.txt",
+        "format": "adguard",
+        "format_label": "AdGuard / Adblock 语法",
+        "rule_count": 40470,
+        "bytes": 823220
+      },
+      {
+        "label": "hosts-blocklist.txt",
+        "url": "https://raw.githubusercontent.com/ph00lt0/blocklist/master/hosts-blocklist.txt",
+        "format": "hosts",
+        "format_label": "hosts 格式",
+        "rule_count": 37742,
+        "bytes": 908176
+      },
+      {
+        "label": "domains.txt",
+        "url": "https://raw.githubusercontent.com/ph00lt0/blocklist/master/domains.txt",
+        "format": "domains",
+        "format_label": "纯域名列表",
+        "rule_count": 37742,
+        "bytes": 606240
+      }
+    ],
+    "download_urls": [],
+    "release": null,
+    "formats": [
+      "AdGuard / Adblock 语法",
+      "hosts 格式",
+      "纯域名列表"
+    ],
+    "max_rules": 40470,
+    "notes": "",
+    "review": {
+      "license_status": "declared",
+      "license_label": "CC BY-SA 4.0",
+      "author_restriction": "not_stated",
+      "risk_flags": [],
+      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（CC-BY-SA-4.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
+    },
+    "verified_from": "上游仓库或官方 CDN 的规则文件",
+    "verified_at": "2026-12-24",
+    "verification_status": "verified",
+    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
+    "subcategory": "DNS 域名拦截",
+    "region": "global",
+    "region_label": "国际通用",
+    "sort_weight": 1.0,
+    "sort_score": 550.0,
+    "rank": 55
   },
   {
     "id": "brave-adblock-lists",
@@ -3633,79 +3706,6 @@
     "region_label": "国际通用",
     "sort_weight": 1.0,
     "sort_score": 550.0,
-    "rank": 55
-  },
-  {
-    "id": "ph00lt0-blocklist",
-    "resource_type": "subscription",
-    "name": "Ph00lt0 Blocklist",
-    "repository": "https://github.com/ph00lt0/blocklist",
-    "summary": "为 AdGuard Home、Pi-hole、Little Snitch、Unbound 等准备的广告与跟踪拦截清单。",
-    "use_case": "多设备用户",
-    "tools": [
-      "AdGuard Home",
-      "Pi-hole",
-      "Little Snitch"
-    ],
-    "category": "通用去广告规则",
-    "category_group": "通用去广告规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 549,
-    "pushed_at": "2026-12-25T12:56:31Z",
-    "created_at": "2021-12-06T17:11:17Z",
-    "subscription_urls": [
-      {
-        "label": "blocklist.txt（AdGuard）",
-        "url": "https://raw.githubusercontent.com/ph00lt0/blocklist/master/blocklist.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 40470,
-        "bytes": 823220
-      },
-      {
-        "label": "hosts-blocklist.txt",
-        "url": "https://raw.githubusercontent.com/ph00lt0/blocklist/master/hosts-blocklist.txt",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 37742,
-        "bytes": 908176
-      },
-      {
-        "label": "domains.txt",
-        "url": "https://raw.githubusercontent.com/ph00lt0/blocklist/master/domains.txt",
-        "format": "domains",
-        "format_label": "纯域名列表",
-        "rule_count": 37742,
-        "bytes": 606240
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法",
-      "hosts 格式",
-      "纯域名列表"
-    ],
-    "max_rules": 40470,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "CC BY-SA 4.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（CC-BY-SA-4.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "DNS 域名拦截",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "sort_score": 549.0,
     "rank": 56
   },
   {
@@ -3842,8 +3842,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 452,
-    "pushed_at": "2026-12-26T03:55:13Z",
+    "stars": 453,
+    "pushed_at": "2026-12-27T03:31:44Z",
     "created_at": "2023-03-15T10:29:32Z",
     "subscription_urls": [
       {
@@ -3886,7 +3886,7 @@
     "region": "cn",
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
-    "sort_score": 452.0,
+    "sort_score": 453.0,
     "rank": 59
   },
   {
@@ -4026,7 +4026,7 @@
     "status": "needs_review",
     "activity": "active",
     "stars": 427,
-    "pushed_at": "2026-12-26T07:58:49Z",
+    "pushed_at": "2026-12-27T03:32:35Z",
     "created_at": "2020-03-27T01:02:19Z",
     "subscription_urls": [
       {
@@ -4091,7 +4091,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 426,
-    "pushed_at": "2026-12-26T04:38:56Z",
+    "pushed_at": "2026-12-27T04:23:27Z",
     "created_at": "2023-01-18T13:05:21Z",
     "subscription_urls": [
       {
@@ -4223,7 +4223,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 407,
-    "pushed_at": "2026-12-26T02:57:52Z",
+    "pushed_at": "2026-12-27T07:08:14Z",
     "created_at": "2019-10-04T16:32:40Z",
     "subscription_urls": [
       {
@@ -4276,7 +4276,7 @@
     "kind": "module",
     "status": "listed",
     "activity": "active",
-    "stars": 398,
+    "stars": 399,
     "pushed_at": "2026-12-26T08:33:59Z",
     "created_at": "2026-06-11T13:43:16Z",
     "subscription_urls": [],
@@ -4314,7 +4314,7 @@
         "PureDuPan-v1.5.4-release.apk"
       ]
     },
-    "sort_score": 398.0,
+    "sort_score": 399.0,
     "rank": 66
   },
   {
@@ -4395,7 +4395,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 383,
-    "pushed_at": "2026-12-26T07:04:03Z",
+    "pushed_at": "2026-12-27T08:12:02Z",
     "created_at": "2024-08-02T15:44:48Z",
     "subscription_urls": [
       {
@@ -4458,7 +4458,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 376,
-    "pushed_at": "2026-12-26T08:37:39Z",
+    "pushed_at": "2026-12-27T08:38:01Z",
     "created_at": "2018-02-02T11:26:03Z",
     "subscription_urls": [
       {
@@ -4521,7 +4521,7 @@
     "status": "needs_review",
     "activity": "active",
     "stars": 369,
-    "pushed_at": "2026-12-26T07:54:12Z",
+    "pushed_at": "2026-12-27T07:38:03Z",
     "created_at": "2020-09-29T08:51:33Z",
     "subscription_urls": [
       {
@@ -4693,8 +4693,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 338,
-    "pushed_at": "2026-12-26T05:54:11Z",
+    "stars": 339,
+    "pushed_at": "2026-12-27T05:46:13Z",
     "created_at": "2023-03-30T03:39:03Z",
     "subscription_urls": [
       {
@@ -4736,7 +4736,7 @@
     "region": "cn",
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
-    "sort_score": 338.0,
+    "sort_score": 339.0,
     "rank": 73
   },
   {
@@ -4813,7 +4813,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 301,
-    "pushed_at": "2026-12-26T05:45:43Z",
+    "pushed_at": "2026-12-27T05:37:04Z",
     "created_at": "2017-07-10T00:33:43Z",
     "subscription_urls": [
       {
@@ -4857,6 +4857,64 @@
     "sort_weight": 1.0,
     "sort_score": 301.0,
     "rank": 75
+  },
+  {
+    "id": "surge-modules-pure",
+    "resource_type": "subscription",
+    "name": "Surge-Modules 应用净化",
+    "repository": "https://github.com/Hey-sayiwanna/Surge-Modules",
+    "summary": "适配四端的去广告模块，覆盖腾讯视频、微博、京东、淘宝等应用。",
+    "use_case": "想给国内常用 App 去广告的用户",
+    "tools": [
+      "Surge",
+      "Quantumult X",
+      "Loon"
+    ],
+    "category": "代理与路由器规则",
+    "category_group": "代理与路由器规则",
+    "kind": "subscription",
+    "status": "needs_review",
+    "activity": "active",
+    "stars": 296,
+    "pushed_at": "2026-12-26T15:59:43Z",
+    "created_at": "2026-06-24T11:37:20Z",
+    "subscription_urls": [
+      {
+        "label": "TencentVideoAdBlock.sgmodule",
+        "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideoAdBlock.sgmodule",
+        "format": "shadowrocket",
+        "format_label": "Shadowrocket / 模块配置",
+        "rule_count": 39,
+        "bytes": 5438
+      }
+    ],
+    "download_urls": [],
+    "release": null,
+    "formats": [
+      "Shadowrocket / 模块配置"
+    ],
+    "max_rules": 39,
+    "notes": "",
+    "review": {
+      "license_status": "unknown",
+      "license_label": "许可证待核验",
+      "author_restriction": "unknown",
+      "risk_flags": [],
+      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
+    },
+    "verified_from": "上游仓库或官方 CDN 的规则文件",
+    "verified_at": "2026-12-24",
+    "verification_status": "needs_review",
+    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
+    "subcategory": "代理工具规则",
+    "region": "cn",
+    "region_label": "中文 / 国内优先",
+    "sort_weight": 1.0,
+    "special_badges": [
+      "许可证待核验"
+    ],
+    "sort_score": 296.0,
+    "rank": 76
   },
   {
     "id": "cpbl",
@@ -4923,7 +4981,7 @@
       "许可证待核验"
     ],
     "sort_score": 296.0,
-    "rank": 76
+    "rank": 77
   },
   {
     "id": "oisd",
@@ -4943,7 +5001,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 292,
-    "pushed_at": "2026-12-26T08:11:48Z",
+    "pushed_at": "2026-12-27T08:55:03Z",
     "created_at": "2023-03-16T19:38:31Z",
     "subscription_urls": [
       {
@@ -4995,64 +5053,6 @@
     "region_label": "国际通用",
     "sort_weight": 1.0,
     "sort_score": 292.0,
-    "rank": 77
-  },
-  {
-    "id": "surge-modules-pure",
-    "resource_type": "subscription",
-    "name": "Surge-Modules 应用净化",
-    "repository": "https://github.com/Hey-sayiwanna/Surge-Modules",
-    "summary": "适配四端的去广告模块，覆盖腾讯视频、微博、京东、淘宝等应用。",
-    "use_case": "想给国内常用 App 去广告的用户",
-    "tools": [
-      "Surge",
-      "Quantumult X",
-      "Loon"
-    ],
-    "category": "代理与路由器规则",
-    "category_group": "代理与路由器规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 285,
-    "pushed_at": "2026-12-26T07:50:48Z",
-    "created_at": "2026-06-24T11:37:20Z",
-    "subscription_urls": [
-      {
-        "label": "TencentVideoAdBlock.sgmodule",
-        "url": "https://raw.githubusercontent.com/Hey-sayiwanna/Surge-Modules/main/TencentVideoAdBlock.sgmodule",
-        "format": "shadowrocket",
-        "format_label": "Shadowrocket / 模块配置",
-        "rule_count": 39,
-        "bytes": 5438
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "Shadowrocket / 模块配置"
-    ],
-    "max_rules": 39,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "代理工具规则",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "许可证待核验"
-    ],
-    "sort_score": 285.0,
     "rank": 78
   },
   {
@@ -5073,7 +5073,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 275,
-    "pushed_at": "2026-12-26T07:17:50Z",
+    "pushed_at": "2026-12-27T07:29:52Z",
     "created_at": "2026-10-05T09:43:54Z",
     "subscription_urls": [
       {
@@ -5319,7 +5319,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 1064,
+    "stars": 1065,
     "pushed_at": "2026-09-09T11:00:01Z",
     "created_at": "2018-02-27T13:07:59Z",
     "subscription_urls": [
@@ -5374,7 +5374,7 @@
       "特定地区规则",
       "1000+ Star"
     ],
-    "sort_score": 212.8,
+    "sort_score": 213.0,
     "rank": 83
   },
   {
@@ -5395,7 +5395,7 @@
     "status": "needs_review",
     "activity": "active",
     "stars": 207,
-    "pushed_at": "2026-12-25T05:33:35Z",
+    "pushed_at": "2026-12-27T05:12:27Z",
     "created_at": "2017-11-25T20:54:02Z",
     "subscription_urls": [
       {
@@ -5574,7 +5574,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 155,
-    "pushed_at": "2026-12-26T06:37:17Z",
+    "pushed_at": "2026-12-27T08:43:42Z",
     "created_at": "2024-08-21T00:47:04Z",
     "subscription_urls": [
       {
@@ -5749,7 +5749,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 150,
-    "pushed_at": "2026-12-26T03:45:49Z",
+    "pushed_at": "2026-12-26T17:05:27Z",
     "created_at": "2021-09-26T03:00:05Z",
     "subscription_urls": [
       {
@@ -5804,7 +5804,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 703,
-    "pushed_at": "2026-12-26T03:45:33Z",
+    "pushed_at": "2026-12-27T03:18:40Z",
     "created_at": "2019-01-02T09:00:17Z",
     "subscription_urls": [
       {
@@ -5935,7 +5935,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 130,
-    "pushed_at": "2026-12-26T05:24:22Z",
+    "pushed_at": "2026-12-27T05:23:43Z",
     "created_at": "2019-10-30T16:08:04Z",
     "subscription_urls": [
       {
@@ -5998,8 +5998,8 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 124,
-    "pushed_at": "2026-12-26T08:31:04Z",
+    "stars": 125,
+    "pushed_at": "2026-12-27T07:59:54Z",
     "created_at": "2024-08-05T19:29:38Z",
     "subscription_urls": [
       {
@@ -6051,7 +6051,7 @@
     "region": "cn",
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
-    "sort_score": 124.0,
+    "sort_score": 125.0,
     "rank": 94
   },
   {
@@ -6190,7 +6190,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 119,
-    "pushed_at": "2026-12-25T11:23:42Z",
+    "pushed_at": "2026-12-26T10:51:38Z",
     "created_at": "2021-01-12T13:28:44Z",
     "subscription_urls": [
       {
@@ -6302,7 +6302,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 117,
-    "pushed_at": "2026-12-26T04:39:22Z",
+    "pushed_at": "2026-12-27T04:39:21Z",
     "created_at": "2022-09-29T06:57:45Z",
     "subscription_urls": [
       {
@@ -6420,7 +6420,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 546,
+    "stars": 547,
     "pushed_at": "2026-12-17T09:21:35Z",
     "created_at": "2026-09-09T20:09:46Z",
     "subscription_urls": [
@@ -6467,7 +6467,7 @@
     "special_badges": [
       "特定地区规则"
     ],
-    "sort_score": 109.2,
+    "sort_score": 109.4,
     "rank": 101
   },
   {
@@ -6486,7 +6486,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 107,
-    "pushed_at": "2026-12-26T05:03:11Z",
+    "pushed_at": "2026-12-27T04:52:22Z",
     "created_at": "2024-01-05T09:56:27Z",
     "subscription_urls": [
       {
@@ -6728,7 +6728,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 485,
+    "stars": 486,
     "pushed_at": "2026-07-02T22:02:01Z",
     "created_at": "2022-05-28T13:33:43Z",
     "subscription_urls": [
@@ -6775,7 +6775,7 @@
     "special_badges": [
       "特定地区规则"
     ],
-    "sort_score": 97.0,
+    "sort_score": 97.2,
     "rank": 106
   },
   {
@@ -7270,8 +7270,8 @@
     "kind": "module",
     "status": "listed",
     "activity": "active",
-    "stars": 70,
-    "pushed_at": "2026-12-26T08:41:24Z",
+    "stars": 73,
+    "pushed_at": "2026-12-27T07:57:22Z",
     "created_at": "2026-10-13T10:03:10Z",
     "subscription_urls": [],
     "download_urls": [
@@ -7308,7 +7308,7 @@
         "AdBlock-Pro-v0.15.5-arm64.zip"
       ]
     },
-    "sort_score": 70.0,
+    "sort_score": 73.0,
     "rank": 115
   },
   {
@@ -7818,7 +7818,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 258,
-    "pushed_at": "2026-12-24T09:59:33Z",
+    "pushed_at": "2026-12-26T17:03:34Z",
     "created_at": "2022-10-11T17:42:29Z",
     "subscription_urls": [
       {
@@ -8001,7 +8001,7 @@
     "status": "needs_review",
     "activity": "active",
     "stars": 43,
-    "pushed_at": "2026-12-26T06:29:02Z",
+    "pushed_at": "2026-12-27T06:19:48Z",
     "created_at": "2022-07-25T10:48:32Z",
     "subscription_urls": [
       {
@@ -8051,66 +8051,6 @@
     "rank": 127
   },
   {
-    "id": "adguard-home-gogogo",
-    "resource_type": "module",
-    "name": "AdGuard Home GoGoGo",
-    "repository": "https://github.com/WEIHEWU/AdGuard-Home-GoGoGo",
-    "summary": "轻量的 AdGuard Home 模块，支持海外 / 国内双模式一键切换，并同步上游规则。",
-    "use_case": "需要在中外网络间切换的用户",
-    "tools": [
-      "Root 模块",
-      "管理器 App"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 42,
-    "pushed_at": "2026-12-23T08:25:52Z",
-    "created_at": "2026-10-11T04:01:53Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "AdGuard_Home_gogogo_20261223.2.zip",
-        "url": "https://github.com/WEIHEWU/AdGuard-Home-GoGoGo/releases/download/v20261223.2/AdGuard_Home_gogogo_20261223.2.zip",
-        "size": 16716798
-      }
-    ],
-    "release": {
-      "tag": "v20261223.2",
-      "published_at": "2026-12-23T08:26:17Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "发布包含模块 zip、管理器 APK 与 SHA256SUMS。",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "DNS 去广告模块",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "许可证待核验"
-    ],
-    "module": {
-      "assets": [
-        "AdGuard_Home_gogogo_20261223.2.zip"
-      ]
-    },
-    "sort_score": 42.0,
-    "rank": 128
-  },
-  {
     "id": "adguardhome-rules-5whys",
     "resource_type": "subscription",
     "name": "AdGuardHome-rules（5whys）",
@@ -8126,7 +8066,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 41,
-    "pushed_at": "2026-12-26T06:57:17Z",
+    "pushed_at": "2026-12-27T08:48:12Z",
     "created_at": "2023-01-02T04:25:20Z",
     "subscription_urls": [
       {
@@ -8168,6 +8108,66 @@
     "region": "cn",
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
+    "sort_score": 41.0,
+    "rank": 128
+  },
+  {
+    "id": "adguard-home-gogogo",
+    "resource_type": "module",
+    "name": "AdGuard Home GoGoGo",
+    "repository": "https://github.com/WEIHEWU/AdGuard-Home-GoGoGo",
+    "summary": "轻量的 AdGuard Home 模块，支持海外 / 国内双模式一键切换，并同步上游规则。",
+    "use_case": "需要在中外网络间切换的用户",
+    "tools": [
+      "Root 模块",
+      "管理器 App"
+    ],
+    "category": "Root 去广告模块",
+    "category_group": "Root 去广告模块",
+    "kind": "module",
+    "status": "needs_review",
+    "activity": "active",
+    "stars": 41,
+    "pushed_at": "2026-12-23T08:25:52Z",
+    "created_at": "2026-10-11T04:01:53Z",
+    "subscription_urls": [],
+    "download_urls": [
+      {
+        "label": "AdGuard_Home_gogogo_20261223.2.zip",
+        "url": "https://github.com/WEIHEWU/AdGuard-Home-GoGoGo/releases/download/v20261223.2/AdGuard_Home_gogogo_20261223.2.zip",
+        "size": 16716798
+      }
+    ],
+    "release": {
+      "tag": "v20261223.2",
+      "published_at": "2026-12-23T08:26:17Z"
+    },
+    "formats": [],
+    "max_rules": 0,
+    "notes": "发布包含模块 zip、管理器 APK 与 SHA256SUMS。",
+    "review": {
+      "license_status": "unknown",
+      "license_label": "许可证待核验",
+      "author_restriction": "unknown",
+      "risk_flags": [],
+      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
+    },
+    "verified_from": "GitHub Releases 资产",
+    "verified_at": "2026-12-24",
+    "verification_status": "needs_review",
+    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
+    "subcategory": "DNS 去广告模块",
+    "region": "cn",
+    "region_label": "中文 / 国内优先",
+    "sort_weight": 1.0,
+    "special_badges": [
+      "许可证待核验"
+    ],
+    "module": {
+      "assets": [
+        "AdGuard_Home_gogogo_20261223.2.zip"
+      ]
+    },
     "sort_score": 41.0,
     "rank": 129
   },
@@ -8248,7 +8248,7 @@
     "kind": "module",
     "status": "listed",
     "activity": "active",
-    "stars": 39,
+    "stars": 40,
     "pushed_at": "2026-11-19T23:40:37Z",
     "created_at": "2025-07-18T11:00:56Z",
     "subscription_urls": [],
@@ -8286,7 +8286,7 @@
         "HostShield-v6.9.69-full-release.apk"
       ]
     },
-    "sort_score": 39.0,
+    "sort_score": 40.0,
     "rank": 131
   },
   {
@@ -8306,7 +8306,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 189,
-    "pushed_at": "2026-12-23T17:04:22Z",
+    "pushed_at": "2026-12-26T19:21:05Z",
     "created_at": "2017-11-20T05:12:09Z",
     "subscription_urls": [
       {
@@ -8481,7 +8481,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 179,
-    "pushed_at": "2026-12-25T17:35:28Z",
+    "pushed_at": "2026-12-26T15:11:03Z",
     "created_at": "2016-07-10T08:26:41Z",
     "subscription_urls": [
       {
@@ -8546,7 +8546,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 168,
-    "pushed_at": "2026-12-26T06:14:25Z",
+    "pushed_at": "2026-12-27T04:53:48Z",
     "created_at": "2016-07-24T08:55:21Z",
     "subscription_urls": [
       {
@@ -8612,7 +8612,7 @@
     "status": "needs_review",
     "activity": "active",
     "stars": 164,
-    "pushed_at": "2026-12-25T13:05:12Z",
+    "pushed_at": "2026-12-27T08:50:43Z",
     "created_at": "2020-09-29T08:42:49Z",
     "subscription_urls": [
       {
@@ -9035,6 +9035,63 @@
     "rank": 143
   },
   {
+    "id": "ihateads",
+    "resource_type": "module",
+    "name": "ihateads",
+    "repository": "https://github.com/ash-iir/ihateads",
+    "summary": "Rust 编写的 Root 去广告工具，主打免重启生效，含 DNS 过滤与热点去广告。",
+    "use_case": "愿意尝试新项目的进阶用户",
+    "tools": [
+      "Root",
+      "热点共享"
+    ],
+    "category": "Root 去广告模块",
+    "category_group": "Root 去广告模块",
+    "kind": "module",
+    "status": "listed",
+    "activity": "active",
+    "stars": 17,
+    "pushed_at": "2026-12-26T23:05:17Z",
+    "created_at": "2026-11-29T15:55:03Z",
+    "subscription_urls": [],
+    "download_urls": [
+      {
+        "label": "ihateads-v1.0.141-universal.zip",
+        "url": "https://github.com/ash-iir/ihateads/releases/download/v1.0.141/ihateads-v1.0.141-universal.zip",
+        "size": 12577097
+      }
+    ],
+    "release": {
+      "tag": "v1.0.141",
+      "published_at": "2026-12-24T08:30:53Z"
+    },
+    "formats": [],
+    "max_rules": 0,
+    "notes": "发布包附 SHA256SUMS 与签名。项目较新、Star 较少，使用前请自行评估。",
+    "review": {
+      "license_status": "declared",
+      "license_label": "MIT",
+      "author_restriction": "not_stated",
+      "risk_flags": [],
+      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（MIT）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
+    },
+    "verified_from": "GitHub Releases 资产",
+    "verified_at": "2026-12-24",
+    "verification_status": "verified",
+    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
+    "subcategory": "DNS 去广告模块",
+    "region": "global",
+    "region_label": "国际通用",
+    "sort_weight": 1.0,
+    "module": {
+      "assets": [
+        "ihateads-v1.0.141-universal.zip"
+      ]
+    },
+    "sort_score": 17.0,
+    "rank": 144
+  },
+  {
     "id": "turk-adlist",
     "resource_type": "subscription",
     "name": "Turk Adlist",
@@ -9093,63 +9150,6 @@
       "许可证待核验"
     ],
     "sort_score": 15.6,
-    "rank": 144
-  },
-  {
-    "id": "ihateads",
-    "resource_type": "module",
-    "name": "ihateads",
-    "repository": "https://github.com/ash-iir/ihateads",
-    "summary": "Rust 编写的 Root 去广告工具，主打免重启生效，含 DNS 过滤与热点去广告。",
-    "use_case": "愿意尝试新项目的进阶用户",
-    "tools": [
-      "Root",
-      "热点共享"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "listed",
-    "activity": "active",
-    "stars": 15,
-    "pushed_at": "2026-12-26T07:31:09Z",
-    "created_at": "2026-11-29T15:55:03Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "ihateads-v1.0.141-universal.zip",
-        "url": "https://github.com/ash-iir/ihateads/releases/download/v1.0.141/ihateads-v1.0.141-universal.zip",
-        "size": 12577097
-      }
-    ],
-    "release": {
-      "tag": "v1.0.141",
-      "published_at": "2026-12-24T08:30:53Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "发布包附 SHA256SUMS 与签名。项目较新、Star 较少，使用前请自行评估。",
-    "review": {
-      "license_status": "declared",
-      "license_label": "MIT",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（MIT）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "DNS 去广告模块",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "module": {
-      "assets": [
-        "ihateads-v1.0.141-universal.zip"
-      ]
-    },
-    "sort_score": 15.0,
     "rank": 145
   },
   {
@@ -9214,6 +9214,63 @@
     "rank": 146
   },
   {
+    "id": "kadhosts",
+    "resource_type": "subscription",
+    "name": "KADhosts",
+    "repository": "https://github.com/FiltersHeroes/KADhosts",
+    "summary": "面向波兰网络环境的 hosts 过滤清单。",
+    "use_case": "波兰语网站用户",
+    "tools": [
+      "hosts",
+      "Pi-hole"
+    ],
+    "category": "通用去广告规则",
+    "category_group": "通用去广告规则",
+    "kind": "subscription",
+    "status": "listed",
+    "activity": "active",
+    "stars": 64,
+    "pushed_at": "2026-12-27T02:36:28Z",
+    "created_at": "2016-11-20T11:25:42Z",
+    "subscription_urls": [
+      {
+        "label": "KADhosts.txt",
+        "url": "https://raw.githubusercontent.com/FiltersHeroes/KADhosts/master/KADhosts.txt",
+        "format": "hosts",
+        "format_label": "hosts 格式",
+        "rule_count": 54385,
+        "bytes": 1665971
+      }
+    ],
+    "download_urls": [],
+    "release": null,
+    "formats": [
+      "hosts 格式"
+    ],
+    "max_rules": 54385,
+    "notes": "",
+    "review": {
+      "license_status": "declared",
+      "license_label": "CC BY-SA 4.0",
+      "author_restriction": "not_stated",
+      "risk_flags": [],
+      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（CC-BY-SA-4.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
+    },
+    "verified_from": "上游仓库或官方 CDN 的规则文件",
+    "verified_at": "2026-12-24",
+    "verification_status": "verified",
+    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
+    "subcategory": "Hosts 规则",
+    "region": "regional",
+    "region_label": "特定地区规则",
+    "sort_weight": 0.2,
+    "special_badges": [
+      "特定地区规则"
+    ],
+    "sort_score": 12.8,
+    "rank": 147
+  },
+  {
     "id": "finnish-easylist",
     "resource_type": "subscription",
     "name": "Finnish Easylist Addition",
@@ -9229,7 +9286,7 @@
     "kind": "subscription",
     "status": "listed",
     "activity": "active",
-    "stars": 65,
+    "stars": 64,
     "pushed_at": "2026-12-24T17:48:11Z",
     "created_at": "2018-11-02T12:56:30Z",
     "subscription_urls": [
@@ -9261,63 +9318,6 @@
     "verification_status": "verified",
     "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
     "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "sort_score": 13.0,
-    "rank": 147
-  },
-  {
-    "id": "kadhosts",
-    "resource_type": "subscription",
-    "name": "KADhosts",
-    "repository": "https://github.com/FiltersHeroes/KADhosts",
-    "summary": "面向波兰网络环境的 hosts 过滤清单。",
-    "use_case": "波兰语网站用户",
-    "tools": [
-      "hosts",
-      "Pi-hole"
-    ],
-    "category": "通用去广告规则",
-    "category_group": "通用去广告规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 64,
-    "pushed_at": "2026-12-25T20:21:02Z",
-    "created_at": "2016-11-20T11:25:42Z",
-    "subscription_urls": [
-      {
-        "label": "KADhosts.txt",
-        "url": "https://raw.githubusercontent.com/FiltersHeroes/KADhosts/master/KADhosts.txt",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 54385,
-        "bytes": 1665971
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "hosts 格式"
-    ],
-    "max_rules": 54385,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "CC BY-SA 4.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（CC-BY-SA-4.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "Hosts 规则",
     "region": "regional",
     "region_label": "特定地区规则",
     "sort_weight": 0.2,
@@ -9577,7 +9577,7 @@
     "status": "listed",
     "activity": "active",
     "stars": 34,
-    "pushed_at": "2026-12-25T11:47:58Z",
+    "pushed_at": "2026-12-26T11:17:12Z",
     "created_at": "2016-12-20T13:35:12Z",
     "subscription_urls": [
       {
