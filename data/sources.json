@@ -2525,6 +2525,74 @@
     "rank": 38
   },
   {
+    "id": "bindhosts",
+    "resource_type": "module",
+    "name": "bindhosts（通用 Systemless Hosts 模块）",
+    "repository": "https://github.com/bindhosts/bindhosts",
+    "summary": "兼容 KernelSU、APatch 与 Magisk 的现代 Systemless Hosts 挂载模块，原生支持多规则源与 WebUI 管理。",
+    "use_case": "KernelSU / APatch / Magisk 用户做系统级 Hosts 去广告的现代首选底座",
+    "tools": [
+      "KernelSU",
+      "APatch",
+      "Magisk",
+      "Android Root"
+    ],
+    "category": "Root 去广告模块",
+    "category_group": "Root 去广告模块",
+    "kind": "module",
+    "status": "listed",
+    "subscription_urls": [],
+    "notes": [
+      "替代老旧的 Magisk-only hosts 模块，全 Root 后端通用。"
+    ],
+    "verified_from": "https://github.com/bindhosts/bindhosts",
+    "verified_at": "2026-12-29",
+    "recommendation_status": "recommended",
+    "recommendation_note": "现代多后端 Root Hosts 标准底座",
+    "verification_status": "verified",
+    "verification_note": "官方 GitHub 仓库与 Releases 可访问，兼容 KernelSU / APatch / Magisk",
+    "review": {
+      "license_status": "declared",
+      "license_label": "GPL-3.0",
+      "author_restriction": "not_stated",
+      "risk_flags": [],
+      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。",
+      "license_spdx": "MIT"
+    },
+    "stars": 1600,
+    "sort_weight": 1.0,
+    "license": "MIT",
+    "updated_at": "2026-12-29",
+    "activity": "active",
+    "pushed_at": "2026-12-29T08:35:18Z",
+    "created_at": "2016-07-06T10:31:47Z",
+    "download_urls": [
+      {
+        "label": "bindhosts.zip",
+        "url": "https://github.com/bindhosts/bindhosts/releases/download/v2.1.5/bindhosts.zip"
+      }
+    ],
+    "release": {
+      "tag": "v1.0.3",
+      "published_at": "2026-12-21T14:03:28Z"
+    },
+    "formats": [],
+    "max_rules": 0,
+    "subcategory": "上游核心",
+    "region": "global",
+    "region_label": "国际通用",
+    "special_badges": [
+      "5000+ Star"
+    ],
+    "module": {
+      "assets": [
+        "AdGuardHome_linux_arm64.tar.gz"
+      ]
+    },
+    "sort_score": 1600.0,
+    "rank": 39
+  },
+  {
     "id": "nocoin",
     "resource_type": "subscription",
     "name": "NoCoin Filter List",
@@ -2580,7 +2648,7 @@
       "1000+ Star"
     ],
     "sort_score": 1523.0,
-    "rank": 39
+    "rank": 40
   },
   {
     "id": "adguard-sdns-filter",
@@ -2638,7 +2706,7 @@
       "1000+ Star"
     ],
     "sort_score": 1480.0,
-    "rank": 40
+    "rank": 41
   },
   {
     "id": "neodevhost",
@@ -2715,7 +2783,7 @@
       "1000+ Star"
     ],
     "sort_score": 1375.0,
-    "rank": 41
+    "rank": 42
   },
   {
     "id": "webannoyances",
@@ -2775,7 +2843,7 @@
       "1000+ Star"
     ],
     "sort_score": 1349.0,
-    "rank": 42
+    "rank": 43
   },
   {
     "id": "anudeep-blacklist",
@@ -2844,7 +2912,7 @@
       "1000+ Star"
     ],
     "sort_score": 1327.0,
-    "rank": 43
+    "rank": 44
   },
   {
     "id": "halflife-list",
@@ -2918,7 +2986,7 @@
       "1000+ Star"
     ],
     "sort_score": 1222.0,
-    "rank": 44
+    "rank": 45
   },
   {
     "id": "10007",
@@ -2993,7 +3061,7 @@
       "1000+ Star"
     ],
     "sort_score": 1100.0,
-    "rank": 45
+    "rank": 46
   },
   {
     "id": "sr-rules-zhouzhou",
@@ -3057,7 +3125,7 @@
       "许可证待核验"
     ],
     "sort_score": 878.0,
-    "rank": 46
+    "rank": 47
   },
   {
     "id": "adblock-list-zhiyuan",
@@ -3119,7 +3187,7 @@
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
     "sort_score": 772.0,
-    "rank": 47
+    "rank": 48
   },
   {
     "id": "systemless-hosts-ksu",
@@ -3181,7 +3249,7 @@
       ]
     },
     "sort_score": 659.0,
-    "rank": 48
+    "rank": 49
   },
   {
     "id": "10007-auto",
@@ -3253,136 +3321,7 @@
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
     "sort_score": 646.0,
-    "rank": 49
-  },
-  {
-    "id": "adgk",
-    "resource_type": "subscription",
-    "name": "ADgk",
-    "repository": "https://github.com/banbendalao/ADgk",
-    "summary": "手机去广告规则，并附百度搜索结果净化规则。",
-    "use_case": "浏览器扩展用户",
-    "tools": [
-      "AdGuard",
-      "Adblock Plus"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "stale",
-    "stars": 625,
-    "pushed_at": "2023-07-13T07:41:43Z",
-    "created_at": "2020-07-21T06:04:29Z",
-    "subscription_urls": [
-      {
-        "label": "ADgk.txt",
-        "url": "https://raw.githubusercontent.com/banbendalao/ADgk/master/ADgk.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 9116,
-        "bytes": 359468
-      },
-      {
-        "label": "kill-baidu-ad.txt",
-        "url": "https://raw.githubusercontent.com/banbendalao/ADgk/master/kill-baidu-ad.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 86,
-        "bytes": 3447
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 9116,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "MIT",
-      "author_restriction": "not_stated",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（MIT）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "已停更"
-    ],
-    "sort_score": 625.0,
     "rank": 50
-  },
-  {
-    "id": "adguardhome-magisk-410154425",
-    "resource_type": "module",
-    "name": "AdGuardHome_magisk",
-    "repository": "https://github.com/410154425/AdGuardHome_magisk",
-    "summary": "通过 DNS 层过滤广告的 Magisk 模块，支持订阅过滤规则。上游自 2024 年起未再更新。",
-    "use_case": "仅需存档参考的用户",
-    "tools": [
-      "Magisk"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "needs_review",
-    "activity": "stale",
-    "stars": 622,
-    "pushed_at": "2024-05-17T05:46:57Z",
-    "created_at": "2021-09-26T01:24:54Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "AdHome_Magisk_20240422.zip",
-        "url": "https://github.com/410154425/AdGuardHome_magisk/releases/download/20240422/AdHome_Magisk_20240422.zip",
-        "size": 19989558
-      }
-    ],
-    "release": {
-      "tag": "20240422",
-      "published_at": "2024-04-22T11:08:21Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "上游自 2024-05 起未见推送，仓库无许可证文件，仅作档案收纳。",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "DNS 去广告模块",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "已停更",
-      "许可证待核验"
-    ],
-    "module": {
-      "assets": [
-        "AdHome_Magisk_20240422.zip"
-      ]
-    },
-    "sort_score": 622.0,
-    "rank": 51
   },
   {
     "id": "myself-adblock",
@@ -3455,7 +3394,7 @@
       "许可证待核验"
     ],
     "sort_score": 617.0,
-    "rank": 52
+    "rank": 51
   },
   {
     "id": "pihole-optimized",
@@ -3517,7 +3456,7 @@
     "region_label": "国际通用",
     "sort_weight": 1.0,
     "sort_score": 608.0,
-    "rank": 53
+    "rank": 52
   },
   {
     "id": "adblock-acceleration",
@@ -3579,7 +3518,7 @@
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
     "sort_score": 556.0,
-    "rank": 54
+    "rank": 53
   },
   {
     "id": "ph00lt0-blocklist",
@@ -3652,7 +3591,7 @@
     "region_label": "国际通用",
     "sort_weight": 1.0,
     "sort_score": 552.0,
-    "rank": 55
+    "rank": 54
   },
   {
     "id": "brave-adblock-lists",
@@ -3706,7 +3645,7 @@
     "region_label": "国际通用",
     "sort_weight": 1.0,
     "sort_score": 551.0,
-    "rank": 56
+    "rank": 55
   },
   {
     "id": "re-malwack",
@@ -3765,7 +3704,7 @@
       ]
     },
     "sort_score": 531.0,
-    "rank": 57
+    "rank": 56
   },
   {
     "id": "fuck-ad",
@@ -3822,7 +3761,7 @@
       ]
     },
     "sort_score": 512.0,
-    "rank": 58
+    "rank": 57
   },
   {
     "id": "dd-ad",
@@ -3887,7 +3826,7 @@
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
     "sort_score": 452.0,
-    "rank": 59
+    "rank": 58
   },
   {
     "id": "cname-cloaked-trackers",
@@ -3950,7 +3889,7 @@
     "region_label": "国际通用",
     "sort_weight": 1.0,
     "sort_score": 436.0,
-    "rank": 60
+    "rank": 59
   },
   {
     "id": "adguardcert",
@@ -4007,7 +3946,7 @@
       ]
     },
     "sort_score": 436.0,
-    "rank": 61
+    "rank": 60
   },
   {
     "id": "adguard-rule-hululu",
@@ -4078,7 +4017,7 @@
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
     "sort_score": 427.0,
-    "rank": 62
+    "rank": 61
   },
   {
     "id": "ad-set-hosts",
@@ -4144,66 +4083,7 @@
       "许可证待核验"
     ],
     "sort_score": 427.0,
-    "rank": 63
-  },
-  {
-    "id": "ios-adblock-list",
-    "resource_type": "subscription",
-    "name": "iOSAdblockList",
-    "repository": "https://github.com/BlackJack8/iOSAdblockList",
-    "summary": "面向 iOS 广告拦截器的主机清单。",
-    "use_case": "iOS 用户",
-    "tools": [
-      "iOS 去广告应用"
-    ],
-    "category": "通用去广告规则",
-    "category_group": "通用去广告规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "stale",
-    "stars": 421,
-    "pushed_at": "2024-10-04T18:38:41Z",
-    "created_at": "2018-05-09T10:52:05Z",
-    "subscription_urls": [
-      {
-        "label": "Hosts.txt",
-        "url": "https://raw.githubusercontent.com/BlackJack8/iOSAdblockList/master/Hosts.txt",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 14365,
-        "bytes": 473178
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "hosts 格式"
-    ],
-    "max_rules": 14365,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "Hosts 规则",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "已停更",
-      "许可证待核验"
-    ],
-    "sort_score": 421.0,
-    "rank": 64
+    "rank": 62
   },
   {
     "id": "doh-ip-blocklists",
@@ -4258,7 +4138,7 @@
     "region_label": "国际通用",
     "sort_weight": 1.0,
     "sort_score": 408.0,
-    "rank": 65
+    "rank": 63
   },
   {
     "id": "puredupan",
@@ -4315,7 +4195,7 @@
       ]
     },
     "sort_score": 404.0,
-    "rank": 66
+    "rank": 64
   },
   {
     "id": "smxl-500",
@@ -4376,7 +4256,7 @@
       "许可证待核验"
     ],
     "sort_score": 390.0,
-    "rank": 67
+    "rank": 65
   },
   {
     "id": "adblock-rule-clash",
@@ -4439,7 +4319,7 @@
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
     "sort_score": 383.0,
-    "rank": 68
+    "rank": 66
   },
   {
     "id": "adguard-filters-registry",
@@ -4501,7 +4381,7 @@
     "region_label": "国际通用",
     "sort_weight": 1.0,
     "sort_score": 376.0,
-    "rank": 69
+    "rank": 67
   },
   {
     "id": "easylist-china",
@@ -4559,7 +4439,7 @@
       "许可证待核验"
     ],
     "sort_score": 369.0,
-    "rank": 70
+    "rank": 68
   },
   {
     "id": "hush",
@@ -4616,7 +4496,7 @@
       ]
     },
     "sort_score": 345.0,
-    "rank": 71
+    "rank": 69
   },
   {
     "id": "stevenblock",
@@ -4675,7 +4555,7 @@
       ]
     },
     "sort_score": 340.0,
-    "rank": 72
+    "rank": 70
   },
   {
     "id": "adblock-auto",
@@ -4737,7 +4617,7 @@
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
     "sort_score": 339.0,
-    "rank": 73
+    "rank": 71
   },
   {
     "id": "adaway-official-hosts",
@@ -4794,7 +4674,7 @@
       "许可证待核验"
     ],
     "sort_score": 321.0,
-    "rank": 74
+    "rank": 72
   },
   {
     "id": "surge-modules-pure",
@@ -4852,7 +4732,7 @@
       "许可证待核验"
     ],
     "sort_score": 306.0,
-    "rank": 75
+    "rank": 73
   },
   {
     "id": "mobile-hosts",
@@ -4914,7 +4794,7 @@
     "region_label": "国际通用",
     "sort_weight": 1.0,
     "sort_score": 301.0,
-    "rank": 76
+    "rank": 74
   },
   {
     "id": "cpbl",
@@ -4981,7 +4861,7 @@
       "许可证待核验"
     ],
     "sort_score": 296.0,
-    "rank": 77
+    "rank": 75
   },
   {
     "id": "oisd",
@@ -5053,7 +4933,7 @@
     "region_label": "国际通用",
     "sort_weight": 1.0,
     "sort_score": 295.0,
-    "rank": 78
+    "rank": 76
   },
   {
     "id": "home-dns-adblock",
@@ -5117,7 +4997,7 @@
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
     "sort_score": 281.0,
-    "rank": 79
+    "rank": 77
   },
   {
     "id": "banad",
@@ -5183,7 +5063,7 @@
       "许可证待核验"
     ],
     "sort_score": 242.0,
-    "rank": 80
+    "rank": 78
   },
   {
     "id": "blockads",
@@ -5242,7 +5122,7 @@
       ]
     },
     "sort_score": 219.0,
-    "rank": 81
+    "rank": 79
   },
   {
     "id": "anifiltrs",
@@ -5301,7 +5181,7 @@
       "更新较少"
     ],
     "sort_score": 219.0,
-    "rank": 82
+    "rank": 80
   },
   {
     "id": "perflyst-pihole",
@@ -5375,7 +5255,7 @@
       "1000+ Star"
     ],
     "sort_score": 214.0,
-    "rank": 83
+    "rank": 81
   },
   {
     "id": "adios",
@@ -5442,67 +5322,7 @@
       "许可证待核验"
     ],
     "sort_score": 207.0,
-    "rank": 84
-  },
-  {
-    "id": "mitvhosts",
-    "resource_type": "subscription",
-    "name": "小米电视 hosts",
-    "repository": "https://github.com/liamliu108/miTVhosts",
-    "summary": "配合小米路由器与小米电视使用的去广告 hosts。",
-    "use_case": "小米电视用户",
-    "tools": [
-      "小米路由器",
-      "hosts"
-    ],
-    "category": "通用去广告规则",
-    "category_group": "通用去广告规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "stale",
-    "stars": 158,
-    "pushed_at": "2024-12-20T00:59:39Z",
-    "created_at": "2019-02-22T09:08:53Z",
-    "subscription_urls": [
-      {
-        "label": "hosts",
-        "url": "https://raw.githubusercontent.com/liamliu108/miTVhosts/master/hosts",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 121,
-        "bytes": 3880
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "hosts 格式"
-    ],
-    "max_rules": 121,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "Hosts 规则",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "已停更",
-      "许可证待核验"
-    ],
-    "sort_score": 158.0,
-    "rank": 85
+    "rank": 82
   },
   {
     "id": "badblock",
@@ -5556,7 +5376,7 @@
     "region_label": "国际通用",
     "sort_weight": 1.0,
     "sort_score": 156.0,
-    "rank": 86
+    "rank": 83
   },
   {
     "id": "adblock-rule-singbox",
@@ -5609,7 +5429,7 @@
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
     "sort_score": 155.0,
-    "rank": 87
+    "rank": 84
   },
   {
     "id": "adguardfilter-miaoer",
@@ -5663,75 +5483,7 @@
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
     "sort_score": 153.0,
-    "rank": 88
-  },
-  {
-    "id": "qx-rules-xwxiewu",
-    "resource_type": "subscription",
-    "name": "QuantumultX 去广告（xwxiewu）",
-    "repository": "https://github.com/xwxiewu/QuantumultX",
-    "summary": "Quantumult X 去广告分流与复写规则。",
-    "use_case": "Quantumult X 用户",
-    "tools": [
-      "Quantumult X"
-    ],
-    "category": "代理与路由器规则",
-    "category_group": "代理与路由器规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "stale",
-    "stars": 151,
-    "pushed_at": "2023-06-19T03:04:13Z",
-    "created_at": "2020-07-09T07:33:15Z",
-    "subscription_urls": [
-      {
-        "label": "AdvertisingTest.list",
-        "url": "https://raw.githubusercontent.com/xwxiewu/QuantumultX/master/AdvertisingTest.list",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 138191,
-        "bytes": 3996598
-      },
-      {
-        "label": "Reject.conf",
-        "url": "https://raw.githubusercontent.com/xwxiewu/QuantumultX/master/Reject.conf",
-        "format": "shadowrocket",
-        "format_label": "Shadowrocket / 模块配置",
-        "rule_count": 1981,
-        "bytes": 163500
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法",
-      "Shadowrocket / 模块配置"
-    ],
-    "max_rules": 138191,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "代理工具规则",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "已停更",
-      "许可证待核验"
-    ],
-    "sort_score": 151.0,
-    "rank": 89
+    "rank": 85
   },
   {
     "id": "sr-anti-ad",
@@ -5784,7 +5536,7 @@
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
     "sort_score": 150.0,
-    "rank": 90
+    "rank": 86
   },
   {
     "id": "lowtechfilter",
@@ -5859,7 +5611,7 @@
       "特定地区规则"
     ],
     "sort_score": 140.8,
-    "rank": 91
+    "rank": 87
   },
   {
     "id": "sm-ad-hosts",
@@ -5916,7 +5668,7 @@
       "许可证待核验"
     ],
     "sort_score": 138.0,
-    "rank": 92
+    "rank": 88
   },
   {
     "id": "scamblocklist",
@@ -5979,7 +5731,7 @@
     "region_label": "国际通用",
     "sort_weight": 1.0,
     "sort_score": 130.0,
-    "rank": 93
+    "rank": 89
   },
   {
     "id": "adblock-rule-collection",
@@ -6052,7 +5804,7 @@
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
     "sort_score": 125.0,
-    "rank": 94
+    "rank": 90
   },
   {
     "id": "hostsvn",
@@ -6118,7 +5870,7 @@
       "特定地区规则"
     ],
     "sort_score": 122.4,
-    "rank": 95
+    "rank": 91
   },
   {
     "id": "my-filters-001",
@@ -6172,7 +5924,7 @@
     "region_label": "国际通用",
     "sort_weight": 1.0,
     "sort_score": 120.0,
-    "rank": 96
+    "rank": 92
   },
   {
     "id": "adguard-home-list-ealenn",
@@ -6225,66 +5977,7 @@
     "region_label": "国际通用",
     "sort_weight": 1.0,
     "sort_score": 119.0,
-    "rank": 97
-  },
-  {
-    "id": "badd-boyz-hosts",
-    "resource_type": "subscription",
-    "name": "Badd-Boyz-Hosts",
-    "repository": "https://github.com/mitchellkrogza/Badd-Boyz-Hosts",
-    "summary": "面向多平台的不良域名 hosts 清单。上游自 2023 年起未再更新。",
-    "use_case": "需要参考的用户",
-    "tools": [
-      "hosts"
-    ],
-    "category": "通用去广告规则",
-    "category_group": "通用去广告规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "stale",
-    "stars": 118,
-    "pushed_at": "2023-05-07T16:22:46Z",
-    "created_at": "2017-02-22T08:19:09Z",
-    "subscription_urls": [
-      {
-        "label": "hosts",
-        "url": "https://raw.githubusercontent.com/mitchellkrogza/Badd-Boyz-Hosts/master/hosts",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 1386,
-        "bytes": 36808
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "hosts 格式"
-    ],
-    "max_rules": 1386,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "Hosts 规则",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "已停更",
-      "许可证待核验"
-    ],
-    "sort_score": 118.0,
-    "rank": 98
+    "rank": 93
   },
   {
     "id": "ikuai-dns-adblock",
@@ -6345,7 +6038,7 @@
     "region_label": "中文 / 国内优先",
     "sort_weight": 1.0,
     "sort_score": 117.0,
-    "rank": 99
+    "rank": 94
   },
   {
     "id": "lg-tv-blocklist",
@@ -6412,124 +6105,7 @@
       "特定地区规则"
     ],
     "sort_score": 110.0,
-    "rank": 100
-  },
-  {
-    "id": "adguard-home-manager-mod",
-    "resource_type": "module",
-    "name": "AdGuard Home Manager Mod",
-    "repository": "https://github.com/liuzq2002/adguard-home-manager-mod",
-    "summary": "用于管理 Root 版 AdGuard Home 的配套管理器 App。",
-    "use_case": "AdGuard Home For Android 的用户",
-    "tools": [
-      "Android App"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "listed",
-    "activity": "active",
-    "stars": 110,
-    "pushed_at": "2026-12-12T09:14:23Z",
-    "created_at": "2026-08-11T14:23:08Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "adguard-home-manager-mod-v2.24.5.apk",
-        "url": "https://github.com/liuzq2002/adguard-home-manager-mod/releases/download/v2.24.5/adguard-home-manager-mod-v2.24.5.apk",
-        "size": 8613781
-      }
-    ],
-    "release": {
-      "tag": "v2.24.5",
-      "published_at": "2026-12-12T08:13:49Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "需配合 liuzq2002/Adguard-Home-For-Magisk-Mod 使用。",
-    "review": {
-      "license_status": "declared",
-      "license_label": "Apache-2.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（Apache-2.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "配套管理器",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "module": {
-      "assets": [
-        "adguard-home-manager-mod-v2.24.5.apk"
-      ]
-    },
-    "sort_score": 110.0,
-    "rank": 101
-  },
-  {
-    "id": "thebestadrules-agh",
-    "resource_type": "subscription",
-    "name": "TheBestAdrules",
-    "repository": "https://github.com/guandasheng/adguardhome",
-    "summary": "适用于 AdGuard Home 的去广告 DNS 规则，由上游优秀规则合并去重而来。",
-    "use_case": "AdGuard Home 用户",
-    "tools": [
-      "AdGuard Home"
-    ],
-    "category": "通用去广告规则",
-    "category_group": "通用去广告规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 107,
-    "pushed_at": "2026-12-29T06:24:28Z",
-    "created_at": "2024-01-05T09:56:27Z",
-    "subscription_urls": [
-      {
-        "label": "rule/all.txt",
-        "url": "https://raw.githubusercontent.com/guandasheng/adguardhome/main/rule/all.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 647202,
-        "bytes": 15056905
-      },
-      {
-        "label": "rule/dns.txt",
-        "url": "https://raw.githubusercontent.com/guandasheng/adguardhome/main/rule/dns.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 645740,
-        "bytes": 15003571
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 647202,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "MIT",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（MIT）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "AdGuard 规则",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "sort_score": 107.0,
-    "rank": 102
+    "rank": 95
   },
   {
     "id": "hookfanqie",
@@ -6591,556 +6167,7 @@
       ]
     },
     "sort_score": 103.0,
-    "rank": 103
-  },
-  {
-    "id": "fuck-shake",
-    "resource_type": "module",
-    "name": "fuck_shake 屏蔽摇一摇",
-    "repository": "https://github.com/pwh-pwh/fuck_shake",
-    "summary": "用于屏蔽应用「摇一摇」开屏广告跳转的模块。",
-    "use_case": "反感摇一摇跳转的用户",
-    "tools": [
-      "LSPosed / Xposed"
-    ],
-    "category": "去广告应用与 Xposed 模块",
-    "category_group": "去广告应用与 Xposed 模块",
-    "kind": "module",
-    "status": "listed",
-    "activity": "stale",
-    "stars": 101,
-    "pushed_at": "2024-08-02T09:59:34Z",
-    "created_at": "2023-09-09T00:53:11Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "app-release.apk",
-        "url": "https://github.com/pwh-pwh/fuck_shake/releases/download/v2.0/app-release.apk",
-        "size": 2732085
-      }
-    ],
-    "release": {
-      "tag": "v2.0",
-      "published_at": "2023-11-09T07:04:54Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "MIT",
-      "author_restriction": "not_stated",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（MIT）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "LSPosed 模块",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "已停更"
-    ],
-    "module": {
-      "assets": [
-        "app-release.apk"
-      ]
-    },
-    "sort_score": 101.0,
-    "rank": 104
-  },
-  {
-    "id": "adguard-home-ceromis",
-    "resource_type": "module",
-    "name": "AdGuard Home for Android（Ceromis）",
-    "repository": "https://github.com/Ceromis/AdGuard-Home-for-Android",
-    "summary": "在 Android 上运行 AdGuard Home 的 Root 模块，带灵动岛状态显示并同步上游规则。",
-    "use_case": "想要状态可视化的小米等机型用户",
-    "tools": [
-      "Root 模块",
-      "AdGuard Home"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "listed",
-    "activity": "active",
-    "stars": 99,
-    "pushed_at": "2026-12-27T12:35:39Z",
-    "created_at": "2026-08-13T07:10:17Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "AdGuardHome-Android-v1.2.9.zip",
-        "url": "https://github.com/Ceromis/AdGuard-Home-for-Android/releases/download/1.2.9/AdGuardHome-Android-v1.2.9.zip",
-        "size": 16527197
-      }
-    ],
-    "release": {
-      "tag": "1.2.9",
-      "published_at": "2026-12-14T12:43:04Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "GPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "DNS 过滤模块",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "module": {
-      "assets": [
-        "AdGuardHome-Android-v1.2.9.zip"
-      ]
-    },
-    "sort_score": 99.0,
-    "rank": 105
-  },
-  {
-    "id": "persianblocker",
-    "resource_type": "subscription",
-    "name": "PersianBlocker",
-    "repository": "https://github.com/MasterKia/PersianBlocker",
-    "summary": "面向波斯语网站的广告与追踪拦截清单。",
-    "use_case": "波斯语网站用户",
-    "tools": [
-      "AdGuard",
-      "uBlock Origin",
-      "hosts"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 486,
-    "pushed_at": "2026-07-02T22:02:01Z",
-    "created_at": "2022-05-28T13:33:43Z",
-    "subscription_urls": [
-      {
-        "label": "PersianBlockerAds-Domains.txt",
-        "url": "https://raw.githubusercontent.com/MasterKia/PersianBlocker/main/PersianBlockerAds-Domains.txt",
-        "format": "domains",
-        "format_label": "纯域名列表",
-        "rule_count": 34,
-        "bytes": 1209
-      },
-      {
-        "label": "PersianBlockerAds-Hosts.txt",
-        "url": "https://raw.githubusercontent.com/MasterKia/PersianBlocker/main/PersianBlockerAds-Hosts.txt",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 34,
-        "bytes": 1490
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "hosts 格式",
-      "纯域名列表"
-    ],
-    "max_rules": 34,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "AGPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（AGPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "sort_score": 97.2,
-    "rank": 106
-  },
-  {
-    "id": "wifikey-xposed",
-    "resource_type": "module",
-    "name": "WIfikeyXposed",
-    "repository": "https://github.com/TYOPXN360/WIfikeyXposed",
-    "summary": "WiFi 万能钥匙的 Xposed 模块，含去广告与界面精简。",
-    "use_case": "WiFi 万能钥匙用户",
-    "tools": [
-      "LSPosed",
-      "Xposed"
-    ],
-    "category": "去广告应用与 Xposed 模块",
-    "category_group": "去广告应用与 Xposed 模块",
-    "kind": "module",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 92,
-    "pushed_at": "2026-12-17T17:01:13Z",
-    "created_at": "2026-05-07T10:08:19Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "WIfikeyXposed-v1.7.0.apk",
-        "url": "https://github.com/TYOPXN360/WIfikeyXposed/releases/download/v1.7.0/WIfikeyXposed-v1.7.0.apk",
-        "size": 20035099
-      }
-    ],
-    "release": {
-      "tag": "v1.7.0",
-      "published_at": "2026-12-16T18:33:07Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "LSPosed 模块",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "许可证待核验"
-    ],
-    "module": {
-      "assets": [
-        "WIfikeyXposed-v1.7.0.apk"
-      ]
-    },
-    "sort_score": 92.0,
-    "rank": 107
-  },
-  {
-    "id": "youtube-adaway",
-    "resource_type": "module",
-    "name": "YouTube AdAway",
-    "repository": "https://github.com/Xposed-Modules-Repo/ma.wanam.youtubeadaway",
-    "summary": "经典的 Xposed 模块，用于去除 YouTube 应用内广告。",
-    "use_case": "已安装 LSPosed 的用户",
-    "tools": [
-      "LSPosed",
-      "Xposed"
-    ],
-    "category": "去广告应用与 Xposed 模块",
-    "category_group": "去广告应用与 Xposed 模块",
-    "kind": "module",
-    "status": "needs_review",
-    "activity": "stale",
-    "stars": 91,
-    "pushed_at": "2023-09-16T12:27:58Z",
-    "created_at": "2022-10-14T11:20:08Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "YouTubeAdAway.5.1.0.apk",
-        "url": "https://github.com/Xposed-Modules-Repo/ma.wanam.youtubeadaway/releases/download/510-5.1.0/YouTubeAdAway.5.1.0.apk",
-        "size": 3200513
-      }
-    ],
-    "release": {
-      "tag": "510-5.1.0",
-      "published_at": "2023-09-16T12:27:47Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "需要 LSPosed / Xposed；对新版 YouTube 的效果不保证。",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "LSPosed 模块",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "已停更",
-      "许可证待核验"
-    ],
-    "module": {
-      "assets": [
-        "YouTubeAdAway.5.1.0.apk"
-      ]
-    },
-    "sort_score": 91.0,
-    "rank": 108
-  },
-  {
-    "id": "additional-hosts",
-    "resource_type": "subscription",
-    "name": "Additional Hosts",
-    "repository": "https://github.com/DRSDavidSoft/additional-hosts",
-    "summary": "分类整理的广告、跟踪等域名清单。",
-    "use_case": "需要分类清单的用户",
-    "tools": [
-      "hosts",
-      "DNS"
-    ],
-    "category": "通用去广告规则",
-    "category_group": "通用去广告规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "low",
-    "stars": 89,
-    "pushed_at": "2026-01-07T16:17:19Z",
-    "created_at": "2019-07-17T16:36:48Z",
-    "subscription_urls": [
-      {
-        "label": "adservers-and-trackers.txt",
-        "url": "https://raw.githubusercontent.com/DRSDavidSoft/additional-hosts/master/domains/blacklist/adservers-and-trackers.txt",
-        "format": "domains",
-        "format_label": "纯域名列表",
-        "rule_count": 760,
-        "bytes": 23953
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "纯域名列表"
-    ],
-    "max_rules": 760,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "MIT",
-      "author_restriction": "not_stated",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（MIT）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "Hosts 规则",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "更新较少"
-    ],
-    "sort_score": 89.0,
-    "rank": 109
-  },
-  {
-    "id": "privacyshield",
-    "resource_type": "subscription",
-    "name": "PrivacyShield",
-    "repository": "https://github.com/Lennolium/PrivacyShield",
-    "summary": "面向 DNS 级拦截的综合 AdGuard 过滤清单，分多个强度等级。",
-    "use_case": "想按强度选择的用户",
-    "tools": [
-      "AdGuard Home",
-      "Pi-hole"
-    ],
-    "category": "通用去广告规则",
-    "category_group": "通用去广告规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "stale",
-    "stars": 87,
-    "pushed_at": "2024-01-21T17:05:46Z",
-    "created_at": "2022-03-05T18:12:25Z",
-    "subscription_urls": [
-      {
-        "label": "PrivacyShield-hosts.txt",
-        "url": "https://raw.githubusercontent.com/Lennolium/PrivacyShield/master/Filters/PrivacyShield-hosts.txt",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 1003476,
-        "bytes": 26214400
-      },
-      {
-        "label": "PrivacyShield-domains.txt",
-        "url": "https://raw.githubusercontent.com/Lennolium/PrivacyShield/master/Filters/PrivacyShield-domains.txt",
-        "format": "domains",
-        "format_label": "纯域名列表",
-        "rule_count": 1375389,
-        "bytes": 26214400
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "hosts 格式",
-      "纯域名列表"
-    ],
-    "max_rules": 1375389,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "GPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "DNS 域名拦截",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "已停更"
-    ],
-    "sort_score": 87.0,
-    "rank": 110
-  },
-  {
-    "id": "cubic-adblock",
-    "resource_type": "module",
-    "name": "Cubic AdBlock",
-    "repository": "https://github.com/Vaz15k/Cubic-AdBlock",
-    "summary": "基于 hosts 的 Root 去广告模块，规则定期自动更新。",
-    "use_case": "想要轻量 hosts 模块的用户",
-    "tools": [
-      "Root 模块",
-      "hosts"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "listed",
-    "activity": "active",
-    "stars": 81,
-    "pushed_at": "2026-12-28T21:47:42Z",
-    "created_at": "2023-10-17T02:24:22Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "Cubic-AdBlock.zip",
-        "url": "https://github.com/Vaz15k/Cubic-AdBlock/releases/download/v3.32/Cubic-AdBlock.zip",
-        "size": 3815190
-      }
-    ],
-    "release": {
-      "tag": "v3.32",
-      "published_at": "2026-12-21T20:32:49Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "MIT",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（MIT）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "Hosts 模块",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "module": {
-      "assets": [
-        "Cubic-AdBlock.zip"
-      ]
-    },
-    "sort_score": 81.0,
-    "rank": 111
-  },
-  {
-    "id": "disad",
-    "resource_type": "module",
-    "name": "disAD",
-    "repository": "https://github.com/kalvsupu/disAD",
-    "summary": "免 Root 的本地广告拦截应用，用本地 VPN 过滤 DNS，并用无障碍跳过开屏广告。",
-    "use_case": "没有 Root 但想全机去广告的用户",
-    "tools": [
-      "免 Root",
-      "Android 8.0+"
-    ],
-    "category": "去广告应用与 Xposed 模块",
-    "category_group": "去广告应用与 Xposed 模块",
-    "kind": "module",
-    "status": "listed",
-    "activity": "active",
-    "stars": 80,
-    "pushed_at": "2026-12-27T13:42:03Z",
-    "created_at": "2026-10-01T13:44:40Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "disAD-v2.6.4.apk",
-        "url": "https://github.com/kalvsupu/disAD/releases/download/v2.6.4/disAD-v2.6.4.apk",
-        "size": 29112126
-      }
-    ],
-    "release": {
-      "tag": "v2.6.4",
-      "published_at": "2026-11-30T14:33:24Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "纯本地运行、不联网；APK 从 GitHub Releases 下载。",
-    "review": {
-      "license_status": "declared",
-      "license_label": "MIT",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（MIT）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "免 Root 应用",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "module": {
-      "assets": [
-        "disAD-v2.6.4.apk"
-      ]
-    },
-    "sort_score": 80.0,
-    "rank": 112
+    "rank": 96
   },
   {
     "id": "antiadblockfilters",
@@ -7197,3010 +6224,6 @@
       "许可证待核验"
     ],
     "sort_score": 79.0,
-    "rank": 113
-  },
-  {
-    "id": "adguardhome-filters-alex",
-    "resource_type": "subscription",
-    "name": "AdGuard Home Filters（alexsannikov）",
-    "repository": "https://github.com/alexsannikov/adguardhome-filters",
-    "summary": "由 hosts 文件转换而来的 AdGuard Home 过滤清单。",
-    "use_case": "AdGuard Home 用户",
-    "tools": [
-      "AdGuard Home"
-    ],
-    "category": "通用去广告规则",
-    "category_group": "通用去广告规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 75,
-    "pushed_at": "2026-12-28T08:30:24Z",
-    "created_at": "2019-03-04T15:12:44Z",
-    "subscription_urls": [
-      {
-        "label": "admalware.txt",
-        "url": "https://raw.githubusercontent.com/alexsannikov/adguardhome-filters/master/admalware.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 85064,
-        "bytes": 1960902
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 85064,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "MIT",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（MIT）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "AdGuard 规则",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "sort_score": 75.0,
-    "rank": 114
-  },
-  {
-    "id": "adblock-pro",
-    "resource_type": "module",
-    "name": "AdBlock Pro",
-    "repository": "https://github.com/Ccmra404/AdBlock-Pro",
-    "summary": "Go 编写的轻量 DNS 去广告模块，强调精准过滤、分应用接管流量，并兼容 VPN 与代理。",
-    "use_case": "用 VPN 或代理又想全机去广告的 Root 用户",
-    "tools": [
-      "KernelSU",
-      "Magisk",
-      "APatch",
-      "ARM64"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "listed",
-    "activity": "active",
-    "stars": 74,
-    "pushed_at": "2026-12-27T14:40:16Z",
-    "created_at": "2026-10-13T10:03:10Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "AdBlock-Pro-v0.15.5-arm64.zip",
-        "url": "https://github.com/Ccmra404/AdBlock-Pro/releases/download/v0.15.5/AdBlock-Pro-v0.15.5-arm64.zip",
-        "size": 11113021
-      }
-    ],
-    "release": {
-      "tag": "v0.15.5",
-      "published_at": "2026-12-20T11:13:05Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "仅支持 ARM64；发布包附 sha256 校验文件。内置规则引用 10007、AWAvenue 等上游，详见上游 THIRD_PARTY_NOTICES。",
-    "review": {
-      "license_status": "declared",
-      "license_label": "GPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "DNS 去广告模块",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "module": {
-      "assets": [
-        "AdBlock-Pro-v0.15.5-arm64.zip"
-      ]
-    },
-    "sort_score": 74.0,
-    "rank": 115
-  },
-  {
-    "id": "smashblock",
-    "resource_type": "subscription",
-    "name": "SmashBlock",
-    "repository": "https://github.com/smashah/smashblock",
-    "summary": "自动更新的 AdGuard 拦截清单。",
-    "use_case": "AdGuard 用户",
-    "tools": [
-      "AdGuard"
-    ],
-    "category": "通用去广告规则",
-    "category_group": "通用去广告规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 69,
-    "pushed_at": "2026-12-23T14:42:14Z",
-    "created_at": "2020-03-01T18:19:55Z",
-    "subscription_urls": [
-      {
-        "label": "blocklist.txt",
-        "url": "https://raw.githubusercontent.com/smashah/smashblock/master/blocklist.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 971854,
-        "bytes": 26214400
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 971854,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "DNS 域名拦截",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "许可证待核验"
-    ],
-    "sort_score": 69.0,
-    "rank": 116
-  },
-  {
-    "id": "youslist",
-    "resource_type": "subscription",
-    "name": "YousList",
-    "repository": "https://github.com/yous/YousList",
-    "summary": "主要针对韩国网站的广告过滤清单。",
-    "use_case": "浏览韩语网站的用户",
-    "tools": [
-      "hosts",
-      "uBlock Origin"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 329,
-    "pushed_at": "2026-12-22T07:59:01Z",
-    "created_at": "2014-09-13T15:03:04Z",
-    "subscription_urls": [
-      {
-        "label": "hosts.txt",
-        "url": "https://raw.githubusercontent.com/yous/YousList/master/hosts.txt",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 627,
-        "bytes": 16386
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "hosts 格式"
-    ],
-    "max_rules": 627,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则",
-      "许可证待核验"
-    ],
-    "sort_score": 65.8,
-    "rank": 117
-  },
-  {
-    "id": "quarklist",
-    "resource_type": "subscription",
-    "name": "Quarklist",
-    "repository": "https://github.com/bamf2077/quarklist",
-    "summary": "针对国内用户的广告过滤列表，作为 EasyList China 的补充。",
-    "use_case": "浏览器扩展用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "stale",
-    "stars": 64,
-    "pushed_at": "2023-11-11T14:32:50Z",
-    "created_at": "2018-03-25T07:50:04Z",
-    "subscription_urls": [
-      {
-        "label": "quarklist.txt",
-        "url": "https://raw.githubusercontent.com/bamf2077/quarklist/master/dist/quarklist.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 549,
-        "bytes": 14619
-      },
-      {
-        "label": "hosts",
-        "url": "https://raw.githubusercontent.com/bamf2077/quarklist/master/dist/hosts",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 569,
-        "bytes": 16441
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法",
-      "hosts 格式"
-    ],
-    "max_rules": 569,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "MIT",
-      "author_restriction": "not_stated",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（MIT）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "已停更"
-    ],
-    "sort_score": 64.0,
-    "rank": 118
-  },
-  {
-    "id": "ksu-systemless-hosts-dchristl",
-    "resource_type": "module",
-    "name": "KernelSU Systemless Hosts",
-    "repository": "https://github.com/dchristl/KernelSU-systemless-hosts",
-    "summary": "让 AdAway 等 hosts 类应用可在 KernelSU 上使用的前置模块。",
-    "use_case": "使用 KernelSU 的 AdAway 用户",
-    "tools": [
-      "KernelSU"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "needs_review",
-    "activity": "stale",
-    "stars": 62,
-    "pushed_at": "2023-07-01T10:40:39Z",
-    "created_at": "2023-07-01T10:08:26Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "kernel-su-hosts.zip",
-        "url": "https://github.com/dchristl/KernelSU-systemless-hosts/releases/download/v1.0/kernel-su-hosts.zip",
-        "size": 1662
-      }
-    ],
-    "release": {
-      "tag": "v1.0",
-      "published_at": "2023-07-01T10:40:40Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "与 Systemless Hosts（KernelSU 版）用途相同，二选一。",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "前置 / 辅助模块",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "已停更",
-      "许可证待核验"
-    ],
-    "module": {
-      "assets": [
-        "kernel-su-hosts.zip"
-      ]
-    },
-    "sort_score": 62.0,
-    "rank": 119
-  },
-  {
-    "id": "additional-filters-cn",
-    "resource_type": "subscription",
-    "name": "AdditionalFiltersCN",
-    "repository": "https://github.com/RainSlide/AdditionalFiltersCN",
-    "summary": "面向中文网站的浏览器扩展补充过滤规则。",
-    "use_case": "浏览中文网站的用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 58,
-    "pushed_at": "2026-11-13T14:21:07Z",
-    "created_at": "2017-12-20T06:45:48Z",
-    "subscription_urls": [
-      {
-        "label": "CN.txt",
-        "url": "https://raw.githubusercontent.com/RainSlide/AdditionalFiltersCN/master/CN.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 730,
-        "bytes": 49237
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 730,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "许可证待核验"
-    ],
-    "sort_score": 58.0,
-    "rank": 120
-  },
-  {
-    "id": "xiaomi-browser-tuner",
-    "resource_type": "module",
-    "name": "XiaomiBrowserTuner",
-    "repository": "https://github.com/hupanxiaozhu/XiaomiBrowserTuner",
-    "summary": "小米浏览器去广告与界面精简的 LSPosed 模块。",
-    "use_case": "小米手机用户",
-    "tools": [
-      "LSPosed"
-    ],
-    "category": "去广告应用与 Xposed 模块",
-    "category_group": "去广告应用与 Xposed 模块",
-    "kind": "module",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 57,
-    "pushed_at": "2026-12-24T16:42:14Z",
-    "created_at": "2026-09-20T06:37:44Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "XiaomiBrowserTuner-2.3.2.apk",
-        "url": "https://github.com/hupanxiaozhu/XiaomiBrowserTuner/releases/download/v2.3.2/XiaomiBrowserTuner-2.3.2.apk",
-        "size": 2319919
-      }
-    ],
-    "release": {
-      "tag": "v2.3.2",
-      "published_at": "2026-11-30T18:28:34Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "LSPosed 模块",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "许可证待核验"
-    ],
-    "module": {
-      "assets": [
-        "XiaomiBrowserTuner-2.3.2.apk"
-      ]
-    },
-    "sort_score": 57.0,
-    "rank": 121
-  },
-  {
-    "id": "adaway-kernelsu-helper",
-    "resource_type": "module",
-    "name": "AdAway KernelSU Helper",
-    "repository": "https://github.com/symbuzzer/adaway-kernelsu-helper",
-    "summary": "让 AdAway 可以在 KernelSU 上写入 hosts 的辅助模块。",
-    "use_case": "使用 KernelSU 的 AdAway 用户",
-    "tools": [
-      "KernelSU"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "listed",
-    "activity": "stale",
-    "stars": 54,
-    "pushed_at": "2024-04-16T14:38:36Z",
-    "created_at": "2023-07-22T17:45:47Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "adaway-kernelsu-helper.zip",
-        "url": "https://github.com/symbuzzer/adaway-kernelsu-helper/releases/download/v1.0.3/adaway-kernelsu-helper.zip",
-        "size": 29831
-      }
-    ],
-    "release": {
-      "tag": "v1.0.3",
-      "published_at": "2024-04-16T14:38:36Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "同一作者的 Systemless Hosts 模块的精简替代。",
-    "review": {
-      "license_status": "declared",
-      "license_label": "GPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "前置 / 辅助模块",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "已停更"
-    ],
-    "module": {
-      "assets": [
-        "adaway-kernelsu-helper.zip"
-      ]
-    },
-    "sort_score": 54.0,
-    "rank": 122
-  },
-  {
-    "id": "adblock-iran",
-    "resource_type": "subscription",
-    "name": "Adblock Iran",
-    "repository": "https://github.com/farrokhi/adblock-iran",
-    "summary": "针对伊朗网站的广告过滤规则。",
-    "use_case": "浏览波斯语网站的用户",
-    "tools": [
-      "uBlock Origin",
-      "Pi-hole"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "stale",
-    "stars": 268,
-    "pushed_at": "2024-05-16T16:57:32Z",
-    "created_at": "2016-10-14T17:19:45Z",
-    "subscription_urls": [
-      {
-        "label": "filter.txt",
-        "url": "https://raw.githubusercontent.com/farrokhi/adblock-iran/master/filter.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 1278,
-        "bytes": 48053
-      },
-      {
-        "label": "pihole.txt",
-        "url": "https://raw.githubusercontent.com/farrokhi/adblock-iran/master/pihole.txt",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 169,
-        "bytes": 2411
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法",
-      "hosts 格式"
-    ],
-    "max_rules": 1278,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "BSD-2-Clause",
-      "author_restriction": "not_stated",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（BSD-2-Clause）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则",
-      "已停更"
-    ],
-    "sort_score": 53.6,
-    "rank": 123
-  },
-  {
-    "id": "adblock2-jp",
-    "resource_type": "subscription",
-    "name": "AdGuard Japanese filter Plus",
-    "repository": "https://github.com/Yuki2718/adblock2",
-    "summary": "在 AdGuard 日文过滤器基础上补充的个人规则。",
-    "use_case": "浏览日语网站的用户",
-    "tools": [
-      "AdGuard",
-      "uBlock Origin"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 258,
-    "pushed_at": "2026-12-26T17:03:34Z",
-    "created_at": "2022-10-11T17:42:29Z",
-    "subscription_urls": [
-      {
-        "label": "jpf-plus.txt",
-        "url": "https://yuki2718.github.io/adblock2/japanese/jpf-plus.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 654,
-        "bytes": 38845
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 654,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "GPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "sort_score": 51.6,
-    "rank": 124
-  },
-  {
-    "id": "abpindo",
-    "resource_type": "subscription",
-    "name": "ABPindo",
-    "repository": "https://github.com/ABPindo/indonesianadblockrules",
-    "summary": "补充 EasyList 的印尼语和马来语广告过滤规则。",
-    "use_case": "浏览印尼语网站的用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 253,
-    "pushed_at": "2026-12-28T02:01:25Z",
-    "created_at": "2015-03-14T04:41:46Z",
-    "subscription_urls": [
-      {
-        "label": "abpindo.txt",
-        "url": "https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 6119,
-        "bytes": 325456
-      },
-      {
-        "label": "abpindo_annoyances.txt",
-        "url": "https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo_annoyances.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 148,
-        "bytes": 7978
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 6119,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则",
-      "许可证待核验"
-    ],
-    "sort_score": 50.6,
-    "rank": 125
-  },
-  {
-    "id": "magicalprotection",
-    "resource_type": "module",
-    "name": "MagicalProtection",
-    "repository": "https://github.com/programminghoch10/MagicalProtection",
-    "summary": "纯 Magisk 的完全 systemless hosts 去广告模块。",
-    "use_case": "Magisk 用户",
-    "tools": [
-      "Magisk"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 48,
-    "pushed_at": "2026-09-09T01:57:08Z",
-    "created_at": "2023-08-21T18:38:03Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "MagicalProtection-mv19-hv121.zip",
-        "url": "https://github.com/programminghoch10/MagicalProtection/releases/download/mv19-hv121/MagicalProtection-mv19-hv121.zip",
-        "size": 1618052
-      }
-    ],
-    "release": {
-      "tag": "mv19-hv121",
-      "published_at": "2026-09-09T01:57:06Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "仅支持 Magisk。",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "Hosts 模块",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "许可证待核验"
-    ],
-    "module": {
-      "assets": [
-        "MagicalProtection-mv19-hv121.zip"
-      ]
-    },
-    "sort_score": 48.0,
-    "rank": 126
-  },
-  {
-    "id": "router-adbyby-adrules",
-    "resource_type": "subscription",
-    "name": "Router adbyby AdRules",
-    "repository": "https://github.com/HDYOU/router-adbyby-AdRules",
-    "summary": "供路由器端 adbyby 使用的去广告规则，另提供 hosts 与 dnsmasq 格式。",
-    "use_case": "在路由器上部署去广告的用户",
-    "tools": [
-      "adbyby",
-      "hosts",
-      "dnsmasq"
-    ],
-    "category": "代理与路由器规则",
-    "category_group": "代理与路由器规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 43,
-    "pushed_at": "2026-12-29T07:33:59Z",
-    "created_at": "2022-07-25T10:48:32Z",
-    "subscription_urls": [
-      {
-        "label": "AdRules-ad-hosts.txt",
-        "url": "https://raw.githubusercontent.com/HDYOU/router-adbyby-AdRules/main/AdRules-ad-hosts.txt",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 230015,
-        "bytes": 6904523
-      },
-      {
-        "label": "AdRules-ad-dnsmasq.conf",
-        "url": "https://raw.githubusercontent.com/HDYOU/router-adbyby-AdRules/main/AdRules-ad-dnsmasq.conf",
-        "format": "dnsmasq",
-        "format_label": "dnsmasq 格式",
-        "rule_count": 230015,
-        "bytes": 7134538
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "dnsmasq 格式",
-      "hosts 格式"
-    ],
-    "max_rules": 230015,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "路由器规则",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "许可证待核验"
-    ],
-    "sort_score": 43.0,
-    "rank": 127
-  },
-  {
-    "id": "adguardhome-rules-5whys",
-    "resource_type": "subscription",
-    "name": "AdGuardHome-rules（5whys）",
-    "repository": "https://github.com/5whys-adblock/AdGuardHome-rules",
-    "summary": "面向中国区用户的 AdGuard Home 拦截规则，分四档强度。",
-    "use_case": "AdGuard Home 用户",
-    "tools": [
-      "AdGuard Home"
-    ],
-    "category": "通用去广告规则",
-    "category_group": "通用去广告规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 41,
-    "pushed_at": "2026-12-29T09:40:54Z",
-    "created_at": "2023-01-02T04:25:20Z",
-    "subscription_urls": [
-      {
-        "label": "output_medium.txt",
-        "url": "https://raw.githubusercontent.com/5whys-adblock/AdGuardHome-rules/main/rules/output_medium.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 351686,
-        "bytes": 8323041
-      },
-      {
-        "label": "output_full.txt",
-        "url": "https://raw.githubusercontent.com/5whys-adblock/AdGuardHome-rules/main/rules/output_full.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 559998,
-        "bytes": 12960655
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 559998,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "MIT",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（MIT）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "AdGuard Home 规则",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "sort_score": 41.0,
-    "rank": 128
-  },
-  {
-    "id": "adguard-home-gogogo",
-    "resource_type": "module",
-    "name": "AdGuard Home GoGoGo",
-    "repository": "https://github.com/WEIHEWU/AdGuard-Home-GoGoGo",
-    "summary": "轻量的 AdGuard Home 模块，支持海外 / 国内双模式一键切换，并同步上游规则。",
-    "use_case": "需要在中外网络间切换的用户",
-    "tools": [
-      "Root 模块",
-      "管理器 App"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 41,
-    "pushed_at": "2026-12-23T08:25:52Z",
-    "created_at": "2026-10-11T04:01:53Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "AdGuard_Home_gogogo_20261223.2.zip",
-        "url": "https://github.com/WEIHEWU/AdGuard-Home-GoGoGo/releases/download/v20261223.2/AdGuard_Home_gogogo_20261223.2.zip",
-        "size": 16716798
-      }
-    ],
-    "release": {
-      "tag": "v20261223.2",
-      "published_at": "2026-12-23T08:26:17Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "发布包含模块 zip、管理器 APK 与 SHA256SUMS。",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "DNS 去广告模块",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "许可证待核验"
-    ],
-    "module": {
-      "assets": [
-        "AdGuard_Home_gogogo_20261223.2.zip"
-      ]
-    },
-    "sort_score": 41.0,
-    "rank": 129
-  },
-  {
-    "id": "hostshield",
-    "resource_type": "module",
-    "name": "HostShield",
-    "repository": "https://github.com/SysAdminDoc/HostShield",
-    "summary": "受 AdAway 启发、基于 hosts 的安卓去广告应用。",
-    "use_case": "想要比 AdAway 更现代界面的用户",
-    "tools": [
-      "Root",
-      "hosts"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "listed",
-    "activity": "active",
-    "stars": 41,
-    "pushed_at": "2026-11-19T23:40:37Z",
-    "created_at": "2025-07-18T11:00:56Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "HostShield-v6.9.69-full-release.apk",
-        "url": "https://github.com/SysAdminDoc/HostShield/releases/download/v6.9.69/HostShield-v6.9.69-full-release.apk",
-        "size": 5244727
-      }
-    ],
-    "release": {
-      "tag": "v6.9.69",
-      "published_at": "2026-08-30T03:52:34Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "APK 从 GitHub Releases 下载，附 SHA256 校验。",
-    "review": {
-      "license_status": "declared",
-      "license_label": "GPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "Hosts 模块",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "module": {
-      "assets": [
-        "HostShield-v6.9.69-full-release.apk"
-      ]
-    },
-    "sort_score": 41.0,
-    "rank": 130
-  },
-  {
-    "id": "adguarddns4magisk",
-    "resource_type": "module",
-    "name": "AdGuardDNS4Magisk",
-    "repository": "https://github.com/Magisk-Modules-Alt-Repo/AdGuardDNS4Magisk",
-    "summary": "以 systemless 方式把设备 DNS 指向 AdGuard DNS，从而拦截广告与跟踪。",
-    "use_case": "想要最简配置的用户",
-    "tools": [
-      "Magisk"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "listed",
-    "activity": "stale",
-    "stars": 41,
-    "pushed_at": "2024-01-07T11:42:10Z",
-    "created_at": "2023-03-15T11:35:45Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "AdGuardDNS4Magisk-v2.7f.zip",
-        "url": "https://github.com/Magisk-Modules-Alt-Repo/AdGuardDNS4Magisk/releases/download/2.7f/AdGuardDNS4Magisk-v2.7f.zip",
-        "size": 23185
-      }
-    ],
-    "release": {
-      "tag": "2.7f",
-      "published_at": "2023-03-15T13:13:34Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "配置简单、体积小；上游自 2024-01 起未再推送。",
-    "review": {
-      "license_status": "declared",
-      "license_label": "LGPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（LGPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "DNS 过滤模块",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "已停更"
-    ],
-    "module": {
-      "assets": [
-        "AdGuardDNS4Magisk-v2.7f.zip"
-      ]
-    },
-    "sort_score": 41.0,
-    "rank": 131
-  },
-  {
-    "id": "adblockid",
-    "resource_type": "subscription",
-    "name": "AdBlockID",
-    "repository": "https://github.com/realodix/AdBlockID",
-    "summary": "面向印尼和马来西亚的广告过滤规则。",
-    "use_case": "浏览印尼语网站的用户",
-    "tools": [
-      "AdGuard",
-      "uBlock Origin"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 189,
-    "pushed_at": "2026-12-28T17:25:17Z",
-    "created_at": "2017-11-20T05:12:09Z",
-    "subscription_urls": [
-      {
-        "label": "adblockid.adfl.txt",
-        "url": "https://raw.githubusercontent.com/realodix/AdBlockID/main/dist/adblockid.adfl.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 3887,
-        "bytes": 342496
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 3887,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "GPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "sort_score": 37.8,
-    "rank": 132
-  },
-  {
-    "id": "systemless-adblocker",
-    "resource_type": "module",
-    "name": "Systemless Adblocker",
-    "repository": "https://github.com/Magisk-Modules-Alt-Repo/systemless-adblocker",
-    "summary": "由 Systemless Hosts 衍生的 hosts 去广告模块。",
-    "use_case": "Magisk 用户",
-    "tools": [
-      "Magisk"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "listed",
-    "activity": "low",
-    "stars": 37,
-    "pushed_at": "2025-02-22T14:19:31Z",
-    "created_at": "2024-06-08T16:49:47Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "Systemless_Adblocker_V1.11.zip",
-        "url": "https://github.com/Magisk-Modules-Alt-Repo/systemless-adblocker/releases/download/1.11/Systemless_Adblocker_V1.11.zip",
-        "size": 477226
-      }
-    ],
-    "release": {
-      "tag": "1.11",
-      "published_at": "2025-02-22T14:19:31Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "社区仓库收录版本。",
-    "review": {
-      "license_status": "declared",
-      "license_label": "MIT",
-      "author_restriction": "not_stated",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（MIT）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "Hosts 去广告模块",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "更新较少"
-    ],
-    "module": {
-      "assets": [
-        "Systemless_Adblocker_V1.11.zip"
-      ]
-    },
-    "sort_score": 37.0,
-    "rank": 133
-  },
-  {
-    "id": "streamnoads",
-    "resource_type": "subscription",
-    "name": "StreamNoAds",
-    "repository": "https://github.com/tammo2701/StreamNoAds",
-    "summary": "面向流媒体服务的广告拦截清单。",
-    "use_case": "使用流媒体服务的用户",
-    "tools": [
-      "AdGuard Home",
-      "Pi-hole"
-    ],
-    "category": "专项规则",
-    "category_group": "专项规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 36,
-    "pushed_at": "2026-11-01T20:50:03Z",
-    "created_at": "2025-04-19T15:28:11Z",
-    "subscription_urls": [
-      {
-        "label": "adblock-streaming-services",
-        "url": "https://raw.githubusercontent.com/tammo2701/StreamNoAds/main/adblock-streaming-services",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 151,
-        "bytes": 6026
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "hosts 格式"
-    ],
-    "max_rules": 151,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "专项规则",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "许可证待核验"
-    ],
-    "sort_score": 36.0,
-    "rank": 134
-  },
-  {
-    "id": "abpvn",
-    "resource_type": "subscription",
-    "name": "ABPVN",
-    "repository": "https://github.com/abpvn/abpvn",
-    "summary": "面向越南语网站的广告过滤规则。",
-    "use_case": "浏览越南语网站的用户",
-    "tools": [
-      "AdGuard",
-      "uBlock Origin"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 179,
-    "pushed_at": "2026-12-29T09:21:47Z",
-    "created_at": "2016-07-10T08:26:41Z",
-    "subscription_urls": [
-      {
-        "label": "abpvn.txt",
-        "url": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 1083,
-        "bytes": 46209
-      },
-      {
-        "label": "abpvn_adguard.txt",
-        "url": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn_adguard.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 1170,
-        "bytes": 54827
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 1170,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "GPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "sort_score": 35.8,
-    "rank": 135
-  },
-  {
-    "id": "frellwits",
-    "resource_type": "subscription",
-    "name": "Frellwit's Swedish Filter",
-    "repository": "https://github.com/lassekongo83/Frellwits-filter-lists",
-    "summary": "面向瑞典语网站的过滤规则与 hosts。",
-    "use_case": "瑞典语网站用户",
-    "tools": [
-      "uBlock Origin",
-      "hosts"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 168,
-    "pushed_at": "2026-12-29T05:53:49Z",
-    "created_at": "2016-07-24T08:55:21Z",
-    "subscription_urls": [
-      {
-        "label": "Swedish-Filter.txt",
-        "url": "https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Filter.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 3515,
-        "bytes": 235377
-      },
-      {
-        "label": "Swedish-Hosts-File.txt",
-        "url": "https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Hosts-File.txt",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 1150,
-        "bytes": 35670
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法",
-      "hosts 格式"
-    ],
-    "max_rules": 3515,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "GPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "sort_score": 33.6,
-    "rank": 136
-  },
-  {
-    "id": "ruadlist",
-    "resource_type": "subscription",
-    "name": "RU AdList",
-    "repository": "https://github.com/easylist/ruadlist",
-    "summary": "面向俄语网站的官方 EasyList 补充清单。",
-    "use_case": "俄语网站用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 164,
-    "pushed_at": "2026-12-28T17:19:29Z",
-    "created_at": "2020-09-29T08:42:49Z",
-    "subscription_urls": [
-      {
-        "label": "ruadlist.txt",
-        "url": "https://easylist-downloads.adblockplus.org/ruadlist.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 26751,
-        "bytes": 1114301
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 26751,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则",
-      "许可证待核验"
-    ],
-    "sort_score": 32.8,
-    "rank": 137
-  },
-  {
-    "id": "turkish-ad-hosts",
-    "resource_type": "subscription",
-    "name": "Turkish Ad Hosts",
-    "repository": "https://github.com/symbuzzer/Turkish-Ad-Hosts",
-    "summary": "面向土耳其语的广告 hosts 与 AdGuard 规则。",
-    "use_case": "土耳其语网站用户",
-    "tools": [
-      "hosts",
-      "AdGuard"
-    ],
-    "category": "通用去广告规则",
-    "category_group": "通用去广告规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 150,
-    "pushed_at": "2026-09-04T18:14:25Z",
-    "created_at": "2022-11-17T09:34:46Z",
-    "subscription_urls": [
-      {
-        "label": "hosts",
-        "url": "https://raw.githubusercontent.com/symbuzzer/Turkish-Ad-Hosts/main/hosts",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 2462,
-        "bytes": 75728
-      },
-      {
-        "label": "filter.txt（AdGuard）",
-        "url": "https://raw.githubusercontent.com/symbuzzer/Turkish-Ad-Hosts/main/adguard/filter.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 2071,
-        "bytes": 48360
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法",
-      "hosts 格式"
-    ],
-    "max_rules": 2462,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "GPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "Hosts 规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "sort_score": 30.0,
-    "rank": 138
-  },
-  {
-    "id": "turkish-ad-hosts-module",
-    "resource_type": "module",
-    "name": "Turkish Ad Hosts 模块",
-    "repository": "https://github.com/symbuzzer/Turkish-Ad-Hosts",
-    "summary": "土耳其广告 hosts 项目的 Root 模块版本，兼容 Magisk、KernelSU 和 APatch。",
-    "use_case": "土耳其语环境的 Root 用户",
-    "tools": [
-      "Magisk",
-      "KernelSU",
-      "APatch"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "listed",
-    "activity": "active",
-    "stars": 150,
-    "pushed_at": "2026-09-04T18:14:25Z",
-    "created_at": "2022-11-17T09:34:46Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "turkish-ad-hosts-magisk-kernelsu-apatch-module.zip",
-        "url": "https://github.com/symbuzzer/Turkish-Ad-Hosts/releases/download/v26090418/turkish-ad-hosts-magisk-kernelsu-apatch-module.zip",
-        "size": 34614
-      }
-    ],
-    "release": {
-      "tag": "v26090418",
-      "published_at": "2026-09-04T18:14:21Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "GPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "Hosts 模块",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "module": {
-      "assets": [
-        "turkish-ad-hosts-magisk-kernelsu-apatch-module.zip"
-      ]
-    },
-    "sort_score": 30.0,
-    "rank": 139
-  },
-  {
-    "id": "youtube-blockads",
-    "resource_type": "subscription",
-    "name": "YouTube BlockAds List",
-    "repository": "https://github.com/oiyay/Youtube_BlockAds_List",
-    "summary": "维护 YouTube 广告域名的拦截清单，输出多种格式。",
-    "use_case": "想减少 YouTube 广告的用户",
-    "tools": [
-      "hosts",
-      "DNS"
-    ],
-    "category": "专项规则",
-    "category_group": "专项规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "low",
-    "stars": 29,
-    "pushed_at": "2025-09-28T09:48:32Z",
-    "created_at": "2025-05-26T10:09:53Z",
-    "subscription_urls": [
-      {
-        "label": "domains.txt",
-        "url": "https://raw.githubusercontent.com/oiyay/Youtube_BlockAds_List/main/output/domains.txt",
-        "format": "domains",
-        "format_label": "纯域名列表",
-        "rule_count": 9245,
-        "bytes": 300705
-      },
-      {
-        "label": "hosts.ipv4.txt",
-        "url": "https://raw.githubusercontent.com/oiyay/Youtube_BlockAds_List/main/output/hosts.ipv4.txt",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 9245,
-        "bytes": 374665
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "hosts 格式",
-      "纯域名列表"
-    ],
-    "max_rules": 9245,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "专项规则",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "更新较少",
-      "许可证待核验"
-    ],
-    "sort_score": 29.0,
-    "rank": 140
-  },
-  {
-    "id": "easylist-cz-sk",
-    "resource_type": "subscription",
-    "name": "EasyList Czech and Slovak",
-    "repository": "https://github.com/tomasko126/easylistczechandslovak",
-    "summary": "捷克语和斯洛伐克语的官方 EasyList 补充清单。",
-    "use_case": "浏览捷克语网站的用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 138,
-    "pushed_at": "2026-12-10T15:37:56Z",
-    "created_at": "2013-08-17T17:58:27Z",
-    "subscription_urls": [
-      {
-        "label": "filters.txt",
-        "url": "https://raw.githubusercontent.com/tomasko126/easylistczechandslovak/master/filters.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 580,
-        "bytes": 21995
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 580,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "CC BY-SA 4.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（CC-BY-SA-4.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "sort_score": 27.6,
-    "rank": 141
-  },
-  {
-    "id": "ukrainianfilters",
-    "resource_type": "subscription",
-    "name": "Ukrainian Filters",
-    "repository": "https://github.com/ukrainianfilters/lists",
-    "summary": "面向乌克兰语网站的广告与隐私过滤清单。",
-    "use_case": "乌克兰语网站用户",
-    "tools": [
-      "AdGuard",
-      "uBlock Origin",
-      "hosts"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 118,
-    "pushed_at": "2026-12-05T19:43:15Z",
-    "created_at": "2024-08-02T09:04:40Z",
-    "subscription_urls": [
-      {
-        "label": "ads.txt",
-        "url": "https://raw.githubusercontent.com/ukrainianfilters/lists/main/ads/ads.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 1476,
-        "bytes": 76280
-      },
-      {
-        "label": "hosts.txt",
-        "url": "https://raw.githubusercontent.com/ukrainianfilters/lists/main/hosts/hosts.txt",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 108,
-        "bytes": 3772
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法",
-      "hosts 格式"
-    ],
-    "max_rules": 1476,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "GPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "sort_score": 23.6,
-    "rank": 142
-  },
-  {
-    "id": "adaway-systemless",
-    "resource_type": "module",
-    "name": "AdAway Systemless Module",
-    "repository": "https://github.com/g7755726/AdAway-Ad-Blocker-Systemless-Magisk-Module",
-    "summary": "以 systemless 方式把最新版 AdAway 安装为系统应用的 Magisk 模块。",
-    "use_case": "想让 AdAway 开机自启的 Magisk 用户",
-    "tools": [
-      "Magisk"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "listed",
-    "activity": "low",
-    "stars": 21,
-    "pushed_at": "2025-10-22T22:34:28Z",
-    "created_at": "2024-12-16T07:18:53Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "Adaway_Ad_Blocker-v1.3.zip",
-        "url": "https://github.com/g7755726/AdAway-Ad-Blocker-Systemless-Magisk-Module/releases/download/v1.3/Adaway_Ad_Blocker-v1.3.zip",
-        "size": 21197472
-      }
-    ],
-    "release": {
-      "tag": "v1.3",
-      "published_at": "2025-10-19T06:17:03Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "配合 AdAway 使用。",
-    "review": {
-      "license_status": "declared",
-      "license_label": "GPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "Hosts 模块",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "更新较少"
-    ],
-    "module": {
-      "assets": [
-        "Adaway_Ad_Blocker-v1.3.zip"
-      ]
-    },
-    "sort_score": 21.0,
-    "rank": 143
-  },
-  {
-    "id": "ihateads",
-    "resource_type": "module",
-    "name": "ihateads",
-    "repository": "https://github.com/ash-iir/ihateads",
-    "summary": "Rust 编写的 Root 去广告工具，主打免重启生效，含 DNS 过滤与热点去广告。",
-    "use_case": "愿意尝试新项目的进阶用户",
-    "tools": [
-      "Root",
-      "热点共享"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "listed",
-    "activity": "active",
-    "stars": 18,
-    "pushed_at": "2026-12-29T00:30:32Z",
-    "created_at": "2026-11-29T15:55:03Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "ihateads-v1.0.141-universal.zip",
-        "url": "https://github.com/ash-iir/ihateads/releases/download/v1.0.141/ihateads-v1.0.141-universal.zip",
-        "size": 12577097
-      }
-    ],
-    "release": {
-      "tag": "v1.0.141",
-      "published_at": "2026-12-24T08:30:53Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "发布包附 SHA256SUMS 与签名。项目较新、Star 较少，使用前请自行评估。",
-    "review": {
-      "license_status": "declared",
-      "license_label": "MIT",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（MIT）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "DNS 去广告模块",
-    "region": "global",
-    "region_label": "国际通用",
-    "sort_weight": 1.0,
-    "module": {
-      "assets": [
-        "ihateads-v1.0.141-universal.zip"
-      ]
-    },
-    "sort_score": 18.0,
-    "rank": 144
-  },
-  {
-    "id": "turk-adlist",
-    "resource_type": "subscription",
-    "name": "Turk Adlist",
-    "repository": "https://github.com/bkrucarci/turk-adlist",
-    "summary": "面向土耳其网站的广告服务器清单。",
-    "use_case": "浏览土耳其语网站的用户",
-    "tools": [
-      "hosts",
-      "Pi-hole"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "stale",
-    "stars": 78,
-    "pushed_at": "2023-12-01T17:06:18Z",
-    "created_at": "2016-11-19T10:02:30Z",
-    "subscription_urls": [
-      {
-        "label": "hosts",
-        "url": "https://raw.githubusercontent.com/bkrucarci/turk-adlist/master/hosts",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 1218,
-        "bytes": 33905
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "hosts 格式"
-    ],
-    "max_rules": 1218,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则",
-      "已停更",
-      "许可证待核验"
-    ],
-    "sort_score": 15.6,
-    "rank": 145
-  },
-  {
-    "id": "anti-fraud-ads",
-    "resource_type": "module",
-    "name": "anti-fraud-ads",
-    "repository": "https://github.com/BaiLai7513/anti-fraud-ads",
-    "summary": "屏蔽反诈类应用的 Root 模块。",
-    "use_case": "有特殊需求的用户",
-    "tools": [
-      "KernelSU",
-      "Magisk",
-      "APatch"
-    ],
-    "category": "Root 去广告模块",
-    "category_group": "Root 去广告模块",
-    "kind": "module",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 15,
-    "pushed_at": "2026-09-20T19:20:25Z",
-    "created_at": "2026-06-08T15:42:24Z",
-    "subscription_urls": [],
-    "download_urls": [
-      {
-        "label": "anti_fraud_ads_v260828.zip",
-        "url": "https://github.com/BaiLai7513/anti-fraud-ads/releases/download/v260828/anti_fraud_ads_v260828.zip",
-        "size": 13430
-      }
-    ],
-    "release": {
-      "tag": "v260828",
-      "published_at": "2026-09-20T19:13:55Z"
-    },
-    "formats": [],
-    "max_rules": 0,
-    "notes": "用途特殊、Star 较少，使用前请阅读上游说明。",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "GitHub Releases 资产",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "发布包已实测可访问（HTTP 200），下载直指上游 GitHub Release。",
-    "subcategory": "DNS 去广告模块",
-    "region": "cn",
-    "region_label": "中文 / 国内优先",
-    "sort_weight": 1.0,
-    "special_badges": [
-      "许可证待核验"
-    ],
-    "module": {
-      "assets": [
-        "anti_fraud_ads_v260828.zip"
-      ]
-    },
-    "sort_score": 15.0,
-    "rank": 146
-  },
-  {
-    "id": "kadhosts",
-    "resource_type": "subscription",
-    "name": "KADhosts",
-    "repository": "https://github.com/FiltersHeroes/KADhosts",
-    "summary": "面向波兰网络环境的 hosts 过滤清单。",
-    "use_case": "波兰语网站用户",
-    "tools": [
-      "hosts",
-      "Pi-hole"
-    ],
-    "category": "通用去广告规则",
-    "category_group": "通用去广告规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 64,
-    "pushed_at": "2026-12-29T01:57:54Z",
-    "created_at": "2016-11-20T11:25:42Z",
-    "subscription_urls": [
-      {
-        "label": "KADhosts.txt",
-        "url": "https://raw.githubusercontent.com/FiltersHeroes/KADhosts/master/KADhosts.txt",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 54385,
-        "bytes": 1665971
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "hosts 格式"
-    ],
-    "max_rules": 54385,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "CC BY-SA 4.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（CC-BY-SA-4.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "Hosts 规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "sort_score": 12.8,
-    "rank": 147
-  },
-  {
-    "id": "finnish-easylist",
-    "resource_type": "subscription",
-    "name": "Finnish Easylist Addition",
-    "repository": "https://github.com/finnish-easylist-addition/finnish-easylist-addition",
-    "summary": "芬兰语网站的 EasyList 补充清单。",
-    "use_case": "芬兰语网站用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 64,
-    "pushed_at": "2026-12-28T20:17:25Z",
-    "created_at": "2018-11-02T12:56:30Z",
-    "subscription_urls": [
-      {
-        "label": "Finland_adb.txt",
-        "url": "https://raw.githubusercontent.com/finnish-easylist-addition/finnish-easylist-addition/gh-pages/Finland_adb.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 1115,
-        "bytes": 73876
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 1115,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "Unlicense",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（Unlicense）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "sort_score": 12.8,
-    "rank": 148
-  },
-  {
-    "id": "road-block",
-    "resource_type": "subscription",
-    "name": "ROad-Block",
-    "repository": "https://github.com/tcptomato/ROad-Block",
-    "summary": "面向罗马尼亚网站的广告过滤清单。",
-    "use_case": "罗马尼亚语网站用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 63,
-    "pushed_at": "2026-12-24T14:44:49Z",
-    "created_at": "2016-01-04T06:38:18Z",
-    "subscription_urls": [
-      {
-        "label": "road-block-filters.txt",
-        "url": "https://raw.githubusercontent.com/tcptomato/ROad-Block/master/road-block-filters.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 1335,
-        "bytes": 56285
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 1335,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "MIT",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（MIT）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "sort_score": 12.6,
-    "rank": 149
-  },
-  {
-    "id": "adblock-filter-jp",
-    "resource_type": "subscription",
-    "name": "Japanese adblock filter",
-    "repository": "https://github.com/eEIi0A5L/adblock_filter",
-    "summary": "面向日本网站的广告过滤规则，含 AdGuard DNS 格式。",
-    "use_case": "浏览日语网站的用户",
-    "tools": [
-      "AdGuard",
-      "AdGuard Home"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "low",
-    "stars": 57,
-    "pushed_at": "2025-11-15T10:39:30Z",
-    "created_at": "2017-07-18T05:34:23Z",
-    "subscription_urls": [
-      {
-        "label": "adguard_dns.txt",
-        "url": "https://raw.githubusercontent.com/eEIi0A5L/adblock_filter/master/adguard_dns.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 12,
-        "bytes": 611
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 12,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [
-        "上游超过 180 天未推送"
-      ],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则",
-      "更新较少",
-      "许可证待核验"
-    ],
-    "sort_score": 11.4,
-    "rank": 150
-  },
-  {
-    "id": "filterslists-ko",
-    "resource_type": "subscription",
-    "name": "Filterslists KO",
-    "repository": "https://github.com/FilteringDev/filterslists-KO",
-    "summary": "面向韩语网站的 AdGuard 与 uBlock Origin 过滤清单。",
-    "use_case": "韩语网站用户",
-    "tools": [
-      "AdGuard",
-      "uBlock Origin"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 56,
-    "pushed_at": "2026-12-28T20:11:45Z",
-    "created_at": "2026-08-13T09:43:27Z",
-    "subscription_urls": [
-      {
-        "label": "AdGuard",
-        "url": "https://cdn.jsdelivr.net/npm/@filteringdev/filterslists-ko@latest/dist/filterslist-AdGuard.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 4291,
-        "bytes": 285799
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 4291,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "GPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "sort_score": 11.2,
-    "rank": 151
-  },
-  {
-    "id": "easylist-germany",
-    "resource_type": "subscription",
-    "name": "EasyList Germany",
-    "repository": "https://github.com/easylist/easylistgermany",
-    "summary": "德语网站的 EasyList 补充清单。",
-    "use_case": "浏览德语网站的用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 54,
-    "pushed_at": "2026-12-29T09:43:59Z",
-    "created_at": "2016-05-15T18:01:54Z",
-    "subscription_urls": [
-      {
-        "label": "easylistgermany.txt",
-        "url": "https://easylist-downloads.adblockplus.org/easylistgermany.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 5640,
-        "bytes": 283599
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 5640,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则",
-      "许可证待核验"
-    ],
-    "sort_score": 10.8,
-    "rank": 152
-  },
-  {
-    "id": "xfiles",
-    "resource_type": "subscription",
-    "name": "xFiles NoAds",
-    "repository": "https://github.com/gioxx/xfiles",
-    "summary": "面向意大利语网站的广告过滤清单。",
-    "use_case": "意大利语网站用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 34,
-    "pushed_at": "2026-12-28T13:42:27Z",
-    "created_at": "2016-12-20T13:35:12Z",
-    "subscription_urls": [
-      {
-        "label": "filtri.txt",
-        "url": "https://raw.githubusercontent.com/gioxx/xfiles/master/filtri.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 4768,
-        "bytes": 160856
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 4768,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "GPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "sort_score": 6.8,
-    "rank": 153
-  },
-  {
-    "id": "easylist-lithuania",
-    "resource_type": "subscription",
-    "name": "EasyList Lithuania",
-    "repository": "https://github.com/EasyList-Lithuania/easylist_lithuania",
-    "summary": "面向立陶宛语网站的 EasyList 补充清单。",
-    "use_case": "立陶宛语网站用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 34,
-    "pushed_at": "2026-12-04T20:09:33Z",
-    "created_at": "2014-06-10T14:39:22Z",
-    "subscription_urls": [
-      {
-        "label": "easylistlithuania.txt",
-        "url": "https://easylist-downloads.adblockplus.org/easylistlithuania.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 1200,
-        "bytes": 54615
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 1200,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "GPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "sort_score": 6.8,
-    "rank": 154
-  },
-  {
-    "id": "turk-adfilter",
-    "resource_type": "subscription",
-    "name": "Turk Adfilter",
-    "repository": "https://github.com/omerdduran/turk-adfilter",
-    "summary": "面向土耳其网站的广告过滤清单。",
-    "use_case": "土耳其语网站用户",
-    "tools": [
-      "AdGuard",
-      "hosts"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 28,
-    "pushed_at": "2026-12-28T12:56:19Z",
-    "created_at": "2025-04-26T19:36:06Z",
-    "subscription_urls": [
-      {
-        "label": "turk-adfilter.txt",
-        "url": "https://raw.githubusercontent.com/omerdduran/turk-adfilter/main/turk-adfilter.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 6341,
-        "bytes": 376059
-      },
-      {
-        "label": "hosts.txt",
-        "url": "https://raw.githubusercontent.com/omerdduran/turk-adfilter/main/hosts.txt",
-        "format": "hosts",
-        "format_label": "hosts 格式",
-        "rule_count": 1424,
-        "bytes": 35766
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法",
-      "hosts 格式"
-    ],
-    "max_rules": 6341,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "GPL-3.0",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "sort_score": 5.6,
-    "rank": 155
-  },
-  {
-    "id": "liste-fr",
-    "resource_type": "subscription",
-    "name": "Liste FR",
-    "repository": "https://github.com/easylist/listefr",
-    "summary": "面向法语网站的 EasyList 补充清单。",
-    "use_case": "法语网站用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 26,
-    "pushed_at": "2026-12-22T21:14:00Z",
-    "created_at": "2020-09-29T08:52:44Z",
-    "subscription_urls": [
-      {
-        "label": "liste_fr.txt",
-        "url": "https://easylist-downloads.adblockplus.org/liste_fr.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 12862,
-        "bytes": 447237
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 12862,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则",
-      "许可证待核验"
-    ],
-    "sort_score": 5.2,
-    "rank": 156
-  },
-  {
-    "id": "easylist-spanish",
-    "resource_type": "subscription",
-    "name": "EasyList Spanish",
-    "repository": "https://github.com/easylist/easylistspanish",
-    "summary": "面向西班牙语网站的 EasyList 补充清单。",
-    "use_case": "西班牙语网站用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 20,
-    "pushed_at": "2026-12-28T16:10:24Z",
-    "created_at": "2017-01-16T21:04:26Z",
-    "subscription_urls": [
-      {
-        "label": "easylistspanish.txt",
-        "url": "https://easylist-downloads.adblockplus.org/easylistspanish.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 2393,
-        "bytes": 129003
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 2393,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则",
-      "许可证待核验"
-    ],
-    "sort_score": 4.0,
-    "rank": 157
-  },
-  {
-    "id": "liste-ar",
-    "resource_type": "subscription",
-    "name": "Liste AR",
-    "repository": "https://github.com/easylist/listear",
-    "summary": "面向阿拉伯语网站的 EasyList 补充清单。",
-    "use_case": "阿拉伯语网站用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 19,
-    "pushed_at": "2026-12-10T23:44:26Z",
-    "created_at": "2020-09-29T08:53:13Z",
-    "subscription_urls": [
-      {
-        "label": "liste_ar.txt",
-        "url": "https://easylist-downloads.adblockplus.org/liste_ar.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 1358,
-        "bytes": 61959
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 1358,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则",
-      "许可证待核验"
-    ],
-    "sort_score": 3.8,
-    "rank": 158
-  },
-  {
-    "id": "macedonian-adblock",
-    "resource_type": "subscription",
-    "name": "Macedonian AdBlock Filters",
-    "repository": "https://github.com/DeepSpaceHarbor/Macedonian-adBlock-Filters",
-    "summary": "面向马其顿语网站的过滤规则。",
-    "use_case": "马其顿语网站用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "listed",
-    "activity": "active",
-    "stars": 17,
-    "pushed_at": "2026-11-23T22:45:24Z",
-    "created_at": "2016-01-30T03:00:52Z",
-    "subscription_urls": [
-      {
-        "label": "Filters",
-        "url": "https://raw.githubusercontent.com/DeepSpaceHarbor/Macedonian-adBlock-Filters/master/Filters",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 813,
-        "bytes": 63212
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 813,
-    "notes": "",
-    "review": {
-      "license_status": "declared",
-      "license_label": "MIT",
-      "author_restriction": "not_stated",
-      "risk_flags": [],
-      "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（MIT）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则"
-    ],
-    "sort_score": 3.4,
-    "rank": 159
-  },
-  {
-    "id": "koreanlist",
-    "resource_type": "subscription",
-    "name": "KoreanList",
-    "repository": "https://github.com/easylist/KoreanList",
-    "summary": "面向韩语网站的 EasyList 补充清单。",
-    "use_case": "韩语网站用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 15,
-    "pushed_at": "2026-07-15T08:49:43Z",
-    "created_at": "2018-10-10T03:21:01Z",
-    "subscription_urls": [
-      {
-        "label": "koreanlist.txt",
-        "url": "https://easylist-downloads.adblockplus.org/koreanlist.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 1159,
-        "bytes": 46558
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 1159,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则",
-      "许可证待核验"
-    ],
-    "sort_score": 3.0,
-    "rank": 160
-  },
-  {
-    "id": "easylist-portuguese",
-    "resource_type": "subscription",
-    "name": "EasyList Portuguese",
-    "repository": "https://github.com/easylist/easylistportuguese",
-    "summary": "面向葡萄牙语网站的 EasyList 补充清单（开发中）。",
-    "use_case": "葡萄牙语网站用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 12,
-    "pushed_at": "2026-11-09T15:32:46Z",
-    "created_at": "2018-06-19T16:10:59Z",
-    "subscription_urls": [
-      {
-        "label": "easylistportuguese.txt",
-        "url": "https://easylist-downloads.adblockplus.org/easylistportuguese.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 1542,
-        "bytes": 75774
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 1542,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则",
-      "许可证待核验"
-    ],
-    "sort_score": 2.4,
-    "rank": 161
-  },
-  {
-    "id": "easylist-italy",
-    "resource_type": "subscription",
-    "name": "EasyList Italy",
-    "repository": "https://github.com/easylist/easylistitaly",
-    "summary": "面向意大利语网站的 EasyList 补充清单。",
-    "use_case": "意大利语网站用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 11,
-    "pushed_at": "2026-12-19T17:42:56Z",
-    "created_at": "2020-09-29T08:49:48Z",
-    "subscription_urls": [
-      {
-        "label": "easylistitaly.txt",
-        "url": "https://easylist-downloads.adblockplus.org/easylistitaly.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 3776,
-        "bytes": 190719
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 3776,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则",
-      "许可证待核验"
-    ],
-    "sort_score": 2.2,
-    "rank": 162
-  },
-  {
-    "id": "easylist-dutch",
-    "resource_type": "subscription",
-    "name": "EasyList Dutch",
-    "repository": "https://github.com/easylist/easylistdutch",
-    "summary": "面向荷兰语网站的 EasyList 补充清单。",
-    "use_case": "荷兰语网站用户",
-    "tools": [
-      "uBlock Origin",
-      "AdGuard"
-    ],
-    "category": "浏览器过滤规则",
-    "category_group": "浏览器过滤规则",
-    "kind": "subscription",
-    "status": "needs_review",
-    "activity": "active",
-    "stars": 5,
-    "pushed_at": "2026-12-28T05:45:12Z",
-    "created_at": "2020-09-29T08:54:00Z",
-    "subscription_urls": [
-      {
-        "label": "easylistdutch.txt",
-        "url": "https://easylist-downloads.adblockplus.org/easylistdutch.txt",
-        "format": "adguard",
-        "format_label": "AdGuard / Adblock 语法",
-        "rule_count": 1481,
-        "bytes": 69559
-      }
-    ],
-    "download_urls": [],
-    "release": null,
-    "formats": [
-      "AdGuard / Adblock 语法"
-    ],
-    "max_rules": 1481,
-    "notes": "",
-    "review": {
-      "license_status": "unknown",
-      "license_label": "许可证待核验",
-      "author_restriction": "unknown",
-      "risk_flags": [],
-      "evidence_note": "仓库未声明许可证，或许可证无法被自动识别；本站仅链接作者托管入口，不复制规则正文。"
-    },
-    "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
-    "verification_status": "needs_review",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
-    "subcategory": "浏览器过滤规则",
-    "region": "regional",
-    "region_label": "特定地区规则",
-    "sort_weight": 0.2,
-    "special_badges": [
-      "特定地区规则",
-      "许可证待核验"
-    ],
-    "sort_score": 1.0,
-    "rank": 163
+    "rank": 97
   }
 ]

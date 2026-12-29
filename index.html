@@ -1,48 +1,162 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="theme-color" content="#ffffff"><meta name="description" content="去广告资源中心：按热度排序的 Android Root 去广告模块与去广告规则订阅索引，逐项标注入口、验证与许可证状态。">
-<title>资源目录 · 去广告资源中心</title>
-<link rel="alternate" type="application/rss+xml" title="AdBlock Hub · 维护动态" href="./feed.xml">
-<link rel="stylesheet" href="./assets/rebuild-v5.css">
-<link rel="stylesheet" href="./assets/workspace-v6.css">
-<link rel="stylesheet" href="./assets/workspace-dashboard-v6.css">
-<link rel="stylesheet" href="./assets/site-v11.css"><link rel="stylesheet" href="./assets/layout-v20.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AdBlock-Hub · 精选去广告规则与工具工作台</title>
+  <meta name="description" content="精选中文与全球高质量去广告规则、AdGuard Home、Mihomo/Sing-box、uBlock 与 Android Root Hosts 一键配单与多格式配置导出工作台。" />
+  <link rel="alternate" type="application/rss+xml" title="AdBlock-Hub 更新订阅" href="feed.xml" />
+  <link rel="stylesheet" href="assets/hub.css" />
 </head>
 <body>
-<main class="wrap catalog-page">
-<section class="dashboard-head"><div><h1>资源目录</h1><p id="catalogSummary">正在读取目录…</p></div><div class="dashboard-date" id="today"></div></section>
-<form class="dashboard-search" id="quickSearch"><svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.8-3.8"/></svg><input id="search" name="q" type="search" placeholder="搜索名称、用途、可用工具或仓库" autocomplete="off"><button type="submit">搜索</button></form>
-<section class="dashboard-stats" aria-label="资源概览">
- <div class="dashboard-stat"><div class="dashboard-stat-value" id="moduleCount">—</div><div class="dashboard-stat-label">Root 模块与应用</div></div>
- <div class="dashboard-stat"><div class="dashboard-stat-value" id="subCount">—</div><div class="dashboard-stat-label">规则订阅</div></div>
- <div class="dashboard-stat"><div class="dashboard-stat-value" id="entryCount">—</div><div class="dashboard-stat-label">可用入口</div></div>
- <div class="dashboard-stat"><div class="dashboard-stat-value" id="failedCount">—</div><div class="dashboard-stat-label">入口异常</div></div>
-</section>
-<section class="dashboard-catalog top-block" id="top">
- <div class="sectionhead"><div><h2>热度前十</h2><p>按 Star 数 × 地区权重排序，点击查看详情</p></div></div>
- <div id="topList" class="top-list"><div class="empty">正在加载…</div></div>
-</section>
-<section class="dashboard-catalog" id="catalog">
- <div class="sectionhead"><h2>全部资源</h2><p id="resultCount" aria-live="polite">正在读取目录…</p></div>
- <div class="catalog-filters">
-  <div class="chips" id="typeChips" role="group" aria-label="按资源类型筛选"></div>
-  <div class="chips" id="categoryChips" role="group" aria-label="按分类筛选"></div>
-  <div class="catalog-filter-row">
-   <label class="sort-field check-field" title="只显示已核验并开放下载或复制入口的项目"><input type="checkbox" id="onlyUsable"> 仅看可用入口</label>
-   <label class="sort-field check-field" title="隐藏仅面向特定语种地区的规则"><input type="checkbox" id="hideRegional"> 隐藏特定地区规则</label>
-   <label class="sort-field">排序<select class="field" id="sort"><option value="stars">综合排序（Star × 地区权重）</option><option value="pushed">最近推送</option><option value="name">名称</option></select></label>
-   <button class="clear-filters" id="clearFilters" type="button" hidden>清空筛选</button>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#discover" onclick="return false;">
+        <span class="brand-mark">AB</span>
+        <span>AdBlock-Hub</span>
+      </a>
+      <nav class="nav-tabs" aria-label="主导航">
+        <button class="nav-tab active" data-view="discover">发现目录</button>
+        <button class="nav-tab" data-view="presets">场景配单</button>
+        <button class="nav-tab" data-view="export">配置导出</button>
+        <button class="nav-tab" data-view="compare">对比<span class="nav-badge hidden" id="badge-compare"></span></button>
+        <button class="nav-tab" data-view="favorites">收藏<span class="nav-badge hidden" id="badge-favs"></span></button>
+        <button class="nav-tab" data-view="status">健康巡检</button>
+        <button class="nav-tab" data-view="guide">选型指南</button>
+      </nav>
+      <div class="topbar-actions">
+        <select id="mirror-select" class="select" aria-label="镜像线路" title="切换下载与订阅镜像"></select>
+        <button id="theme-toggle" class="btn btn-sm" type="button">深色</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-grid">
+        <div>
+          <h1>去广告规则与工具精选工作台</h1>
+          <p class="hero-sub">剔除失效、停更与低相关小语种规则，只保留高活跃、低误杀的中文与全球主力规则；支持线路测速、场景一键配单、AdGuard Home / Mihomo / Sing-box 多格式导出。</p>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric-box"><div class="metric-val" id="metric-total">-</div><div class="metric-lbl">精选规则与工具</div></div>
+          <div class="metric-box"><div class="metric-val" id="metric-cats">-</div><div class="metric-lbl">清晰分类</div></div>
+          <div class="metric-box"><div class="metric-val" id="metric-active">-</div><div class="metric-lbl">近期活跃率</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- View 1: Discover -->
+    <section id="view-discover" class="view-section">
+      <div class="toolbar">
+        <div class="toolbar-row">
+          <input id="search-input" class="input search-input" type="search" placeholder="搜索规则名、工具或场景（如 AWAvenue、Anti-AD、AdGuard、bindhosts、Mihomo）…" />
+          <select id="tool-select" class="select" aria-label="按工具筛选">
+            <option value="ALL">全部适用工具</option>
+            <option value="AdGuard">AdGuard / AdGuard Home</option>
+            <option value="Clash">Mihomo / Clash</option>
+            <option value="Sing-box">Sing-box</option>
+            <option value="Hosts">Hosts / Root</option>
+            <option value="uBlock">uBlock Origin / 浏览器</option>
+          </select>
+          <select id="sort-select" class="select" aria-label="排序方式">
+            <option value="stars">按 GitHub Stars 排序</option>
+            <option value="updated">按最近更新时间排序</option>
+            <option value="name">按名称排序</option>
+          </select>
+        </div>
+        <div id="cat-chips" class="chips"></div>
+        <div style="font-size:12.5px;color:var(--text-muted)" id="result-count">正在加载精选目录…</div>
+      </div>
+      <div id="discover-grid" class="grid"></div>
+    </section>
+
+    <!-- View 2: Scenario Presets -->
+    <section id="view-presets" class="view-section hidden">
+      <div class="panel">
+        <h2>零冲突场景配单</h2>
+        <p style="margin:0;color:var(--text-muted)">去广告不是规则越多越好，盲目叠加 10 条大规则只会拖慢 DNS 响应并增加误杀。直接按你的设备选择一套黄金组合即可：</p>
+      </div>
+      <div id="presets-grid" class="grid"></div>
+    </section>
+
+    <!-- View 3: Multi-format Exporter -->
+    <section id="view-export" class="view-section hidden">
+      <div class="panel">
+        <h2>多格式配置一键导出器</h2>
+        <p id="export-hint" style="margin:0 0 12px;color:var(--text-muted)"></p>
+        <div class="chips" style="margin-bottom:12px">
+          <button class="chip active" data-export-fmt="agh">AdGuard Home (YAML)</button>
+          <button class="chip" data-export-fmt="mihomo">Mihomo / Clash (YAML)</button>
+          <button class="chip" data-export-fmt="singbox">Sing-box (JSON)</button>
+          <button class="chip" data-export-fmt="urls">Hosts / Omnix 纯链接</button>
+        </div>
+        <textarea id="export-output" class="code-box" readonly aria-label="导出的配置内容"></textarea>
+        <div style="margin-top:12px;display:flex;gap:8px;flex-wrap:wrap">
+          <button id="btn-copy-export" class="btn btn-primary" type="button">复制全部配置</button>
+          <button id="btn-dl-export" class="btn" type="button">下载配置文件</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- View 4: Compare -->
+    <section id="view-compare" class="view-section hidden">
+      <div id="compare-container"></div>
+    </section>
+
+    <!-- View 5: Favorites -->
+    <section id="view-favorites" class="view-section hidden">
+      <div class="panel" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px">
+        <div>
+          <h2 style="margin:0 0 4px">我的规则收藏夹</h2>
+          <p style="margin:0;color:var(--text-muted)">收藏项会自动同步到「配置导出」页，方便一键生成专属配置文件。</p>
+        </div>
+        <div style="display:flex;gap:8px">
+          <button id="btn-export-favs-json" class="btn btn-sm" type="button">备份 JSON</button>
+          <button id="btn-clear-favs" class="btn btn-sm" type="button">清空收藏</button>
+        </div>
+      </div>
+      <div id="favorites-grid" class="grid"></div>
+    </section>
+
+    <!-- View 6: Status -->
+    <section id="view-status" class="view-section hidden">
+      <div class="panel">
+        <h2>全源健康巡检</h2>
+        <p id="status-summary" style="margin:0;color:var(--text-muted)"></p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>名称</th><th>分类</th><th>状态</th><th>Stars</th><th>最近更新</th><th>上游</th></tr>
+          </thead>
+          <tbody id="status-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- View 7: Guide -->
+    <section id="view-guide" class="view-section hidden">
+      <div class="panel">
+        <h2>3 分钟避坑与选型指南</h2>
+        <p><strong>1. DNS / Hosts 与浏览器扩展的区别：</strong>DNS 规则（AdGuard Home、Hosts、Mihomo）在域名层拦截，省电且覆盖全系统 App，但无法做网页元素隐藏；浏览器扩展（uBlock Origin）可以精准清除页面空白占位。</p>
+        <p><strong>2. 中文环境黄金搭配：</strong>1 条中文主力规则（如 <strong>AWAvenue 秋风广告规则</strong> 或 <strong>Anti-AD</strong>）+ 1 条全球主力规则（如 <strong>HaGeZi PRO</strong> 或 <strong>OISD</strong>）即可覆盖 95% 以上广告且极少误杀。</p>
+        <p><strong>3. Android Root 用户建议：</strong>优先使用 <strong>bindhosts</strong> 或 <strong>Omnix Systemless Hosts</strong>，避免老旧的 Magisk-only 废弃模块。</p>
+        <p><strong>4. 国内拉取缓慢怎么办：</strong>点击页面右上角「镜像线路」，切换至 <strong>jsDelivr CDN</strong> 或 <strong>GHProxy 加速</strong>，全站复制和导出配置会自动替换为加速地址。</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <span>AdBlock-Hub · 开源去广告规则与工具精选索引（MIT License）</span>
+    <span><a href="https://github.com/yunyu614/AdBlock-Hub" target="_blank" rel="noopener">GitHub 仓库</a> · <a href="feed.xml">RSS 订阅</a></span>
+  </footer>
+
+  <div id="detail-modal" class="modal-backdrop" role="dialog" aria-modal="true">
+    <div id="detail-body" class="modal"></div>
   </div>
- </div>
- <div id="catalogRows" class="source-grid catalog-list"><div class="empty">正在加载目录…</div></div>
- <p class="catalog-footnote">默认排序：GitHub Star 数 × 地区权重，分数相同时最近推送的在前；卡片上的 # 编号即全站名次，Star 数和最近推送取自最近一次检测快照。国际通用和中文项目权重为 1，只面向某一语种地区的规则（如越南语、土耳其语站点）权重为 0.2，排序靠后，Star 数本身不变。标为「可用入口」的条目已核验并开放下载或复制入口；「许可证待核验」的条目仅作档案展示，不提供入口。热度高不代表适合你的设备，请结合「适合」和「可用于」两项选择。</p>
-</section>
-</main>
-<footer class="sitefoot wrap"><span>去广告资源索引 · 独立社区项目，与各上游作者无隶属关系</span><span>数据以公开仓库与作者声明为准 · <a href="./guide.html#review">收录与验证原则</a></span></footer>
-<script src="./assets/favorites-store.js"></script><script src="./assets/clipboard.js"></script>
-<script src="./assets/catalog-model.js"></script>
-<script src="./assets/index-page.js"></script>
-<script src="./assets/workspace-v6.js"></script>
-</body></html>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script src="assets/hub.js"></script>
+</body>
+</html>
