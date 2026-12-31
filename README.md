@@ -8,7 +8,7 @@
 
 ## V2 全面重构亮点
 
-- **精选与筛减（163 → 98 条高活跃规则与工具）**：剔除失效、停更及与中文日常场景无关的小语种过滤表和废弃 Magisk-only 旧模块；新增收录 **AWAvenue Ads Rule（秋风广告规则）**、**bindhosts（通用 KernelSU / APatch / Magisk Hosts 模块）** 等 2026 主力项目。
+- **精选与筛减（163 → 97 条高活跃规则与工具）**：剔除失效、停更及与中文日常场景无关的小语种过滤表和废弃 Magisk-only 旧模块；新增收录 **AWAvenue Ads Rule（秋风广告规则）**、**bindhosts（通用 KernelSU / APatch / Magisk Hosts 模块）** 等 2026 主力项目。
 - **场景一键配单**：内置 AdGuard Home 中文黄金组合、Android Root Hosts（Omnix / bindhosts / AdAway）、Mihomo / Sing-box、uBlock Origin 四套零冲突组合，一键复制全部链接或直接导入配置生成器。
 - **多格式配置一键导出**：选中收藏即可即时生成并下载 **AdGuard Home (YAML)**、**Mihomo / Clash (YAML)**、**Sing-box (JSON)** 与 **Hosts 纯链接清单**。
 - **实时镜像线路切换与测速**：全站支持一键切换原始直链 / jsDelivr CDN / GHProxy 加速镜像，并在详情弹窗内提供浏览器实时延迟测速。
