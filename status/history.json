@@ -1,8 +1,2190 @@
 {
-  "generated_at": "2026-12-30T09:23:03.002961+00:00",
+  "generated_at": "2026-12-31T09:28:38.355351+00:00",
   "retained_events": 500,
   "note": "仅记录仓库维护元数据、入口 URL 的 HTTP 状态和 HEAD 响应头变化；不保存规则文件内容。",
   "events": [
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "adguard-home-core",
+      "source_name": "AdGuard Home（上游核心）",
+      "repository": "https://github.com/AdguardTeam/AdGuardHome",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T08:18:58Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-30T11:07:03Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "shadowrocket-adblock-forever",
+      "source_name": "Shadowrocket-ADBlock-Rules-Forever",
+      "repository": "https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-29T23:02:52Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-30T23:45:41Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "shadowrocket-adblock-forever",
+      "source_name": "Shadowrocket-ADBlock-Rules-Forever",
+      "repository": "https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever",
+      "url": "https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_ad_only.conf",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"6b343c4d-257cd5\"",
+        "last_modified": "Tue, 29 Dec 2026 23:03:41 GMT",
+        "content_length": "2456789"
+      },
+      "new": {
+        "etag": "\"6b3597d7-25bb5b\"",
+        "last_modified": "Wed, 30 Dec 2026 23:46:31 GMT",
+        "content_length": "2472795"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "shadowrocket-adblock-forever",
+      "source_name": "Shadowrocket-ADBlock-Rules-Forever",
+      "repository": "https://github.com/Johnshall/Shadowrocket-ADBlock-Rules-Forever",
+      "url": "https://johnshall.github.io/Shadowrocket-ADBlock-Rules-Forever/sr_cnip_ad.conf",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"6b343c4d-25bdd8\"",
+        "last_modified": "Tue, 29 Dec 2026 23:03:41 GMT",
+        "content_length": "2473432"
+      },
+      "new": {
+        "etag": "\"6b3597d7-25fc5e\"",
+        "last_modified": "Wed, 30 Dec 2026 23:46:31 GMT",
+        "content_length": "2489438"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "stevenblack-hosts",
+      "source_name": "StevenBlack hosts",
+      "repository": "https://github.com/StevenBlack/hosts",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-28T19:20:39Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-30T22:17:12Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "stevenblack-hosts",
+      "source_name": "StevenBlack hosts",
+      "repository": "https://github.com/StevenBlack/hosts",
+      "url": "https://raw.githubusercontent.com/StevenBlack/hosts/master/hosts",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"7f55eaa6f0c988648032dbc88ee0de08a3bd27826bfd673c1b01b89990a538bf\"",
+        "last_modified": null,
+        "content_length": "2582389"
+      },
+      "new": {
+        "etag": "\"a73e33e20fe423ac5274f896298fe3052ef51afe657ee6bce3f2333d8cfada47\"",
+        "last_modified": null,
+        "content_length": "2580928"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "hagezi",
+      "source_name": "HaGeZi DNS Blocklists",
+      "repository": "https://github.com/hagezi/dns-blocklists",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"3ae0471712d7c6d88cd0981eba86b57653c3d577b122a56ecdb47db44ceaecaf\"",
+        "last_modified": null,
+        "content_length": "5602269"
+      },
+      "new": {
+        "etag": null,
+        "last_modified": null,
+        "content_length": "14"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_availability",
+      "source_id": "hagezi",
+      "source_name": "HaGeZi DNS Blocklists",
+      "repository": "https://github.com/hagezi/dns-blocklists",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt",
+      "summary": "入口 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 404
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "hagezi",
+      "source_name": "HaGeZi DNS Blocklists",
+      "repository": "https://github.com/hagezi/dns-blocklists",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"829986813841d834544a17d7921c8574e80cc15a0c1a2afecb513ed61250a1e6\"",
+        "last_modified": null,
+        "content_length": "2389484"
+      },
+      "new": {
+        "etag": null,
+        "last_modified": null,
+        "content_length": "14"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_availability",
+      "source_id": "hagezi",
+      "source_name": "HaGeZi DNS Blocklists",
+      "repository": "https://github.com/hagezi/dns-blocklists",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt",
+      "summary": "入口 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 404
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "hagezi",
+      "source_name": "HaGeZi DNS Blocklists",
+      "repository": "https://github.com/hagezi/dns-blocklists",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/ultimate.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"334a5e98977bf8941f285d1f7f047cc74a8eb8468c64356719ea41d9aad40385\"",
+        "last_modified": null,
+        "content_length": "7143833"
+      },
+      "new": {
+        "etag": null,
+        "last_modified": null,
+        "content_length": "14"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_availability",
+      "source_id": "hagezi",
+      "source_name": "HaGeZi DNS Blocklists",
+      "repository": "https://github.com/hagezi/dns-blocklists",
+      "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/ultimate.txt",
+      "summary": "入口 HTTP 可用状态发生变化",
+      "old": {
+        "ok": true,
+        "http_status": 200
+      },
+      "new": {
+        "ok": false,
+        "http_status": 404
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "loyalsoldier-clash-rules",
+      "source_name": "Loyalsoldier clash-rules",
+      "repository": "https://github.com/Loyalsoldier/clash-rules",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T03:27:02Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-30T22:35:46Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "loyalsoldier-clash-rules",
+      "source_name": "Loyalsoldier clash-rules",
+      "repository": "https://github.com/Loyalsoldier/clash-rules",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"10d0029f5c0046d4acf9aa18a0a7f100473ce8ef73336004e749f2e3ccbf9cce\"",
+        "last_modified": null,
+        "content_length": "6435618"
+      },
+      "new": {
+        "etag": "\"e92c0191ace34dc7a31968f387330a8f2acd7ad46aa44a1fc9e8849727e63346\"",
+        "last_modified": null,
+        "content_length": "6443839"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "loyalsoldier-v2ray-rules",
+      "source_name": "Loyalsoldier v2ray-rules-dat",
+      "repository": "https://github.com/Loyalsoldier/v2ray-rules-dat",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T03:24:40Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-30T22:04:40Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "loyalsoldier-v2ray-rules",
+      "source_name": "Loyalsoldier v2ray-rules-dat",
+      "repository": "https://github.com/Loyalsoldier/v2ray-rules-dat",
+      "url": "https://raw.githubusercontent.com/Loyalsoldier/v2ray-rules-dat/release/reject-list.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"aa0034cd76ca4ac1b8337dec63a5c0803408e70ebded031792ef0650e54713cb\"",
+        "last_modified": null,
+        "content_length": "4660928"
+      },
+      "new": {
+        "etag": "\"79db4a795e8561404792a0e57ce0a5998a4df6a838595d3888fffcc70eb87d8d\"",
+        "last_modified": null,
+        "content_length": "4666747"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "adblockfilters",
+      "source_name": "去广告合并规则（217heidai）",
+      "repository": "https://github.com/217heidai/adblockfilters",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T05:45:52Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T05:46:59Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "awavenue",
+      "source_name": "AWAvenue Ads Rule",
+      "repository": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-29T15:02:42Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-30T14:03:43Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "awavenue",
+      "source_name": "AWAvenue Ads Rule",
+      "repository": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule",
+      "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/AWAvenue-Ads-Rule.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"56650de9ffe2bfe42afaaf367139743d978d6cb5cda52b51df1847cec159e75a\"",
+        "last_modified": null,
+        "content_length": "24538"
+      },
+      "new": {
+        "etag": "\"be6e2c6f7cd48ba7050c2b8d2d3b1a622d4ee7857b56b441dd5e8d16b25df912\"",
+        "last_modified": null,
+        "content_length": "24756"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "awavenue",
+      "source_name": "AWAvenue Ads Rule",
+      "repository": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule",
+      "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Adblock.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"56650de9ffe2bfe42afaaf367139743d978d6cb5cda52b51df1847cec159e75a\"",
+        "last_modified": null,
+        "content_length": "24538"
+      },
+      "new": {
+        "etag": "\"be6e2c6f7cd48ba7050c2b8d2d3b1a622d4ee7857b56b441dd5e8d16b25df912\"",
+        "last_modified": null,
+        "content_length": "24756"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "awavenue",
+      "source_name": "AWAvenue Ads Rule",
+      "repository": "https://github.com/TG-Twilight/AWAvenue-Ads-Rule",
+      "url": "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/main/Filters/AWAvenue-Ads-Rule-Clash.yaml",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"8abab3d8dceebb625cfbac3b7be5b673b599a79b04cf9a5be404c7e3e672ff17\"",
+        "last_modified": null,
+        "content_length": "27530"
+      },
+      "new": {
+        "etag": "\"437986ea2ea00862234d87a145ec1af36fe667b896e564e42e78b884957a89b6\"",
+        "last_modified": null,
+        "content_length": "27781"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "wool-scripts",
+      "source_name": "墨鱼规则（wool_scripts）",
+      "repository": "https://github.com/fmz200/wool_scripts",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-27T09:11:39Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-30T09:51:15Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "uassets",
+      "source_name": "uBlock Origin 内置过滤规则（uAssets）",
+      "repository": "https://github.com/uBlockOrigin/uAssets",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T07:18:46Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T07:28:07Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "uassets",
+      "source_name": "uBlock Origin 内置过滤规则（uAssets）",
+      "repository": "https://github.com/uBlockOrigin/uAssets",
+      "url": "https://raw.githubusercontent.com/uBlockOrigin/uAssets/master/filters/quick-fixes.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"379b6f29791d9be6aa48e445b86ad8d3ce2987e6272269f546a63f617c9fbc46\"",
+        "last_modified": null,
+        "content_length": "91644"
+      },
+      "new": {
+        "etag": "\"04d4f01ea395dd6d1ff5bf3fdd5a9a95b4cc834579c4141b65b64b1d334392ef\"",
+        "last_modified": null,
+        "content_length": "96683"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "shadowrocket-rules-gmoogway",
+      "source_name": "Shadowrocket Rules（GMOogway）",
+      "repository": "https://github.com/GMOogway/shadowrocket-rules",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T02:56:59Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T02:56:37Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "shadowrocket-rules-gmoogway",
+      "source_name": "Shadowrocket Rules（GMOogway）",
+      "repository": "https://github.com/GMOogway/shadowrocket-rules",
+      "url": "https://raw.githubusercontent.com/GMOogway/shadowrocket-rules/master/sr_reject_list.module",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"492c8fc91522e3edefeda3e9cd3edc3ad8819944ce57beadbb966401fd27625c\"",
+        "last_modified": null,
+        "content_length": "9318592"
+      },
+      "new": {
+        "etag": "\"b446289659fb2f333d423d463a8d532ab3a99199867f6efc0f12a082a8884e66\"",
+        "last_modified": null,
+        "content_length": "9334725"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "adguard-filters",
+      "source_name": "AdGuard Filters（官方）",
+      "repository": "https://github.com/AdguardTeam/AdguardFilters",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T09:17:37Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T09:21:23Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adguard-filters",
+      "source_name": "AdGuard Filters（官方）",
+      "repository": "https://github.com/AdguardTeam/AdguardFilters",
+      "url": "https://filters.adtidy.org/extension/ublock/filters/2.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"8f5e9f9dc105893e608b63446f19e316\"",
+        "last_modified": "Wed, 30 Dec 2026 08:49:49 GMT",
+        "content_length": "6827137"
+      },
+      "new": {
+        "etag": "\"640f46c1be18419aa2963bc9300e19bd\"",
+        "last_modified": "Thu, 31 Dec 2026 08:49:16 GMT",
+        "content_length": "6837194"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adguard-filters",
+      "source_name": "AdGuard Filters（官方）",
+      "repository": "https://github.com/AdguardTeam/AdguardFilters",
+      "url": "https://filters.adtidy.org/extension/ublock/filters/224.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"53feecb5d0bdd888a150e9d251081c0b\"",
+        "last_modified": "Wed, 30 Dec 2026 08:49:44 GMT",
+        "content_length": "717157"
+      },
+      "new": {
+        "etag": "\"a88a25f074ef26639cd7d9806cce403a\"",
+        "last_modified": "Thu, 31 Dec 2026 08:49:11 GMT",
+        "content_length": "717307"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adguard-filters",
+      "source_name": "AdGuard Filters（官方）",
+      "repository": "https://github.com/AdguardTeam/AdguardFilters",
+      "url": "https://filters.adtidy.org/extension/ublock/filters/11.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"a12e4f3b0e6ae6ad50ffd7fcedde10f4\"",
+        "last_modified": "Wed, 30 Dec 2026 08:49:43 GMT",
+        "content_length": "542399"
+      },
+      "new": {
+        "etag": "\"8df38eb915cf504b1a7e9153ed68fb98\"",
+        "last_modified": "Thu, 31 Dec 2026 08:49:11 GMT",
+        "content_length": "542810"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "adrules",
+      "source_name": "AdRules",
+      "repository": "https://github.com/Cats-Team/AdRules",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T04:35:33Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T04:42:31Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adrules",
+      "source_name": "AdRules",
+      "repository": "https://github.com/Cats-Team/AdRules",
+      "url": "https://adrules.top/adrules_domainset.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"def36aac757ec8b731575ed26306de7d\"",
+        "last_modified": null,
+        "content_length": "5369919"
+      },
+      "new": {
+        "etag": "\"c309cccb6517311c5090a51c281f08e2\"",
+        "last_modified": null,
+        "content_length": "5378569"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adrules",
+      "source_name": "AdRules",
+      "repository": "https://github.com/Cats-Team/AdRules",
+      "url": "https://adrules.top/adblock.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"1b3eebd9868966111a7fda37bd960f9c\"",
+        "last_modified": null,
+        "content_length": "5435336"
+      },
+      "new": {
+        "etag": "\"986abccf6773512d510c0b069ec85fc5\"",
+        "last_modified": null,
+        "content_length": "5432566"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adrules",
+      "source_name": "AdRules",
+      "repository": "https://github.com/Cats-Team/AdRules",
+      "url": "https://adrules.top/dns.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "W/\"c52dc470a7816d771441f85585b7435d\"",
+        "last_modified": null,
+        "content_length": null
+      },
+      "new": {
+        "etag": "W/\"a12a86dbb608af753dabfa8a96651350\"",
+        "last_modified": null,
+        "content_length": null
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "blokada",
+      "source_name": "Blokada",
+      "repository": "https://github.com/blokadaorg/blokada",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T03:57:01Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T05:02:01Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "easylist",
+      "source_name": "EasyList",
+      "repository": "https://github.com/easylist/easylist",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T09:18:09Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T09:18:16Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "easylist",
+      "source_name": "EasyList",
+      "repository": "https://github.com/easylist/easylist",
+      "url": "https://easylist-downloads.adblockplus.org/easylist.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"e6070d816ae62324aac975a11f98afb7:1798622247.183456\"",
+        "last_modified": "Wed, 30 Dec 2026 09:12:18 GMT",
+        "content_length": "2273927"
+      },
+      "new": {
+        "etag": "\"0eb7263984aae6f1c7f5448af5bba60c:1798709226.393084\"",
+        "last_modified": "Thu, 31 Dec 2026 09:22:11 GMT",
+        "content_length": "2282909"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "easylist",
+      "source_name": "EasyList",
+      "repository": "https://github.com/easylist/easylist",
+      "url": "https://easylist-downloads.adblockplus.org/easyprivacy.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"0ad78f4c8ca5682a3577bb04906f36e8:1798622251.057152\"",
+        "last_modified": "Wed, 30 Dec 2026 09:12:19 GMT",
+        "content_length": "1460249"
+      },
+      "new": {
+        "etag": "\"3160372d9cd3f7b44c7e0bbecef9a5e9:1798709230.870874\"",
+        "last_modified": "Thu, 31 Dec 2026 09:22:11 GMT",
+        "content_length": "1460305"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "youtube-ads-pihole",
+      "source_name": "YouTube Ads 4 Pi-hole",
+      "repository": "https://github.com/kboghdady/youTube_ads_4_pi-hole",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-25T16:52:12Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-30T22:12:48Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "youtube-ads-pihole",
+      "source_name": "YouTube Ads 4 Pi-hole",
+      "repository": "https://github.com/kboghdady/youTube_ads_4_pi-hole",
+      "url": "https://raw.githubusercontent.com/kboghdady/youTube_ads_4_pi-hole/refs/heads/master/youtubelist.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"84d24f41a42119ad63ac542c0ac3c899e9c912d39241d030f9ca56bb0d5194b9\"",
+        "last_modified": null,
+        "content_length": "534865"
+      },
+      "new": {
+        "etag": "\"88ba1b932df4bb7afb09602250d298278f17fdeb951e7ff6f20dbffb4ec0e2af\"",
+        "last_modified": null,
+        "content_length": "535172"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "destroylist",
+      "source_name": "DestroyList",
+      "repository": "https://github.com/phishdestroy/destroylist",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T09:13:16Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T09:28:48Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "destroylist",
+      "source_name": "DestroyList",
+      "repository": "https://github.com/phishdestroy/destroylist",
+      "url": "https://cdn.jsdelivr.net/gh/phishdestroy/destroylist@dist/rootlist/formats/primary/domains.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "W/\"4e577c-b731a48eae93c25c\"",
+        "last_modified": null,
+        "content_length": null
+      },
+      "new": {
+        "etag": "W/\"4e6e33-e6c31a3dff042f84\"",
+        "last_modified": null,
+        "content_length": null
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "destroylist",
+      "source_name": "DestroyList",
+      "repository": "https://github.com/phishdestroy/destroylist",
+      "url": "https://cdn.jsdelivr.net/gh/phishdestroy/destroylist@dist/rootlist/formats/primary/hosts.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "W/\"6c6654-7fa6d31ed2c9c0c4\"",
+        "last_modified": null,
+        "content_length": null
+      },
+      "new": {
+        "etag": "W/\"6c8833-054c4845c41871b8\"",
+        "last_modified": null,
+        "content_length": null
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "hblock",
+      "source_name": "hBlock",
+      "repository": "https://github.com/hectorm/hblock",
+      "url": "https://hblock.molinero.dev/hosts",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "W/\"6b345f99-e2667c\"",
+        "last_modified": "Wed, 30 Dec 2026 01:34:17 GMT",
+        "content_length": null
+      },
+      "new": {
+        "etag": "W/\"6b35b11b-e234d1\"",
+        "last_modified": "Thu, 31 Dec 2026 01:34:19 GMT",
+        "content_length": null
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "adguard-sdns-filter",
+      "source_name": "AdGuard DNS filter",
+      "repository": "https://github.com/AdguardTeam/AdGuardSDNSFilter",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T08:11:09Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T08:11:18Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adguard-sdns-filter",
+      "source_name": "AdGuard DNS filter",
+      "repository": "https://github.com/AdguardTeam/AdGuardSDNSFilter",
+      "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"6b34bcbe-4f35bf\"",
+        "last_modified": "Wed, 30 Dec 2026 08:11:42 GMT",
+        "content_length": "5191103"
+      },
+      "new": {
+        "etag": "\"6b360e3e-4f582c\"",
+        "last_modified": "Thu, 31 Dec 2026 08:11:42 GMT",
+        "content_length": "5199916"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "neodevhost",
+      "source_name": "neodevhost",
+      "repository": "https://github.com/neodevpro/neodevhost",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-29T16:18:55Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-30T15:53:57Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "neodevhost",
+      "source_name": "neodevhost",
+      "repository": "https://github.com/neodevpro/neodevhost",
+      "url": "https://raw.githubusercontent.com/neodevpro/neodevhost/master/host",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"8f67db2c240779dd2f1a58ce46cad4d831b9fb6bd3b427b8a303de7d9f910ae5\"",
+        "last_modified": null,
+        "content_length": "7391796"
+      },
+      "new": {
+        "etag": "\"f766debacf72239730a48ddea89486491be6a2e8c763ef74e911c33f7b22b50e\"",
+        "last_modified": null,
+        "content_length": "7387334"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "neodevhost",
+      "source_name": "neodevhost",
+      "repository": "https://github.com/neodevpro/neodevhost",
+      "url": "https://raw.githubusercontent.com/neodevpro/neodevhost/master/domain",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"4100be7692eab8a21566099e8a4f631b30eede042313e8b4d40a416f86732a25\"",
+        "last_modified": null,
+        "content_length": "5135739"
+      },
+      "new": {
+        "etag": "\"c194f1f3bd8854676a468e0a8b4291cfd6f7a33b9f87bff031459a62dba41478\"",
+        "last_modified": null,
+        "content_length": "5132600"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "neodevhost",
+      "source_name": "neodevhost",
+      "repository": "https://github.com/neodevpro/neodevhost",
+      "url": "https://raw.githubusercontent.com/neodevpro/neodevhost/master/dnsmasq.conf",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"47e5d6b87a63fc59329f97758b95f412a91b1697542cd62811b0758795218fd7\"",
+        "last_modified": null,
+        "content_length": "9397180"
+      },
+      "new": {
+        "etag": "\"597e669802498d55edc53bd364eb300427e191c13097e55b930903389656fcb0\"",
+        "last_modified": null,
+        "content_length": "9391542"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "sr-rules-zhouzhou",
+      "source_name": "Shadowrocket-ADBlock-Rules（zhouzhou）",
+      "repository": "https://github.com/zhouzhouprogram/Shadowrocket-ADBlock-Rules",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-29T19:00:24Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-30T19:00:22Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "sr-rules-zhouzhou",
+      "source_name": "Shadowrocket-ADBlock-Rules（zhouzhou）",
+      "repository": "https://github.com/zhouzhouprogram/Shadowrocket-ADBlock-Rules",
+      "url": "https://raw.githubusercontent.com/zhouzhouprogram/Shadowrocket-ADBlock-Rules/master/sr_adb.conf",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"1cdec1ccab5169109a029015cd4749906e04b2b65662c373f6181e7c3636cde4\"",
+        "last_modified": null,
+        "content_length": "2338275"
+      },
+      "new": {
+        "etag": "\"1186e38827e798b56042b8e13961b738297fe2ecb11975fa0c78de79d253cb63\"",
+        "last_modified": null,
+        "content_length": "2354344"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "sr-rules-zhouzhou",
+      "source_name": "Shadowrocket-ADBlock-Rules（zhouzhou）",
+      "repository": "https://github.com/zhouzhouprogram/Shadowrocket-ADBlock-Rules",
+      "url": "https://raw.githubusercontent.com/zhouzhouprogram/Shadowrocket-ADBlock-Rules/master/sr_cnip_ad.conf",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"2e7bd702e332eb013f7df0e43456ad677b4fd58b41973eb3f29440492d757c07\"",
+        "last_modified": null,
+        "content_length": "2330409"
+      },
+      "new": {
+        "etag": "\"3215168d5dc6ffb857836313e4b661c50931a1083c15d1ec9bf255279d86a8b1\"",
+        "last_modified": null,
+        "content_length": "2346478"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "adblock-list-zhiyuan",
+      "source_name": "adblock_list",
+      "repository": "https://github.com/zhiyuan1i/adblock_list",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T07:33:26Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T07:37:38Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adblock-list-zhiyuan",
+      "source_name": "adblock_list",
+      "repository": "https://github.com/zhiyuan1i/adblock_list",
+      "url": "https://raw.githubusercontent.com/zhiyuan1i/adblock_list/master/adblock.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"ebc63949cebf5963fc1977bcd2a8fa85332fa0ee70719686be4d5df117499d81\"",
+        "last_modified": null,
+        "content_length": "744604"
+      },
+      "new": {
+        "etag": "\"d43c0c4034b7f376961ec79b3c8d663916f11c6e0523b9fd27d53c2896d75799\"",
+        "last_modified": null,
+        "content_length": "744746"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adblock-list-zhiyuan",
+      "source_name": "adblock_list",
+      "repository": "https://github.com/zhiyuan1i/adblock_list",
+      "url": "https://raw.githubusercontent.com/zhiyuan1i/adblock_list/master/adblock_lite.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"b3df22bb9e39b7f54cef6ba5253e0430acec7f88799dfac6a50e7b5995caea8b\"",
+        "last_modified": null,
+        "content_length": "688657"
+      },
+      "new": {
+        "etag": "\"795d2c0edc1921aa6a8e69f237b5eb3efca5602d524283f2b6a00edcaeb3d98f\"",
+        "last_modified": null,
+        "content_length": "688799"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "10007-auto",
+      "source_name": "10007 Auto",
+      "repository": "https://github.com/lingeringsound/10007_auto",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T05:28:19Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T05:29:40Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "10007-auto",
+      "source_name": "10007 Auto",
+      "repository": "https://github.com/lingeringsound/10007_auto",
+      "url": "https://raw.githubusercontent.com/lingeringsound/10007_auto/master/all",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"3878242ff95fe9d90cba70c6bc598897701607715431791db9da76852408eced\"",
+        "last_modified": null,
+        "content_length": "413027"
+      },
+      "new": {
+        "etag": "\"f00e9f34f8a8ce1fff23c5fb044046e5b3c16a14f23875535cb747bf32f652b2\"",
+        "last_modified": null,
+        "content_length": "415412"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "10007-auto",
+      "source_name": "10007 Auto",
+      "repository": "https://github.com/lingeringsound/10007_auto",
+      "url": "https://raw.githubusercontent.com/lingeringsound/10007_auto/master/10007.rule",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"2780ff1522c12981490901888d4220d9e88f0206d8be213099987978de08e27a\"",
+        "last_modified": null,
+        "content_length": "419351"
+      },
+      "new": {
+        "etag": "\"a3c1595724ec7c9135b89b7754e523d73b4732e55894d89c078a6d1cd9ddd22b\"",
+        "last_modified": null,
+        "content_length": "421736"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "10007-auto",
+      "source_name": "10007 Auto",
+      "repository": "https://github.com/lingeringsound/10007_auto",
+      "url": "https://raw.githubusercontent.com/lingeringsound/10007_auto/master/adb.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"1149dff20c35063f931d8e2e41ae3ceade3f917d70d6026a4419a4725a80c9b4\"",
+        "last_modified": null,
+        "content_length": "362794"
+      },
+      "new": {
+        "etag": "\"6cd6631dc861e6671e98a2536a44c5c7fb416ea009a745553e8d832f170944e3\"",
+        "last_modified": null,
+        "content_length": "364819"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "myself-adblock",
+      "source_name": "MySelf 去广告规则",
+      "repository": "https://github.com/jnlaoshu/MySelf",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T07:01:58Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T07:05:52Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "myself-adblock",
+      "source_name": "MySelf 去广告规则",
+      "repository": "https://github.com/jnlaoshu/MySelf",
+      "url": "https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/AdBlock.yaml",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"d092d73f6494e94ea9aa1be9ba8a2e8d125d2b68dc5fbe51b2491216b7f5a0b2\"",
+        "last_modified": null,
+        "content_length": "7855994"
+      },
+      "new": {
+        "etag": "\"0a3d0c8df9543ff834e30602f702b810de8acd03064ccd03625f85630b32f19d\"",
+        "last_modified": null,
+        "content_length": "7868509"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "myself-adblock",
+      "source_name": "MySelf 去广告规则",
+      "repository": "https://github.com/jnlaoshu/MySelf",
+      "url": "https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/AdBlock.yaml",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"914907fe9fce97a7a05eaab7014ee8c181877501babd35e669f2979597de64da\"",
+        "last_modified": null,
+        "content_length": "6125429"
+      },
+      "new": {
+        "etag": "\"e6cd471a51101829eb77f24e91da5e6d6f93e63ca701506d3beab6a815259d92\"",
+        "last_modified": null,
+        "content_length": "6135060"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "myself-adblock",
+      "source_name": "MySelf 去广告规则",
+      "repository": "https://github.com/jnlaoshu/MySelf",
+      "url": "https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/BlockHttpDNS.yaml",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"e760e8ed3122caa82af7cb5870b74a19d6e2f4969cbaf715f2a50b99ab4ca84a\"",
+        "last_modified": null,
+        "content_length": "2240"
+      },
+      "new": {
+        "etag": "\"5a97a98261267db476a5e36a9745919766167fec344a41f5e725e83c289dbf69\"",
+        "last_modified": null,
+        "content_length": "2240"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "pihole-optimized",
+      "source_name": "Pi-hole Optimized Blocklists",
+      "repository": "https://github.com/zachlagden/Pi-hole-Optimized-Blocklists",
+      "url": "https://media.githubusercontent.com/media/zachlagden/Pi-hole-Optimized-Blocklists/main/lists/advertising.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"2f241cf99eaf81092c9522b4216b86c3179ac43c658f0d8e04b1991e6e7b03fc\"",
+        "last_modified": "Wed, 30 Dec 2026 09:25:05 GMT",
+        "content_length": "8345498"
+      },
+      "new": {
+        "etag": "\"2f241cf99eaf81092c9522b4216b86c3179ac43c658f0d8e04b1991e6e7b03fc\"",
+        "last_modified": "Thu, 31 Dec 2026 09:30:48 GMT",
+        "content_length": "8345498"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "pihole-optimized",
+      "source_name": "Pi-hole Optimized Blocklists",
+      "repository": "https://github.com/zachlagden/Pi-hole-Optimized-Blocklists",
+      "url": "https://media.githubusercontent.com/media/zachlagden/Pi-hole-Optimized-Blocklists/main/lists/tracking.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"37aa91d2d3728176b890c78e3bb3a4e5158b61ebd43601eaf281ec7b519645cf\"",
+        "last_modified": "Wed, 30 Dec 2026 09:25:06 GMT",
+        "content_length": "797021"
+      },
+      "new": {
+        "etag": "\"37aa91d2d3728176b890c78e3bb3a4e5158b61ebd43601eaf281ec7b519645cf\"",
+        "last_modified": "Thu, 31 Dec 2026 09:30:48 GMT",
+        "content_length": "797021"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "adblock-acceleration",
+      "source_name": "AdBlock-Acceleration",
+      "repository": "https://github.com/Silentely/AdBlock-Acceleration",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T04:32:36Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T04:40:25Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adblock-acceleration",
+      "source_name": "AdBlock-Acceleration",
+      "repository": "https://github.com/Silentely/AdBlock-Acceleration",
+      "url": "https://cdn.jsdelivr.net/gh/Silentely/AdBlock-Acceleration/EasyList_China.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "W/\"78b7d-2b5d59275780f193\"",
+        "last_modified": null,
+        "content_length": null
+      },
+      "new": {
+        "etag": "W/\"78bb0-120bebef35b4f8a6\"",
+        "last_modified": null,
+        "content_length": null
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "ph00lt0-blocklist",
+      "source_name": "Ph00lt0 Blocklist",
+      "repository": "https://github.com/ph00lt0/blocklist",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-29T14:24:29Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-30T23:11:21Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "ph00lt0-blocklist",
+      "source_name": "Ph00lt0 Blocklist",
+      "repository": "https://github.com/ph00lt0/blocklist",
+      "url": "https://raw.githubusercontent.com/ph00lt0/blocklist/master/blocklist.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"e3202a56970d2f1b3aedb9a5afe9b3255d4c047906625ad00ff1ce0d4853b251\"",
+        "last_modified": null,
+        "content_length": "826991"
+      },
+      "new": {
+        "etag": "\"5de32eaa85e1ee65371aecd576aa346bbcfc5a379c1c3ef379f120157462a748\"",
+        "last_modified": null,
+        "content_length": "827976"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "ph00lt0-blocklist",
+      "source_name": "Ph00lt0 Blocklist",
+      "repository": "https://github.com/ph00lt0/blocklist",
+      "url": "https://raw.githubusercontent.com/ph00lt0/blocklist/master/hosts-blocklist.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"8c5b4a60654dc41beb3e7cc8ab14bd3f45e424c7efc5f02aba1a920992b3b7eb\"",
+        "last_modified": null,
+        "content_length": "912607"
+      },
+      "new": {
+        "etag": "\"3d9248bb0f8dcb5e753e26be04f7e13285ca241d19f087140870bcf190a672c9\"",
+        "last_modified": null,
+        "content_length": "913832"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "ph00lt0-blocklist",
+      "source_name": "Ph00lt0 Blocklist",
+      "repository": "https://github.com/ph00lt0/blocklist",
+      "url": "https://raw.githubusercontent.com/ph00lt0/blocklist/master/domains.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"691423e19a46f244f4268d38da16c49dac38c7e57b30f995d04f22e1f5376d68\"",
+        "last_modified": null,
+        "content_length": "609615"
+      },
+      "new": {
+        "etag": "\"fa9b29640d935dcceb9b116bb65ad460a3d4047ea2facc0c84ae5fe8acbf5f38\"",
+        "last_modified": null,
+        "content_length": "610456"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "brave-adblock-lists",
+      "source_name": "Brave Adblock Lists",
+      "repository": "https://github.com/brave/adblock-lists",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T09:06:56Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T01:24:59Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "brave-adblock-lists",
+      "source_name": "Brave Adblock Lists",
+      "repository": "https://github.com/brave/adblock-lists",
+      "url": "https://raw.githubusercontent.com/brave/adblock-lists/master/brave-unbreak.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"9deaebf27888e39763b10760322df53458b16977e44b9337bf75b3b720721ed4\"",
+        "last_modified": null,
+        "content_length": "122601"
+      },
+      "new": {
+        "etag": "\"9eb1ca2023e4dce51f4ed3594b662cbc9673fd2eff192c41cfb19c60974e9203\"",
+        "last_modified": null,
+        "content_length": "122590"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "dd-ad",
+      "source_name": "DD-AD",
+      "repository": "https://github.com/afwfv/DD-AD",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T04:13:54Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T04:26:21Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "dd-ad",
+      "source_name": "DD-AD",
+      "repository": "https://github.com/afwfv/DD-AD",
+      "url": "https://raw.githubusercontent.com/afwfv/DD-AD/refs/heads/release/hosts",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"2435c80cbcc6095f7bad128e35d5af415d836a5f36680e777508bef444d76536\"",
+        "last_modified": null,
+        "content_length": "572127"
+      },
+      "new": {
+        "etag": "\"0d342dd64b1a6a47a5436e84c8c930a855d953bef1f87b2b9dde4e80d2c8e989\"",
+        "last_modified": null,
+        "content_length": "662142"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "ad-set-hosts",
+      "source_name": "Ad-set-hosts",
+      "repository": "https://github.com/rentianyu/Ad-set-hosts",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T08:50:03Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T03:16:12Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "ad-set-hosts",
+      "source_name": "Ad-set-hosts",
+      "repository": "https://github.com/rentianyu/Ad-set-hosts",
+      "url": "https://raw.githubusercontent.com/rentianyu/Ad-set-hosts/master/hosts",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"403bd400db83bce74f58b02897dc422ba01344e5a69d533f425643f1e5609108\"",
+        "last_modified": null,
+        "content_length": "6449489"
+      },
+      "new": {
+        "etag": "\"7acdfe6f88bd4070c155a5491d319ce9938aea295ed2efe086aa34ef4e407547\"",
+        "last_modified": null,
+        "content_length": "6446596"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "ad-set-hosts",
+      "source_name": "Ad-set-hosts",
+      "repository": "https://github.com/rentianyu/Ad-set-hosts",
+      "url": "https://raw.githubusercontent.com/rentianyu/Ad-set-hosts/master/adguard",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"1cef7d09347df27c7c9392374275facfadc8fdc9d652973602145fa47b1a95cb\"",
+        "last_modified": null,
+        "content_length": "4923913"
+      },
+      "new": {
+        "etag": "\"badb91695e313c29d06b00bd4f324f9b633e0746bc9d4c695c3bd060e09f3891\"",
+        "last_modified": null,
+        "content_length": "4922378"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "adguard-rule-hululu",
+      "source_name": "AdGuard-Rule（hululu1068）",
+      "repository": "https://github.com/hululu1068/AdGuard-Rule",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T04:58:51Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T05:01:42Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adguard-rule-hululu",
+      "source_name": "AdGuard-Rule（hululu1068）",
+      "repository": "https://github.com/hululu1068/AdGuard-Rule",
+      "url": "https://raw.githubusercontent.com/hululu1068/AdGuard-Rule/main/rule/adgh.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"d106924799436f1426a4afe841d5d3cb7502ccee6ddcc5057bfe8a026e64ac8a\"",
+        "last_modified": null,
+        "content_length": "8772390"
+      },
+      "new": {
+        "etag": "\"0ed13632f0075b4aac93db67c956019b84ea8876e54c88daef3e335a3cee0a67\"",
+        "last_modified": null,
+        "content_length": "8782293"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adguard-rule-hululu",
+      "source_name": "AdGuard-Rule（hululu1068）",
+      "repository": "https://github.com/hululu1068/AdGuard-Rule",
+      "url": "https://raw.githubusercontent.com/hululu1068/AdGuard-Rule/main/rule/domain.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"6b404f91b416d43cfb819a7c41413865ad6d026e9dfe11f14f9524172f7b15fc\"",
+        "last_modified": null,
+        "content_length": "8769885"
+      },
+      "new": {
+        "etag": "\"cc2c4da71b052f5b70ba1a3b9a362b7f12a81c455425f477810fe2365a8f9777\"",
+        "last_modified": null,
+        "content_length": "8779788"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adguard-rule-hululu",
+      "source_name": "AdGuard-Rule（hululu1068）",
+      "repository": "https://github.com/hululu1068/AdGuard-Rule",
+      "url": "https://raw.githubusercontent.com/hululu1068/AdGuard-Rule/main/rule/hosts.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"412054fc39a2ef8fd8501c17bd1154a48c86b74ed9c7bbae096e4924a3c43c82\"",
+        "last_modified": null,
+        "content_length": "277051"
+      },
+      "new": {
+        "etag": "\"3ef1f2c28faae12e08498c60b9c4d3a4cb63497491835687aba74589c9eac4a6\"",
+        "last_modified": null,
+        "content_length": "277051"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "doh-ip-blocklists",
+      "source_name": "DoH IP Blocklists",
+      "repository": "https://github.com/dibdot/DoH-IP-blocklists",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T03:31:23Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T07:56:51Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "doh-ip-blocklists",
+      "source_name": "DoH IP Blocklists",
+      "repository": "https://github.com/dibdot/DoH-IP-blocklists",
+      "url": "https://raw.githubusercontent.com/dibdot/DoH-IP-blocklists/master/doh-domains.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"f0155e25291e2177a0ee30753211228c253a20e12c98a7c3cac6c828ac112078\"",
+        "last_modified": null,
+        "content_length": "35734"
+      },
+      "new": {
+        "etag": "\"7b124f5b1fb1e37352b2ca3e0c0042d8d18e6a56d8336b0a5f29470d7197a4bf\"",
+        "last_modified": null,
+        "content_length": "35732"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "adblock-rule-clash",
+      "source_name": "AdBlock Rule For Clash（REIJI007）",
+      "repository": "https://github.com/REIJI007/AdBlock_Rule_For_Clash",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T08:39:45Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T08:45:19Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adblock-rule-clash",
+      "source_name": "AdBlock Rule For Clash（REIJI007）",
+      "repository": "https://github.com/REIJI007/AdBlock_Rule_For_Clash",
+      "url": "https://raw.githubusercontent.com/REIJI007/AdBlock_Rule_For_Clash/main/adblock_reject.yaml",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"bf0110b1796e8032bdf9a2bfe03998cf36385db561ea587d25a853c9162b67f4\"",
+        "last_modified": null,
+        "content_length": "20151020"
+      },
+      "new": {
+        "etag": "\"6f3ff6994aa3dee3823131d709790df4ae62e331177b9013a862de001235bc55\"",
+        "last_modified": null,
+        "content_length": "20157393"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adblock-rule-clash",
+      "source_name": "AdBlock Rule For Clash（REIJI007）",
+      "repository": "https://github.com/REIJI007/AdBlock_Rule_For_Clash",
+      "url": "https://raw.githubusercontent.com/REIJI007/AdBlock_Rule_For_Clash/main/adblock_reject.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"e451a94d50c9b00702e243cfc422161dd3ad48c524bd5458cfd3287dbc1aeee5\"",
+        "last_modified": null,
+        "content_length": "20148140"
+      },
+      "new": {
+        "etag": "\"ff95fd5c737e8707906768e8f8b8be7fdf0e59d7c25d9ccc681ce769dca1c38c\"",
+        "last_modified": null,
+        "content_length": "20160964"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "adguard-filters-registry",
+      "source_name": "AdGuard Filters Registry",
+      "repository": "https://github.com/AdguardTeam/FiltersRegistry",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T09:13:01Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T09:12:12Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adguard-filters-registry",
+      "source_name": "AdGuard Filters Registry",
+      "repository": "https://github.com/AdguardTeam/FiltersRegistry",
+      "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"b4e5588ca69c25b5ddb959a4a9385f2b9ab0c8849feba0a79c5902f5f08f9c8f\"",
+        "last_modified": null,
+        "content_length": "8452717"
+      },
+      "new": {
+        "etag": "\"d2fa6a0a73dc4e09b9615b13893337be2aa22010bc2bac2ababbf0ff6771d434\"",
+        "last_modified": null,
+        "content_length": "8471388"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adguard-filters-registry",
+      "source_name": "AdGuard Filters Registry",
+      "repository": "https://github.com/AdguardTeam/FiltersRegistry",
+      "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_224_Chinese/filter.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"d34188c4f5893fc4e54cb765876c81edb9884234b6671afff792b45784009abc\"",
+        "last_modified": null,
+        "content_length": "757379"
+      },
+      "new": {
+        "etag": "\"8034dfa0ce4141a02e2a5027988b58c8ed0d65e0987fe66717a1b1d49b0f6ae3\"",
+        "last_modified": null,
+        "content_length": "757489"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "easylist-china",
+      "source_name": "EasyList China",
+      "repository": "https://github.com/easylist/easylistchina",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T08:34:34Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T00:01:09Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "easylist-china",
+      "source_name": "EasyList China",
+      "repository": "https://github.com/easylist/easylistchina",
+      "url": "https://easylist-downloads.adblockplus.org/easylistchina.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"dc13cff35f7ab3ae47f5c9d97fbefaea:1798622248.63595\"",
+        "last_modified": "Wed, 30 Dec 2026 09:12:20 GMT",
+        "content_length": "494512"
+      },
+      "new": {
+        "etag": "\"108f89c43f47c8c0f268b60111163b87:1798709227.752937\"",
+        "last_modified": "Thu, 31 Dec 2026 09:22:13 GMT",
+        "content_length": "494616"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "adblock-auto",
+      "source_name": "Adblock Auto",
+      "repository": "https://github.com/lingeringsound/adblock_auto",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T06:28:29Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T06:22:40Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adblock-auto",
+      "source_name": "Adblock Auto",
+      "repository": "https://github.com/lingeringsound/adblock_auto",
+      "url": "https://raw.githubusercontent.com/lingeringsound/adblock_auto/main/Rules/adblock_auto.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"b0a5bda0ffc257f12fc9020f6076a409ce26d3a78a6787f644d1edcbd0ab080a\"",
+        "last_modified": null,
+        "content_length": "9644321"
+      },
+      "new": {
+        "etag": "\"9f542e771f9ade1d97c138ce6da92c62607f8d9729922196fd14843784a8f5b8\"",
+        "last_modified": null,
+        "content_length": "9653449"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adblock-auto",
+      "source_name": "Adblock Auto",
+      "repository": "https://github.com/lingeringsound/adblock_auto",
+      "url": "https://raw.githubusercontent.com/lingeringsound/adblock_auto/main/Rules/adblock_auto_lite.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"c1efb6f6164b737801f555dd29b4ad6469fc0e4db35d293e5498e0da284aaf74\"",
+        "last_modified": null,
+        "content_length": "2771479"
+      },
+      "new": {
+        "etag": "\"a19f6aea7d67504ba6658acca40c15ed953a145b4e99e056b24fb59cf8f38e29\"",
+        "last_modified": null,
+        "content_length": "2767458"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "surge-modules-pure",
+      "source_name": "Surge-Modules 应用净化",
+      "repository": "https://github.com/Hey-sayiwanna/Surge-Modules",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-28T17:35:45Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-30T17:47:03Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "mobile-hosts",
+      "source_name": "Mobile Hosts",
+      "repository": "https://github.com/r-a-y/mobile-hosts",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T06:10:36Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T06:09:24Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "mobile-hosts",
+      "source_name": "Mobile Hosts",
+      "repository": "https://github.com/r-a-y/mobile-hosts",
+      "url": "https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardTracking.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"b0542cbdc9ec6877093136abff638507140f8f412d1b93606983c966bf55db66\"",
+        "last_modified": null,
+        "content_length": "3974890"
+      },
+      "new": {
+        "etag": "\"214fe875fe0392368a65b57825afc6904ed6e651b2834e7f5f5a0c0c9e5fb803\"",
+        "last_modified": null,
+        "content_length": "3975368"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "oisd",
+      "source_name": "oisd",
+      "repository": "https://github.com/sjhgvr/oisd",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T08:01:40Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T09:10:29Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "oisd",
+      "source_name": "oisd",
+      "repository": "https://github.com/sjhgvr/oisd",
+      "url": "https://raw.githubusercontent.com/sjhgvr/oisd/main/abp_small.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"2d58ecbc80b50caa37e7e80c3c0b587dc48eb1cba4746e406a15212f91d23ae2\"",
+        "last_modified": null,
+        "content_length": "1601639"
+      },
+      "new": {
+        "etag": "\"a6cb4283a6580a0efef3f025b2e483be724f4d972353d5afe1284f2d51c307f9\"",
+        "last_modified": null,
+        "content_length": "1607406"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "oisd",
+      "source_name": "oisd",
+      "repository": "https://github.com/sjhgvr/oisd",
+      "url": "https://raw.githubusercontent.com/sjhgvr/oisd/main/abp_big.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"8f98dab7d7c98ed462f1250a295df0971261fbdebda04a1af6b0ed1b38a2ce63\"",
+        "last_modified": null,
+        "content_length": "4956723"
+      },
+      "new": {
+        "etag": "\"8db637c7a2c744a18d4803293d0b4f3f2a6368834f41f55c192be6a2c7eef892\"",
+        "last_modified": null,
+        "content_length": "4973076"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "oisd",
+      "source_name": "oisd",
+      "repository": "https://github.com/sjhgvr/oisd",
+      "url": "https://raw.githubusercontent.com/sjhgvr/oisd/main/dnsmasq_small.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"c59fc85b1b7154ac0055cab4123fa59f6806631c981532f8d722043cef7dec40\"",
+        "last_modified": null,
+        "content_length": "2028630"
+      },
+      "new": {
+        "etag": "\"4c40b32c8efa9a83b6f7f35b20cb476ec185279ea6a6baa694f0ab251ce08225\"",
+        "last_modified": null,
+        "content_length": "2035927"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "home-dns-adblock",
+      "source_name": "Home DNS Adblock",
+      "repository": "https://github.com/abclq/home-dns-adblock",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T08:06:51Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T08:18:50Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "adios",
+      "source_name": "ADios",
+      "repository": "https://github.com/AlexRabbit/ADios",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-29T06:45:14Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T05:58:21Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adios",
+      "source_name": "ADios",
+      "repository": "https://github.com/AlexRabbit/ADios",
+      "url": "https://raw.githubusercontent.com/AlexRabbit/ADios/master/hosts",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"8c7bc056db3a4002c1eb5e101c011ae3539924b1b4c4634634cb0735fab8bb88\"",
+        "last_modified": null,
+        "content_length": "4699250"
+      },
+      "new": {
+        "etag": "\"1bf8f78c6c0786543143b959c80de0961e55f6d7bc4be7e42991513ae7ad7796\"",
+        "last_modified": null,
+        "content_length": "4717241"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adios",
+      "source_name": "ADios",
+      "repository": "https://github.com/AlexRabbit/ADios",
+      "url": "https://raw.githubusercontent.com/AlexRabbit/ADios/master/adguardhosts.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"ecaaa45071febdc907de86825dd0f320595a2a23b0fb62c00ce9245252b51630\"",
+        "last_modified": null,
+        "content_length": "3867420"
+      },
+      "new": {
+        "etag": "\"c868c26e5a306d91994aff0c50a6b310dc7191651af8defdb8059ada88a84f18\"",
+        "last_modified": null,
+        "content_length": "3882081"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "adblock-rule-singbox",
+      "source_name": "AdBlock Rule For Sing-box（REIJI007）",
+      "repository": "https://github.com/REIJI007/AdBlock_Rule_For_Sing-box",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T08:38:48Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T08:16:55Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adblock-rule-singbox",
+      "source_name": "AdBlock Rule For Sing-box（REIJI007）",
+      "repository": "https://github.com/REIJI007/AdBlock_Rule_For_Sing-box",
+      "url": "https://raw.githubusercontent.com/REIJI007/AdBlock_Rule_For_Sing-box/main/adblock_reject.json",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"a6cb35ad46ed32544e529bdd262c9a37d868d466d2903a693c0b114181372982\"",
+        "last_modified": null,
+        "content_length": "15184840"
+      },
+      "new": {
+        "etag": "\"e6ad6538df45ce2fff43b72c0d3f7ba96c51188f2e6e6389936e07f55aa00223\"",
+        "last_modified": null,
+        "content_length": "15193967"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "sr-anti-ad",
+      "source_name": "shadowrocket-anti-ad",
+      "repository": "https://github.com/Shu-Ji/shadowrocket-anti-ad",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-29T19:21:28Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-30T18:51:00Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "sr-anti-ad",
+      "source_name": "shadowrocket-anti-ad",
+      "repository": "https://github.com/Shu-Ji/shadowrocket-anti-ad",
+      "url": "https://raw.githubusercontent.com/Shu-Ji/shadowrocket-anti-ad/master/rules/sr-anti-ad.conf",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"d3d3d606a34c9f84c8bd2c606b01ce650346202cbb062f0d3ffa93e2bf2999a9\"",
+        "last_modified": null,
+        "content_length": "4300759"
+      },
+      "new": {
+        "etag": "\"340f68aa355cfd7266b0b1c3c95c365d4a8445e975f5c6fe6bdb600fb6b9bb4e\"",
+        "last_modified": null,
+        "content_length": "4300759"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "lowtechfilter",
+      "source_name": "LowTechFilter（台湾）",
+      "repository": "https://github.com/FutaGuard/LowTechFilter",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T04:02:45Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T04:13:48Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "lowtechfilter",
+      "source_name": "LowTechFilter（台湾）",
+      "repository": "https://github.com/FutaGuard/LowTechFilter",
+      "url": "https://filter.futa.gg/TW165_hosts.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "W/\"45b28413b84306465c9be7130a6e2319-ssl\"",
+        "last_modified": null,
+        "content_length": null
+      },
+      "new": {
+        "etag": "W/\"7b06e46b99bda7c6e983e28136eeb582-ssl\"",
+        "last_modified": null,
+        "content_length": null
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "lowtechfilter",
+      "source_name": "LowTechFilter（台湾）",
+      "repository": "https://github.com/FutaGuard/LowTechFilter",
+      "url": "https://filter.futa.gg/TW165_abp.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "W/\"f5488cafca58c41a8080b1697ba2b301-ssl\"",
+        "last_modified": null,
+        "content_length": null
+      },
+      "new": {
+        "etag": "W/\"4ac5fc9d56a5a89d317dce0270e40b3e-ssl\"",
+        "last_modified": null,
+        "content_length": null
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "lowtechfilter",
+      "source_name": "LowTechFilter（台湾）",
+      "repository": "https://github.com/FutaGuard/LowTechFilter",
+      "url": "https://filter.futa.gg/PureView/news.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "W/\"8814832bc78b211a0b573b10afdc9718-ssl\"",
+        "last_modified": null,
+        "content_length": null
+      },
+      "new": {
+        "etag": "W/\"2fbe6034170127833a3df1092435203b-ssl\"",
+        "last_modified": null,
+        "content_length": null
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "scamblocklist",
+      "source_name": "Scam Blocklist",
+      "repository": "https://github.com/durablenapkin/scamblocklist",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T05:23:02Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T05:24:40Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "scamblocklist",
+      "source_name": "Scam Blocklist",
+      "repository": "https://github.com/durablenapkin/scamblocklist",
+      "url": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"717b892bf8a3d855d1482e8f39cb0fee3a232060ff8aea958da9f736216b4903\"",
+        "last_modified": null,
+        "content_length": "18381"
+      },
+      "new": {
+        "etag": "\"fe2f997c7c441b1d1e26d18564c5d8d453a5af0dadded585308c785827e2347f\"",
+        "last_modified": null,
+        "content_length": "18360"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "scamblocklist",
+      "source_name": "Scam Blocklist",
+      "repository": "https://github.com/durablenapkin/scamblocklist",
+      "url": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"209f2fae1d7f3326331f02966059dfb97b0f2b8e60e8b07317ea52a208329cb1\"",
+        "last_modified": null,
+        "content_length": "59004"
+      },
+      "new": {
+        "etag": "\"054e2505624ab1a0a9e76623e2a102bebed697ab99d88023d7da3771d051118b\"",
+        "last_modified": null,
+        "content_length": "58930"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "adblock-rule-collection",
+      "source_name": "Adblock Rule Collection（REIJI007）",
+      "repository": "https://github.com/REIJI007/Adblock-Rule-Collection",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T08:33:36Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T09:18:40Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adblock-rule-collection",
+      "source_name": "Adblock Rule Collection（REIJI007）",
+      "repository": "https://github.com/REIJI007/Adblock-Rule-Collection",
+      "url": "https://raw.githubusercontent.com/REIJI007/Adblock-Rule-Collection/main/ADBLOCK_RULE_COLLECTION.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"22d3c242b006d45fd60acf4a443421eb3b5433ba880209143c3ef573963d032c\"",
+        "last_modified": null,
+        "content_length": "34791883"
+      },
+      "new": {
+        "etag": "\"662acc5c7dbeda98916a92b83b8719852a325c5501a9e8fb8df264f600166e98\"",
+        "last_modified": null,
+        "content_length": "34800211"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adblock-rule-collection",
+      "source_name": "Adblock Rule Collection（REIJI007）",
+      "repository": "https://github.com/REIJI007/Adblock-Rule-Collection",
+      "url": "https://raw.githubusercontent.com/REIJI007/Adblock-Rule-Collection/main/ADBLOCK_RULE_COLLECTION_HOST.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"c6f2e582d761013d183e3d0a64d0bdfdc374edfb636c52a78452d8c0e7022a7e\"",
+        "last_modified": null,
+        "content_length": "21814763"
+      },
+      "new": {
+        "etag": "\"8c830e4e785b1e8ed0daebb9cdabc667a851f83524e531f78b821b880bdd294d\"",
+        "last_modified": null,
+        "content_length": "21824050"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adblock-rule-collection",
+      "source_name": "Adblock Rule Collection（REIJI007）",
+      "repository": "https://github.com/REIJI007/Adblock-Rule-Collection",
+      "url": "https://raw.githubusercontent.com/REIJI007/Adblock-Rule-Collection/main/ADBLOCK_RULE_COLLECTION_DOMAIN.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"529e29c65019b3618c9f7bbdaebf27d3cd2f0b57536f9911a22d36c7a5c6d5e9\"",
+        "last_modified": null,
+        "content_length": "16889232"
+      },
+      "new": {
+        "etag": "\"27fb61e68c93954151707feb80141aed81cb599690c9a4d8b3fcc24d1136fb9f\"",
+        "last_modified": null,
+        "content_length": "16893501"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "adguard-home-list-ealenn",
+      "source_name": "AdGuard Home List（Ealenn）",
+      "repository": "https://github.com/Ealenn/AdGuard-Home-List",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-29T12:05:31Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-30T11:38:25Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "adguard-home-list-ealenn",
+      "source_name": "AdGuard Home List（Ealenn）",
+      "repository": "https://github.com/Ealenn/AdGuard-Home-List",
+      "url": "https://raw.githubusercontent.com/Ealenn/AdGuard-Home-List/gh-pages/AdGuard-Home-List.Block.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"9eddae05768b2ec9fff85039d090fc547cca600a68d1a9213c226a4b9a21d35a\"",
+        "last_modified": null,
+        "content_length": "86885480"
+      },
+      "new": {
+        "etag": "\"ece0b9e5406cd97cb0ef94cafa1f6a3a4653bf817196acf417e57b3d10fe1e19\"",
+        "last_modified": null,
+        "content_length": "86877552"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "repository_push",
+      "source_id": "ikuai-dns-adblock",
+      "source_name": "爱快去广告规则",
+      "repository": "https://github.com/houoop/ikuai-dns-adblock-rules",
+      "summary": "上游仓库最近推送时间发生变化",
+      "old": {
+        "pushed_at": "2026-12-30T04:39:22Z"
+      },
+      "new": {
+        "pushed_at": "2026-12-31T04:39:23Z"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "ikuai-dns-adblock",
+      "source_name": "爱快去广告规则",
+      "repository": "https://github.com/houoop/ikuai-dns-adblock-rules",
+      "url": "https://raw.githubusercontent.com/houoop/ikuai-dns-adblock-rules/main/adrules-for-ikuai.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"1b4ab58cc5934a29c2dc4031c9b198c38499b6b0b91fde915e77d33cdf0c8f71\"",
+        "last_modified": null,
+        "content_length": "19490870"
+      },
+      "new": {
+        "etag": "\"4aa091939ef1632bed0d1b6bb3a40797cd9710cf36830d0ff48d7296f4ee9c71\"",
+        "last_modified": null,
+        "content_length": "19516128"
+      }
+    },
+    {
+      "at": "2026-12-31T09:28:38.355351+00:00",
+      "type": "endpoint_headers",
+      "source_id": "antiadblockfilters",
+      "source_name": "Anti-Adblock Filters",
+      "repository": "https://github.com/easylist/antiadblockfilters",
+      "url": "https://easylist-downloads.adblockplus.org/antiadblockfilters.txt",
+      "summary": "订阅入口响应头发生变化（可能有上游更新）",
+      "old": {
+        "etag": "\"a04df054d180188c2fa35facfacea2fe:1798622801.53161\"",
+        "last_modified": "Wed, 30 Dec 2026 09:22:15 GMT",
+        "content_length": "72853"
+      },
+      "new": {
+        "etag": "\"0c262ff4f2c75e9553fe66562f2b1bf3:1798709226.181985\"",
+        "last_modified": "Thu, 31 Dec 2026 09:22:12 GMT",
+        "content_length": "72853"
+      }
+    },
     {
       "at": "2026-12-30T09:23:03.002961+00:00",
       "type": "repository_push",
@@ -6399,2184 +8581,6 @@
         "etag": "\"79688d8e46cb3b61551a184e3bd99842\"",
         "last_modified": "Mon, 28 Dec 2026 08:58:30 GMT",
         "content_length": "6792830"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adguard-filters",
-      "source_name": "AdGuard Filters（官方）",
-      "repository": "https://github.com/AdguardTeam/AdguardFilters",
-      "url": "https://filters.adtidy.org/extension/ublock/filters/224.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"69005454f9e41fbe0f56a7d72278c69b\"",
-        "last_modified": "Sun, 27 Dec 2026 07:50:14 GMT",
-        "content_length": "716518"
-      },
-      "new": {
-        "etag": "\"a72c4e2797a18b8671cfabdb739defc5\"",
-        "last_modified": "Mon, 28 Dec 2026 08:58:24 GMT",
-        "content_length": "716504"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adguard-filters",
-      "source_name": "AdGuard Filters（官方）",
-      "repository": "https://github.com/AdguardTeam/AdguardFilters",
-      "url": "https://filters.adtidy.org/extension/ublock/filters/11.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"cb2e07e61092ff4a9749f9afdff30171\"",
-        "last_modified": "Sun, 27 Dec 2026 07:50:15 GMT",
-        "content_length": "541765"
-      },
-      "new": {
-        "etag": "\"728e438bb1a10f3ac55b1cff68917eeb\"",
-        "last_modified": "Mon, 28 Dec 2026 08:58:26 GMT",
-        "content_length": "541938"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "adrules",
-      "source_name": "AdRules",
-      "repository": "https://github.com/Cats-Team/AdRules",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T03:52:31Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T04:17:34Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adrules",
-      "source_name": "AdRules",
-      "repository": "https://github.com/Cats-Team/AdRules",
-      "url": "https://adrules.top/adrules_domainset.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"8d0788a163ae2216063443e4c2927d5a\"",
-        "last_modified": null,
-        "content_length": "5303267"
-      },
-      "new": {
-        "etag": "W/\"dc06397f600ca5d12cc8d37bde6a3578\"",
-        "last_modified": null,
-        "content_length": null
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adrules",
-      "source_name": "AdRules",
-      "repository": "https://github.com/Cats-Team/AdRules",
-      "url": "https://adrules.top/adblock.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"f58aab9c16dd59dd50f0f3ec9a0e699d\"",
-        "last_modified": null,
-        "content_length": "5396486"
-      },
-      "new": {
-        "etag": "W/\"e8c54f9c29691f5ace91ff325327678c\"",
-        "last_modified": null,
-        "content_length": null
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adrules",
-      "source_name": "AdRules",
-      "repository": "https://github.com/Cats-Team/AdRules",
-      "url": "https://adrules.top/dns.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "W/\"d6c62aa463b67a8b45f0be055ff7082d\"",
-        "last_modified": null,
-        "content_length": null
-      },
-      "new": {
-        "etag": "W/\"391f4e5bb88ef6ff43480e8349941132\"",
-        "last_modified": null,
-        "content_length": null
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "blokada",
-      "source_name": "Blokada",
-      "repository": "https://github.com/blokadaorg/blokada",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-26T13:24:50Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T04:12:50Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "easylist",
-      "source_name": "EasyList",
-      "repository": "https://github.com/easylist/easylist",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T08:43:18Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T09:49:59Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "easylist",
-      "source_name": "EasyList",
-      "repository": "https://github.com/easylist/easylist",
-      "url": "https://easylist-downloads.adblockplus.org/easylist.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"faaf42934a38f63a9b08599399912b19:1798361127.456501\"",
-        "last_modified": "Sun, 27 Dec 2026 08:42:04 GMT",
-        "content_length": "2246167"
-      },
-      "new": {
-        "etag": "\"430750d863cbf165bb2ad68f501d1e4a:1798451188.426326\"",
-        "last_modified": "Mon, 28 Dec 2026 09:42:04 GMT",
-        "content_length": "2255533"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "easylist",
-      "source_name": "EasyList",
-      "repository": "https://github.com/easylist/easylist",
-      "url": "https://easylist-downloads.adblockplus.org/easyprivacy.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"227408887a9038e61c43334ad9ec096f:1798361132.500871\"",
-        "last_modified": "Sun, 27 Dec 2026 08:42:05 GMT",
-        "content_length": "1459898"
-      },
-      "new": {
-        "etag": "\"710f299d7ccf4afc3a58de82671407b5:1798451193.78192\"",
-        "last_modified": "Mon, 28 Dec 2026 09:42:04 GMT",
-        "content_length": "1459923"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "blockads-android",
-      "source_name": "BlockAds for Android",
-      "repository": "https://github.com/pass-with-high-score/blockads-android",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T05:19:51Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T01:10:32Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "destroylist",
-      "source_name": "DestroyList",
-      "repository": "https://github.com/phishdestroy/destroylist",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T08:26:18Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T08:24:44Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "destroylist",
-      "source_name": "DestroyList",
-      "repository": "https://github.com/phishdestroy/destroylist",
-      "url": "https://cdn.jsdelivr.net/gh/phishdestroy/destroylist@dist/rootlist/formats/primary/domains.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "W/\"4e21bf-631cbacb7835dabe\"",
-        "last_modified": null,
-        "content_length": null
-      },
-      "new": {
-        "etag": "W/\"4e36f7-7f0ead5ed5ed9fca\"",
-        "last_modified": null,
-        "content_length": null
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "destroylist",
-      "source_name": "DestroyList",
-      "repository": "https://github.com/phishdestroy/destroylist",
-      "url": "https://cdn.jsdelivr.net/gh/phishdestroy/destroylist@dist/rootlist/formats/primary/hosts.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "W/\"6c1b2f-447c85d524dac78b\"",
-        "last_modified": null,
-        "content_length": null
-      },
-      "new": {
-        "etag": "W/\"6c2eb1-52ee92f852e8b159\"",
-        "last_modified": null,
-        "content_length": null
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "hblock",
-      "source_name": "hBlock",
-      "repository": "https://github.com/hectorm/hblock",
-      "url": "https://hblock.molinero.dev/hosts",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "W/\"6b306ad6-e14943\"",
-        "last_modified": "Sun, 27 Dec 2026 01:33:10 GMT",
-        "content_length": null
-      },
-      "new": {
-        "etag": "W/\"6b31bcbd-e12c50\"",
-        "last_modified": "Mon, 28 Dec 2026 01:34:53 GMT",
-        "content_length": null
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "adguard-sdns-filter",
-      "source_name": "AdGuard DNS filter",
-      "repository": "https://github.com/AdguardTeam/AdGuardSDNSFilter",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T08:10:27Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T08:12:55Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adguard-sdns-filter",
-      "source_name": "AdGuard DNS filter",
-      "repository": "https://github.com/AdguardTeam/AdGuardSDNSFilter",
-      "url": "https://adguardteam.github.io/AdGuardSDNSFilter/Filters/filter.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"6b30c813-4dfa47\"",
-        "last_modified": "Sun, 27 Dec 2026 08:10:59 GMT",
-        "content_length": "5110343"
-      },
-      "new": {
-        "etag": "\"6b321a2e-4e4c3b\"",
-        "last_modified": "Mon, 28 Dec 2026 08:13:34 GMT",
-        "content_length": "5131323"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "neodevhost",
-      "source_name": "neodevhost",
-      "repository": "https://github.com/neodevpro/neodevhost",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-26T14:47:05Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-27T15:10:58Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "neodevhost",
-      "source_name": "neodevhost",
-      "repository": "https://github.com/neodevpro/neodevhost",
-      "url": "https://raw.githubusercontent.com/neodevpro/neodevhost/master/host",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"98cba4cf0ae8f1f7df638cc680fbaddadba017e66907f084a4853f1c9b71eec3\"",
-        "last_modified": null,
-        "content_length": "7370886"
-      },
-      "new": {
-        "etag": "\"471530115947ef9d5cebded903ea0482acbd0c6fb8665cf94997a9ab4c11e0b9\"",
-        "last_modified": null,
-        "content_length": "7367022"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "neodevhost",
-      "source_name": "neodevhost",
-      "repository": "https://github.com/neodevpro/neodevhost",
-      "url": "https://raw.githubusercontent.com/neodevpro/neodevhost/master/domain",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"f25766b488f5f48be861d900436d7a94efccc462a926b0080de41f3a00691707\"",
-        "last_modified": null,
-        "content_length": "5121570"
-      },
-      "new": {
-        "etag": "\"78f1a1e4de52bc16f6cb190255bcb7982be3d1571f45bef1e6d4b98656a5d835\"",
-        "last_modified": null,
-        "content_length": "5118849"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "neodevhost",
-      "source_name": "neodevhost",
-      "repository": "https://github.com/neodevpro/neodevhost",
-      "url": "https://raw.githubusercontent.com/neodevpro/neodevhost/master/dnsmasq.conf",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"b1e6c0cc4cfc9532bc247e92d35828e8e95ece977329d42cffa02d4eae0b9d44\"",
-        "last_modified": null,
-        "content_length": "9370278"
-      },
-      "new": {
-        "etag": "\"4eb00d33088c4bc8674df300406c380b832d4c884f0c6d639bb8e4cf4875d6bb\"",
-        "last_modified": null,
-        "content_length": "9365398"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "halflife-list",
-      "source_name": "HalfLife 广告过滤规则",
-      "repository": "https://github.com/sbwml/halflife-list",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-21T00:04:19Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T00:04:33Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "halflife-list",
-      "source_name": "HalfLife 广告过滤规则",
-      "repository": "https://github.com/sbwml/halflife-list",
-      "url": "https://raw.githubusercontent.com/sbwml/halflife-list/master/ad.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"375c83fd9009b55ea5f13e7156f5973d33f7aac464c3de052de1e04511d89443\"",
-        "last_modified": null,
-        "content_length": "582491"
-      },
-      "new": {
-        "etag": "\"0b439da1be118c932028cfa581117e0286a94490c4963c3f5a91a87b62737d3d\"",
-        "last_modified": null,
-        "content_length": "577238"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "halflife-list",
-      "source_name": "HalfLife 广告过滤规则",
-      "repository": "https://github.com/sbwml/halflife-list",
-      "url": "https://raw.githubusercontent.com/sbwml/halflife-list/master/ad-pc.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"8f2aab52468c212059f161187d4d82b102c82edc599143986a6bbe73d7e1b349\"",
-        "last_modified": null,
-        "content_length": "4200920"
-      },
-      "new": {
-        "etag": "\"6639986644a53d627643e9e4e19e5a2f8ab66ddc3266e510fadba720f252e05f\"",
-        "last_modified": null,
-        "content_length": "4256436"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "halflife-list",
-      "source_name": "HalfLife 广告过滤规则",
-      "repository": "https://github.com/sbwml/halflife-list",
-      "url": "https://raw.githubusercontent.com/sbwml/halflife-list/master/ad-mo.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"e52ffd79b80f94ac7db03ff2858a457e685325b173179605e462d3be497a9955\"",
-        "last_modified": null,
-        "content_length": "4189969"
-      },
-      "new": {
-        "etag": "\"13cbaf74cbb67280976f8691da50711f91f19085fb8f1614db08d4515423ef7e\"",
-        "last_modified": null,
-        "content_length": "4245485"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "sr-rules-zhouzhou",
-      "source_name": "Shadowrocket-ADBlock-Rules（zhouzhou）",
-      "repository": "https://github.com/zhouzhouprogram/Shadowrocket-ADBlock-Rules",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-25T19:00:22Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-27T19:00:30Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "sr-rules-zhouzhou",
-      "source_name": "Shadowrocket-ADBlock-Rules（zhouzhou）",
-      "repository": "https://github.com/zhouzhouprogram/Shadowrocket-ADBlock-Rules",
-      "url": "https://raw.githubusercontent.com/zhouzhouprogram/Shadowrocket-ADBlock-Rules/master/sr_adb.conf",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"50ebc3c12146b506e0d8b25ead32ad2d5ec5dc8007105ecd0b98c801e0df332f\"",
-        "last_modified": null,
-        "content_length": "2275072"
-      },
-      "new": {
-        "etag": "\"45dd85deaa359046ed1efcab808f0b6d1592b62cf131beb10b80a108344670f3\"",
-        "last_modified": null,
-        "content_length": "2306300"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "sr-rules-zhouzhou",
-      "source_name": "Shadowrocket-ADBlock-Rules（zhouzhou）",
-      "repository": "https://github.com/zhouzhouprogram/Shadowrocket-ADBlock-Rules",
-      "url": "https://raw.githubusercontent.com/zhouzhouprogram/Shadowrocket-ADBlock-Rules/master/sr_cnip_ad.conf",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"855ee9bb27e870a38588bed22e222839a9f7ee63eb6a46d6970d808353575b41\"",
-        "last_modified": null,
-        "content_length": "2267206"
-      },
-      "new": {
-        "etag": "\"c4c115385eeb56bed8ccfb6983f47d1a792503de71dcfc47c4c660270e9a42d0\"",
-        "last_modified": null,
-        "content_length": "2298434"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "adblock-list-zhiyuan",
-      "source_name": "adblock_list",
-      "repository": "https://github.com/zhiyuan1i/adblock_list",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T06:48:04Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T07:39:57Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adblock-list-zhiyuan",
-      "source_name": "adblock_list",
-      "repository": "https://github.com/zhiyuan1i/adblock_list",
-      "url": "https://raw.githubusercontent.com/zhiyuan1i/adblock_list/master/adblock.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"da122fa323ece3e1383ef7c2b7d748cd50d13e3515085a65bc856e199a902016\"",
-        "last_modified": null,
-        "content_length": "743998"
-      },
-      "new": {
-        "etag": "\"91a9d301e6d9c3df83cecba23de6cda4a7f305745142c4ff91c28bcee83ced34\"",
-        "last_modified": null,
-        "content_length": "743982"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adblock-list-zhiyuan",
-      "source_name": "adblock_list",
-      "repository": "https://github.com/zhiyuan1i/adblock_list",
-      "url": "https://raw.githubusercontent.com/zhiyuan1i/adblock_list/master/adblock_lite.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"9f4d0dd09adc7607cf6666ff4b9229d109cf1f4074fe869d771f93283928f853\"",
-        "last_modified": null,
-        "content_length": "687892"
-      },
-      "new": {
-        "etag": "\"b24fde8915c41e651cd92e9cd4cbc827fbb2cc9c41b8a4792018e6890c28294b\"",
-        "last_modified": null,
-        "content_length": "688035"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "10007-auto",
-      "source_name": "10007 Auto",
-      "repository": "https://github.com/lingeringsound/10007_auto",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T05:34:15Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T05:16:09Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "10007-auto",
-      "source_name": "10007 Auto",
-      "repository": "https://github.com/lingeringsound/10007_auto",
-      "url": "https://raw.githubusercontent.com/lingeringsound/10007_auto/master/all",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"802e70eee935fdbadbffb880b6c5f5cee31ab5cbc54ad1217b6611a488bd231d\"",
-        "last_modified": null,
-        "content_length": "412116"
-      },
-      "new": {
-        "etag": "\"aa897a3ce9e2f5c719fc5a9dcbf7aa28381008935e523191abea79117142d5b0\"",
-        "last_modified": null,
-        "content_length": "412116"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "10007-auto",
-      "source_name": "10007 Auto",
-      "repository": "https://github.com/lingeringsound/10007_auto",
-      "url": "https://raw.githubusercontent.com/lingeringsound/10007_auto/master/10007.rule",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"df54a045034c48d08feb729a1c610bb700373163b32d55617fca8b2fd30298a2\"",
-        "last_modified": null,
-        "content_length": "418440"
-      },
-      "new": {
-        "etag": "\"7ee405e5d60234ef4ef734c63a72a09c1456d2be89ac4e8d1375f2cf6dca792a\"",
-        "last_modified": null,
-        "content_length": "418440"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "10007-auto",
-      "source_name": "10007 Auto",
-      "repository": "https://github.com/lingeringsound/10007_auto",
-      "url": "https://raw.githubusercontent.com/lingeringsound/10007_auto/master/adb.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"e522be02f0ec709436cb551c6d08603542e6bdd69077a7afc980268365841e1e\"",
-        "last_modified": null,
-        "content_length": "361988"
-      },
-      "new": {
-        "etag": "\"61a3d708681a93eb06c8ab07b1443cf51f0b66f67663e292ea51456fcc210b73\"",
-        "last_modified": null,
-        "content_length": "361988"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "myself-adblock",
-      "source_name": "MySelf 去广告规则",
-      "repository": "https://github.com/jnlaoshu/MySelf",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T06:20:30Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T07:15:09Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "myself-adblock",
-      "source_name": "MySelf 去广告规则",
-      "repository": "https://github.com/jnlaoshu/MySelf",
-      "url": "https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/AdBlock.yaml",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"9220a44422125017821da0076e981b3154c38ed80cf16b2d18e3e2ba6e1c9735\"",
-        "last_modified": null,
-        "content_length": "7764520"
-      },
-      "new": {
-        "etag": "\"004b112fe51d8cc01e20ef467dddfedd05dee24a67d643e57323ac11cd368391\"",
-        "last_modified": null,
-        "content_length": "7799384"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "myself-adblock",
-      "source_name": "MySelf 去广告规则",
-      "repository": "https://github.com/jnlaoshu/MySelf",
-      "url": "https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Egern/Rule/AdBlock.yaml",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"f68a07edb38eeab38f7935e7eb80ed573351051beaca8dacdfe9f50d3c67543e\"",
-        "last_modified": null,
-        "content_length": "6052855"
-      },
-      "new": {
-        "etag": "\"92f894b5ae8e9fe9e8f8f8031e200179398408bb7ca932805a98252b3e65f99a\"",
-        "last_modified": null,
-        "content_length": "6080236"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "myself-adblock",
-      "source_name": "MySelf 去广告规则",
-      "repository": "https://github.com/jnlaoshu/MySelf",
-      "url": "https://raw.githubusercontent.com/jnlaoshu/MySelf/main/Clash/Rule/BlockHttpDNS.yaml",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"5282993fa2e82160c1de3745b89ff39c38d2cc0a57235175ad2e553e8050f7ad\"",
-        "last_modified": null,
-        "content_length": "2240"
-      },
-      "new": {
-        "etag": "\"73844f5e9069b4962ecdefd3ead778cd3613e3c7a1cfd8feabf63c2cc9f08614\"",
-        "last_modified": null,
-        "content_length": "2240"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "pihole-optimized",
-      "source_name": "Pi-hole Optimized Blocklists",
-      "repository": "https://github.com/zachlagden/Pi-hole-Optimized-Blocklists",
-      "url": "https://media.githubusercontent.com/media/zachlagden/Pi-hole-Optimized-Blocklists/main/lists/advertising.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"2f241cf99eaf81092c9522b4216b86c3179ac43c658f0d8e04b1991e6e7b03fc\"",
-        "last_modified": "Sun, 27 Dec 2026 08:54:22 GMT",
-        "content_length": "8345498"
-      },
-      "new": {
-        "etag": "\"2f241cf99eaf81092c9522b4216b86c3179ac43c658f0d8e04b1991e6e7b03fc\"",
-        "last_modified": "Mon, 28 Dec 2026 09:53:45 GMT",
-        "content_length": "8345498"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "pihole-optimized",
-      "source_name": "Pi-hole Optimized Blocklists",
-      "repository": "https://github.com/zachlagden/Pi-hole-Optimized-Blocklists",
-      "url": "https://media.githubusercontent.com/media/zachlagden/Pi-hole-Optimized-Blocklists/main/lists/tracking.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"37aa91d2d3728176b890c78e3bb3a4e5158b61ebd43601eaf281ec7b519645cf\"",
-        "last_modified": "Sun, 27 Dec 2026 08:54:23 GMT",
-        "content_length": "797021"
-      },
-      "new": {
-        "etag": "\"37aa91d2d3728176b890c78e3bb3a4e5158b61ebd43601eaf281ec7b519645cf\"",
-        "last_modified": "Mon, 28 Dec 2026 09:52:32 GMT",
-        "content_length": "797021"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "adblock-acceleration",
-      "source_name": "AdBlock-Acceleration",
-      "repository": "https://github.com/Silentely/AdBlock-Acceleration",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T03:49:57Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T04:14:16Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adblock-acceleration",
-      "source_name": "AdBlock-Acceleration",
-      "repository": "https://github.com/Silentely/AdBlock-Acceleration",
-      "url": "https://cdn.jsdelivr.net/gh/Silentely/AdBlock-Acceleration/EasyList_China.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "W/\"7898b-bc212b8d45fbf918\"",
-        "last_modified": null,
-        "content_length": null
-      },
-      "new": {
-        "etag": "W/\"7899d-d3c13eedbd683ba7\"",
-        "last_modified": null,
-        "content_length": "493981"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "ph00lt0-blocklist",
-      "source_name": "Ph00lt0 Blocklist",
-      "repository": "https://github.com/ph00lt0/blocklist",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-26T21:17:32Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-27T21:47:50Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "ph00lt0-blocklist",
-      "source_name": "Ph00lt0 Blocklist",
-      "repository": "https://github.com/ph00lt0/blocklist",
-      "url": "https://raw.githubusercontent.com/ph00lt0/blocklist/master/blocklist.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"7df572ec657a08b1fe62103e1998da05bd48a2b9795b010a7d3d95b2a07f9309\"",
-        "last_modified": null,
-        "content_length": "822327"
-      },
-      "new": {
-        "etag": "\"450d01cf7f47744f0b698a7fe5e8340a781524a349bddfe7623348a4c3c1ed86\"",
-        "last_modified": null,
-        "content_length": "822450"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "ph00lt0-blocklist",
-      "source_name": "Ph00lt0 Blocklist",
-      "repository": "https://github.com/ph00lt0/blocklist",
-      "url": "https://raw.githubusercontent.com/ph00lt0/blocklist/master/hosts-blocklist.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"2fffa9dd7530eef77268651dab603e0dd0897f384360c5a51f022de126bc7caf\"",
-        "last_modified": null,
-        "content_length": "906808"
-      },
-      "new": {
-        "etag": "\"a70b4223083efa35cbc185dff2531bb7cc0483623306f68a3be78f0761c73971\"",
-        "last_modified": null,
-        "content_length": "906966"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "ph00lt0-blocklist",
-      "source_name": "Ph00lt0 Blocklist",
-      "repository": "https://github.com/ph00lt0/blocklist",
-      "url": "https://raw.githubusercontent.com/ph00lt0/blocklist/master/domains.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"34cf071120b666590f5d80491ab9a52f961c6493c408b1195a1ec40b519b0779\"",
-        "last_modified": null,
-        "content_length": "605632"
-      },
-      "new": {
-        "etag": "\"89ae1ba573122a0d8272547fbb4d220c8ae42a78cd28df764d9991dcc6e04b38\"",
-        "last_modified": null,
-        "content_length": "605734"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "dd-ad",
-      "source_name": "DD-AD",
-      "repository": "https://github.com/afwfv/DD-AD",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T03:31:44Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T03:57:38Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "dd-ad",
-      "source_name": "DD-AD",
-      "repository": "https://github.com/afwfv/DD-AD",
-      "url": "https://raw.githubusercontent.com/afwfv/DD-AD/refs/heads/release/hosts",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"1b345bab6bb558b5d40fbcd4ca47e041272e67b03f5753571f4304b21dca41ed\"",
-        "last_modified": null,
-        "content_length": "604540"
-      },
-      "new": {
-        "etag": "\"755c27aadca5206f756680f94f7d8944b180bf771622b757fea104696507fe53\"",
-        "last_modified": null,
-        "content_length": "547274"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "cname-cloaked-trackers",
-      "source_name": "AdGuard CNAME 伪装追踪清单",
-      "repository": "https://github.com/AdguardTeam/cname-trackers",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-14T15:53:25Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-27T23:16:35Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "cname-cloaked-trackers",
-      "source_name": "AdGuard CNAME 伪装追踪清单",
-      "repository": "https://github.com/AdguardTeam/cname-trackers",
-      "url": "https://raw.githubusercontent.com/AdguardTeam/cname-trackers/master/data/combined_disguised_ads_justdomains.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"4db2e0b74696ba322b5821daf4112f0374989023ee9489454a7b95937560078e\"",
-        "last_modified": null,
-        "content_length": "361198"
-      },
-      "new": {
-        "etag": "\"9e150c508b1871ea620d66d1e8c1e7fd23143dc00a09d1eb71299b864470a805\"",
-        "last_modified": null,
-        "content_length": "368984"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "cname-cloaked-trackers",
-      "source_name": "AdGuard CNAME 伪装追踪清单",
-      "repository": "https://github.com/AdguardTeam/cname-trackers",
-      "url": "https://raw.githubusercontent.com/AdguardTeam/cname-trackers/master/data/combined_disguised_trackers_justdomains.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"117a7e834b8ac354d0ec0940b2981e0d4b1de1058c80c35468957a5998395e1c\"",
-        "last_modified": null,
-        "content_length": "9520968"
-      },
-      "new": {
-        "etag": "\"4dd1efc8ca37aee2face35558411c103092e78cebc0f0a1b7cf545d21d0cbacd\"",
-        "last_modified": null,
-        "content_length": "9680197"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "ad-set-hosts",
-      "source_name": "Ad-set-hosts",
-      "repository": "https://github.com/rentianyu/Ad-set-hosts",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T03:32:35Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T09:02:44Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "ad-set-hosts",
-      "source_name": "Ad-set-hosts",
-      "repository": "https://github.com/rentianyu/Ad-set-hosts",
-      "url": "https://raw.githubusercontent.com/rentianyu/Ad-set-hosts/master/hosts",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"249873149afea293f70d115697830d9ca045d3d4168a60a4b2c6a6855d693ce1\"",
-        "last_modified": null,
-        "content_length": "717207"
-      },
-      "new": {
-        "etag": "\"a1dca0abc930b2e2a37700ef4e4a83622b96deefa6fb2f3782b5b87e84eff9cf\"",
-        "last_modified": null,
-        "content_length": "6415111"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "ad-set-hosts",
-      "source_name": "Ad-set-hosts",
-      "repository": "https://github.com/rentianyu/Ad-set-hosts",
-      "url": "https://raw.githubusercontent.com/rentianyu/Ad-set-hosts/master/adguard",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"89a12699039cea64b39e8280f33efbf9ea4d4cacd053a268055da36dbd13b279\"",
-        "last_modified": null,
-        "content_length": "542690"
-      },
-      "new": {
-        "etag": "\"2f7ae1778b9153d3c13151930315ad05f4e20dcba0c416114412ce27742547c5\"",
-        "last_modified": null,
-        "content_length": "4898313"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "adguard-rule-hululu",
-      "source_name": "AdGuard-Rule（hululu1068）",
-      "repository": "https://github.com/hululu1068/AdGuard-Rule",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T04:23:27Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T04:50:48Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adguard-rule-hululu",
-      "source_name": "AdGuard-Rule（hululu1068）",
-      "repository": "https://github.com/hululu1068/AdGuard-Rule",
-      "url": "https://raw.githubusercontent.com/hululu1068/AdGuard-Rule/main/rule/adgh.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"ec93f71a036ed0cfafbe14f368f1cc8b93ab888e13aa0a796df9f33fb56e1e20\"",
-        "last_modified": null,
-        "content_length": "8657598"
-      },
-      "new": {
-        "etag": "\"c5a1915b3ed88574c7125b1e6c20472a028248778b25def63dfb099e1eea4070\"",
-        "last_modified": null,
-        "content_length": "8711288"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adguard-rule-hululu",
-      "source_name": "AdGuard-Rule（hululu1068）",
-      "repository": "https://github.com/hululu1068/AdGuard-Rule",
-      "url": "https://raw.githubusercontent.com/hululu1068/AdGuard-Rule/main/rule/domain.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"80d0fb4fac8d3751705dca95f9babedf87a4e8ad66a1058f546320ced83571ad\"",
-        "last_modified": null,
-        "content_length": "8655093"
-      },
-      "new": {
-        "etag": "\"3b1cbe257d1ecd985319f42f8587bbfc39719d417193c0b3f7ec19e3e3579ffb\"",
-        "last_modified": null,
-        "content_length": "8708783"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adguard-rule-hululu",
-      "source_name": "AdGuard-Rule（hululu1068）",
-      "repository": "https://github.com/hululu1068/AdGuard-Rule",
-      "url": "https://raw.githubusercontent.com/hululu1068/AdGuard-Rule/main/rule/hosts.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"ec6bb24e5b8ee6d9e176966deebe982dbc87a20b89c38ae17d6d5fe8996d8b8f\"",
-        "last_modified": null,
-        "content_length": "277051"
-      },
-      "new": {
-        "etag": "\"cce2a06a22efc888ac82758c0f2b6dff1957f498a242cd362ea8ca19a9649256\"",
-        "last_modified": null,
-        "content_length": "277051"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "doh-ip-blocklists",
-      "source_name": "DoH IP Blocklists",
-      "repository": "https://github.com/dibdot/DoH-IP-blocklists",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T07:08:14Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T06:12:29Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "doh-ip-blocklists",
-      "source_name": "DoH IP Blocklists",
-      "repository": "https://github.com/dibdot/DoH-IP-blocklists",
-      "url": "https://raw.githubusercontent.com/dibdot/DoH-IP-blocklists/master/doh-domains.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"d9a7f177f8a221dc35af91d95c2425a218815c7a52c8f5a2673a9d65676f95c4\"",
-        "last_modified": null,
-        "content_length": "24438"
-      },
-      "new": {
-        "etag": "\"35dafd517e3b26b2284d818c6a3c56ee0fcbc52d20a89c65bb8d7e484800504d\"",
-        "last_modified": null,
-        "content_length": "24471"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "puredupan",
-      "source_name": "PureDuPan",
-      "repository": "https://github.com/xiyunmn/PureDuPan",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-26T08:33:59Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-27T12:06:43Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "adblock-rule-clash",
-      "source_name": "AdBlock Rule For Clash（REIJI007）",
-      "repository": "https://github.com/REIJI007/AdBlock_Rule_For_Clash",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T08:12:02Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T09:31:21Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adblock-rule-clash",
-      "source_name": "AdBlock Rule For Clash（REIJI007）",
-      "repository": "https://github.com/REIJI007/AdBlock_Rule_For_Clash",
-      "url": "https://raw.githubusercontent.com/REIJI007/AdBlock_Rule_For_Clash/main/adblock_reject.yaml",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"fc97f4fd3501fff2b15171cdc37bfee372917b2c2caeb10f1dd57dbf76663a4c\"",
-        "last_modified": null,
-        "content_length": "36220480"
-      },
-      "new": {
-        "etag": "\"07d08b8005144e11e4bde0cc78638ed99e2f50b4d20ae1bec49d5bfad54afb99\"",
-        "last_modified": null,
-        "content_length": "19594759"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adblock-rule-clash",
-      "source_name": "AdBlock Rule For Clash（REIJI007）",
-      "repository": "https://github.com/REIJI007/AdBlock_Rule_For_Clash",
-      "url": "https://raw.githubusercontent.com/REIJI007/AdBlock_Rule_For_Clash/main/adblock_reject.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"95bd822db407be94254f414f0a728a7424fc1507296d9e74770c27e5df6f6801\"",
-        "last_modified": null,
-        "content_length": "36217365"
-      },
-      "new": {
-        "etag": "\"5d864400ff60a608ea0f281999dab081d741eecba0171a56a3b07feb7df77653\"",
-        "last_modified": null,
-        "content_length": "19594078"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "adguard-filters-registry",
-      "source_name": "AdGuard Filters Registry",
-      "repository": "https://github.com/AdguardTeam/FiltersRegistry",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T08:38:01Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T09:13:04Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adguard-filters-registry",
-      "source_name": "AdGuard Filters Registry",
-      "repository": "https://github.com/AdguardTeam/FiltersRegistry",
-      "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_2_Base/filter.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"adb29f5d17ebe4aa9beda8b5a03655da691348049e6371adfe879d22fb1edf94\"",
-        "last_modified": null,
-        "content_length": "8372082"
-      },
-      "new": {
-        "etag": "\"d64ad85ca0dc419664fcca37f4f6c1814bc4707bc1d7366cd4c2d10260b1cdea\"",
-        "last_modified": null,
-        "content_length": "8393392"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adguard-filters-registry",
-      "source_name": "AdGuard Filters Registry",
-      "repository": "https://github.com/AdguardTeam/FiltersRegistry",
-      "url": "https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_224_Chinese/filter.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"37effe24756adade191bdeb1ddefe6f494358a2b30b52e7b03ee6ce66775a09f\"",
-        "last_modified": null,
-        "content_length": "756554"
-      },
-      "new": {
-        "etag": "\"0733f3598d98139d490b1229695e61b215b64eeb1f63bed98ad4d22bb518e65f\"",
-        "last_modified": null,
-        "content_length": "756724"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "easylist-china",
-      "source_name": "EasyList China",
-      "repository": "https://github.com/easylist/easylistchina",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T07:38:03Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T08:47:53Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "easylist-china",
-      "source_name": "EasyList China",
-      "repository": "https://github.com/easylist/easylistchina",
-      "url": "https://easylist-downloads.adblockplus.org/easylistchina.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"8a54f5f9107afa1accc96af50c1c9f15:1798361128.823691\"",
-        "last_modified": "Sun, 27 Dec 2026 08:42:06 GMT",
-        "content_length": "493856"
-      },
-      "new": {
-        "etag": "\"7d756f1980f5801c33786de29a9e387a:1798451188.956659\"",
-        "last_modified": "Mon, 28 Dec 2026 09:42:05 GMT",
-        "content_length": "494017"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "stevenblock",
-      "source_name": "StevenBlock",
-      "repository": "https://github.com/mikropsoft/StevenBlock",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-22T08:13:48Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T09:02:18Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "adblock-auto",
-      "source_name": "Adblock Auto",
-      "repository": "https://github.com/lingeringsound/adblock_auto",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T05:46:13Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T06:34:40Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adblock-auto",
-      "source_name": "Adblock Auto",
-      "repository": "https://github.com/lingeringsound/adblock_auto",
-      "url": "https://raw.githubusercontent.com/lingeringsound/adblock_auto/main/Rules/adblock_auto.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"60ce391c878fe37e75a4485f55afecdc8db799a8d8ebb30979fcb72f707bb24a\"",
-        "last_modified": null,
-        "content_length": "9560967"
-      },
-      "new": {
-        "etag": "\"6e1d902498b330e0ffc201f207c155c4d671303bae36afc5048aa6d0b64bbd9e\"",
-        "last_modified": null,
-        "content_length": "9583301"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adblock-auto",
-      "source_name": "Adblock Auto",
-      "repository": "https://github.com/lingeringsound/adblock_auto",
-      "url": "https://raw.githubusercontent.com/lingeringsound/adblock_auto/main/Rules/adblock_auto_lite.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"fe5b3c94dcc6073e016073ec864ca4cb15b2b11e426a212b1e3b67962e0a343e\"",
-        "last_modified": null,
-        "content_length": "2740695"
-      },
-      "new": {
-        "etag": "\"312f663116fcd7553d8009681e1b02027a6758d8e3c83c7dcb3876e38371b932\"",
-        "last_modified": null,
-        "content_length": "2754671"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "mobile-hosts",
-      "source_name": "Mobile Hosts",
-      "repository": "https://github.com/r-a-y/mobile-hosts",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T05:37:04Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T06:14:07Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "mobile-hosts",
-      "source_name": "Mobile Hosts",
-      "repository": "https://github.com/r-a-y/mobile-hosts",
-      "url": "https://raw.githubusercontent.com/r-a-y/mobile-hosts/master/AdguardTracking.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"b56242a9ff07f1d918be82aa6f7a4ae02b5b670ea3728cb86539adf9b3547495\"",
-        "last_modified": null,
-        "content_length": "3916252"
-      },
-      "new": {
-        "etag": "\"b34f51d473479e626a4c986d7dae16b88547c6adf370e236c51a3a17e31411d4\"",
-        "last_modified": null,
-        "content_length": "3927239"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "oisd",
-      "source_name": "oisd",
-      "repository": "https://github.com/sjhgvr/oisd",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T08:55:03Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T09:15:47Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "oisd",
-      "source_name": "oisd",
-      "repository": "https://github.com/sjhgvr/oisd",
-      "url": "https://raw.githubusercontent.com/sjhgvr/oisd/main/abp_small.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"62133e98336d8fdef52209f06deefe5534f4fee08ed05716ba3de56b167602bc\"",
-        "last_modified": null,
-        "content_length": "1575360"
-      },
-      "new": {
-        "etag": "\"e12fcc39e1cced83eb6bb13763164c90cf1645a8a3b6851e6cee505895b9ddd9\"",
-        "last_modified": null,
-        "content_length": "1589220"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "oisd",
-      "source_name": "oisd",
-      "repository": "https://github.com/sjhgvr/oisd",
-      "url": "https://raw.githubusercontent.com/sjhgvr/oisd/main/abp_big.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"4fc27cfca3376d66c0c769fac78f42cb7fd891739bc231a1134973b46eb19e29\"",
-        "last_modified": null,
-        "content_length": "4920340"
-      },
-      "new": {
-        "etag": "\"5d2dc64eb9a901bdd9afd00bf967f43647c95a7eb7fc4e80daaed95ffaad8803\"",
-        "last_modified": null,
-        "content_length": "4936825"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "oisd",
-      "source_name": "oisd",
-      "repository": "https://github.com/sjhgvr/oisd",
-      "url": "https://raw.githubusercontent.com/sjhgvr/oisd/main/dnsmasq_small.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"1f1194c14ee86602bd08d5f1ebbf9f5a81d09101f5d84d755dcd8c96ddcadcff\"",
-        "last_modified": null,
-        "content_length": "1995859"
-      },
-      "new": {
-        "etag": "\"d29510bd3cc0e98c98e40225517dcee6596f53ea7d8fdeea50ae92fc408e5a8c\"",
-        "last_modified": null,
-        "content_length": "2012989"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "home-dns-adblock",
-      "source_name": "Home DNS Adblock",
-      "repository": "https://github.com/abclq/home-dns-adblock",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T07:29:52Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T09:42:47Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "adblock-rule-singbox",
-      "source_name": "AdBlock Rule For Sing-box（REIJI007）",
-      "repository": "https://github.com/REIJI007/AdBlock_Rule_For_Sing-box",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T08:43:42Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T09:00:36Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adblock-rule-singbox",
-      "source_name": "AdBlock Rule For Sing-box（REIJI007）",
-      "repository": "https://github.com/REIJI007/AdBlock_Rule_For_Sing-box",
-      "url": "https://raw.githubusercontent.com/REIJI007/AdBlock_Rule_For_Sing-box/main/adblock_reject.json",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"e4872a5b5d7daca0879a9bbb90751f9e9b16d6a7342c414505751f7d5e4c4c5e\"",
-        "last_modified": null,
-        "content_length": "29431649"
-      },
-      "new": {
-        "etag": "\"089e470557a414c2f466ab273d26d4b906ba829184ef6e4c81b1dfd02a9260f9\"",
-        "last_modified": null,
-        "content_length": "14927160"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "sr-anti-ad",
-      "source_name": "shadowrocket-anti-ad",
-      "repository": "https://github.com/Shu-Ji/shadowrocket-anti-ad",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-26T17:05:27Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-27T17:36:50Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "sr-anti-ad",
-      "source_name": "shadowrocket-anti-ad",
-      "repository": "https://github.com/Shu-Ji/shadowrocket-anti-ad",
-      "url": "https://raw.githubusercontent.com/Shu-Ji/shadowrocket-anti-ad/master/rules/sr-anti-ad.conf",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"9c3fc69c6cb23100de9e31137cf280259d96c792df6cb1f99957c1d5cb9de3b6\"",
-        "last_modified": null,
-        "content_length": "4231135"
-      },
-      "new": {
-        "etag": "\"3e9a5d303ce867bf7aa6ccd671355bafc867c65d9b639d8abc5d22305a8dedf9\"",
-        "last_modified": null,
-        "content_length": "4231135"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "lowtechfilter",
-      "source_name": "LowTechFilter（台湾）",
-      "repository": "https://github.com/FutaGuard/LowTechFilter",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T03:18:40Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T03:49:23Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "lowtechfilter",
-      "source_name": "LowTechFilter（台湾）",
-      "repository": "https://github.com/FutaGuard/LowTechFilter",
-      "url": "https://filter.futa.gg/TW165_hosts.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "W/\"526a76c55745cb6435b620bb49a33742-ssl\"",
-        "last_modified": null,
-        "content_length": null
-      },
-      "new": {
-        "etag": "W/\"edfe6b6d8fbb6ff16041a66adae5525c-ssl\"",
-        "last_modified": null,
-        "content_length": null
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "lowtechfilter",
-      "source_name": "LowTechFilter（台湾）",
-      "repository": "https://github.com/FutaGuard/LowTechFilter",
-      "url": "https://filter.futa.gg/TW165_abp.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "W/\"86e5d295e30d8dab0554026172053419-ssl\"",
-        "last_modified": null,
-        "content_length": null
-      },
-      "new": {
-        "etag": "W/\"57d1433d9029ddc8545516a92546bd5b-ssl\"",
-        "last_modified": null,
-        "content_length": null
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "lowtechfilter",
-      "source_name": "LowTechFilter（台湾）",
-      "repository": "https://github.com/FutaGuard/LowTechFilter",
-      "url": "https://filter.futa.gg/PureView/news.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "W/\"77662df7a8a3dc9dab3674f3c4858dbd-ssl\"",
-        "last_modified": null,
-        "content_length": null
-      },
-      "new": {
-        "etag": "W/\"56b8e86e8ff0e8350d52f9d9661061f0-ssl\"",
-        "last_modified": null,
-        "content_length": null
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "scamblocklist",
-      "source_name": "Scam Blocklist",
-      "repository": "https://github.com/durablenapkin/scamblocklist",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T05:23:43Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T05:24:04Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "scamblocklist",
-      "source_name": "Scam Blocklist",
-      "repository": "https://github.com/durablenapkin/scamblocklist",
-      "url": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/adguard.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"2a76f000f73181c89028137ae264e3672d3df1d3046d8599a0f66730b3c4abc1\"",
-        "last_modified": null,
-        "content_length": "18390"
-      },
-      "new": {
-        "etag": "\"16248fe2e5cee0b2f885ee9b5186323c81e5baeec31f03d6268b577d892c4243\"",
-        "last_modified": null,
-        "content_length": "18368"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "scamblocklist",
-      "source_name": "Scam Blocklist",
-      "repository": "https://github.com/durablenapkin/scamblocklist",
-      "url": "https://raw.githubusercontent.com/durablenapkin/scamblocklist/master/hosts.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"b474f2e5b8b1cc3326ec3658be868dbcd78978b15adef0a380d132883f381625\"",
-        "last_modified": null,
-        "content_length": "59054"
-      },
-      "new": {
-        "etag": "\"207d1eaa9550e833138c14ec8059d155ce12348b8b203bce3a047482c2987131\"",
-        "last_modified": null,
-        "content_length": "59017"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "adblock-rule-collection",
-      "source_name": "Adblock Rule Collection（REIJI007）",
-      "repository": "https://github.com/REIJI007/Adblock-Rule-Collection",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T07:59:54Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T08:59:48Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adblock-rule-collection",
-      "source_name": "Adblock Rule Collection（REIJI007）",
-      "repository": "https://github.com/REIJI007/Adblock-Rule-Collection",
-      "url": "https://raw.githubusercontent.com/REIJI007/Adblock-Rule-Collection/main/ADBLOCK_RULE_COLLECTION.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"18e53d54df4796708d9ecfb4226a9021dfc5553b0ec5c71f2ad710732a017a86\"",
-        "last_modified": null,
-        "content_length": "59099055"
-      },
-      "new": {
-        "etag": "\"7a86347420fb02a19dea7c88d42043844441ca26c1cf176701d1618d3219fe27\"",
-        "last_modified": null,
-        "content_length": "34506303"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adblock-rule-collection",
-      "source_name": "Adblock Rule Collection（REIJI007）",
-      "repository": "https://github.com/REIJI007/Adblock-Rule-Collection",
-      "url": "https://raw.githubusercontent.com/REIJI007/Adblock-Rule-Collection/main/ADBLOCK_RULE_COLLECTION_HOST.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"3440a293526430c73a8397e690829d1cf50e3937ea823c6b31b79b9a47e90ba4\"",
-        "last_modified": null,
-        "content_length": "34954138"
-      },
-      "new": {
-        "etag": "\"f22a4744aada92af025f254648a2ca2a434cbde95fe8804d82c6b4cfb0ee7fa8\"",
-        "last_modified": null,
-        "content_length": "21553160"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adblock-rule-collection",
-      "source_name": "Adblock Rule Collection（REIJI007）",
-      "repository": "https://github.com/REIJI007/Adblock-Rule-Collection",
-      "url": "https://raw.githubusercontent.com/REIJI007/Adblock-Rule-Collection/main/ADBLOCK_RULE_COLLECTION_DOMAIN.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"345d2974828056bb5242219d406ab2d3db0af82ceb3fe5ea0217a2a79d983d5f\"",
-        "last_modified": null,
-        "content_length": "27203530"
-      },
-      "new": {
-        "etag": "\"f4301bbc5e064df6cb409d070065dd9af01e78795533fa522d5ceb31ebfc61d4\"",
-        "last_modified": null,
-        "content_length": "16690589"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "my-filters-001",
-      "source_name": "iam-py-test filters",
-      "repository": "https://github.com/iam-py-test/my_filters_001",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-24T22:28:53Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T02:28:32Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "adguard-home-list-ealenn",
-      "source_name": "AdGuard Home List（Ealenn）",
-      "repository": "https://github.com/Ealenn/AdGuard-Home-List",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-26T10:51:38Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-27T11:00:38Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adguard-home-list-ealenn",
-      "source_name": "AdGuard Home List（Ealenn）",
-      "repository": "https://github.com/Ealenn/AdGuard-Home-List",
-      "url": "https://raw.githubusercontent.com/Ealenn/AdGuard-Home-List/gh-pages/AdGuard-Home-List.Block.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"fab902691ac828372f142d77510256ed6771754597a9647a182f5e4aa92c46bd\"",
-        "last_modified": null,
-        "content_length": "86674073"
-      },
-      "new": {
-        "etag": "\"869fa43aa61cecc3d648cd66994ecbbd432339a7822d3a7e96cc0b0df9bdf1d8\"",
-        "last_modified": null,
-        "content_length": "86545397"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "ikuai-dns-adblock",
-      "source_name": "爱快去广告规则",
-      "repository": "https://github.com/houoop/ikuai-dns-adblock-rules",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T04:39:21Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T04:39:26Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "ikuai-dns-adblock",
-      "source_name": "爱快去广告规则",
-      "repository": "https://github.com/houoop/ikuai-dns-adblock-rules",
-      "url": "https://raw.githubusercontent.com/houoop/ikuai-dns-adblock-rules/main/adrules-for-ikuai.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"acf93c57edb2375a5a22ea13c147062ab438ad8a040c22b55f4d6faab0880512\"",
-        "last_modified": null,
-        "content_length": "19260860"
-      },
-      "new": {
-        "etag": "\"c8bd7aba4137240753e2f89ddc92a481cd74dd5d034094ece9e334ff6a1c4ab0\"",
-        "last_modified": null,
-        "content_length": "19351742"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "thebestadrules-agh",
-      "source_name": "TheBestAdrules",
-      "repository": "https://github.com/guandasheng/adguardhome",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T04:52:22Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T05:19:22Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "thebestadrules-agh",
-      "source_name": "TheBestAdrules",
-      "repository": "https://github.com/guandasheng/adguardhome",
-      "url": "https://raw.githubusercontent.com/guandasheng/adguardhome/main/rule/all.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"743cae84dc1a0e2c0b6a15340bed28630abc6491d1c59257489c65274f81c333\"",
-        "last_modified": null,
-        "content_length": "14627442"
-      },
-      "new": {
-        "etag": "\"93cd4b72799cb94b37980f85c297f8b00653ee515c2e220ab51d64e0a91a80d0\"",
-        "last_modified": null,
-        "content_length": "15101771"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "thebestadrules-agh",
-      "source_name": "TheBestAdrules",
-      "repository": "https://github.com/guandasheng/adguardhome",
-      "url": "https://raw.githubusercontent.com/guandasheng/adguardhome/main/rule/dns.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"0ea25e987c7fe9f5bfc64396fb94ea2941ba7f6955d9f433e85e717d67508681\"",
-        "last_modified": null,
-        "content_length": "14574944"
-      },
-      "new": {
-        "etag": "\"8d37a022308925e2f4fef9be9065186daab4b2dd37aa129ce7fee2ba697dc561\"",
-        "last_modified": null,
-        "content_length": "15048705"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "adguard-home-ceromis",
-      "source_name": "AdGuard Home for Android（Ceromis）",
-      "repository": "https://github.com/Ceromis/AdGuard-Home-for-Android",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-24T15:28:36Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-27T12:35:39Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "antiadblockfilters",
-      "source_name": "Anti-Adblock Filters",
-      "repository": "https://github.com/easylist/antiadblockfilters",
-      "url": "https://easylist-downloads.adblockplus.org/antiadblockfilters.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"90d2c8e65c18076bfb0fcad9540bd580:1798361725.616947\"",
-        "last_modified": "Sun, 27 Dec 2026 08:52:03 GMT",
-        "content_length": "72853"
-      },
-      "new": {
-        "etag": "\"d8c51e24efd1bb8a8e207d4f9df13952:1798451187.811627\"",
-        "last_modified": "Mon, 28 Dec 2026 09:42:05 GMT",
-        "content_length": "72853"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "disad",
-      "source_name": "disAD",
-      "repository": "https://github.com/kalvsupu/disAD",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-11-30T14:33:24Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-27T13:42:03Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "adguardhome-filters-alex",
-      "source_name": "AdGuard Home Filters（alexsannikov）",
-      "repository": "https://github.com/alexsannikov/adguardhome-filters",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-25T08:30:22Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T08:30:24Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adguardhome-filters-alex",
-      "source_name": "AdGuard Home Filters（alexsannikov）",
-      "repository": "https://github.com/alexsannikov/adguardhome-filters",
-      "url": "https://raw.githubusercontent.com/alexsannikov/adguardhome-filters/master/admalware.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"8419aafae099251d4a675f4173d8e6cdc2fb532406a7d0f6acad60a424770f89\"",
-        "last_modified": null,
-        "content_length": "1960847"
-      },
-      "new": {
-        "etag": "\"8e3cf996f7a5dc13e0ac67f47ce6bd141395d97acfea6d85c73c1bc1ce8b4106\"",
-        "last_modified": null,
-        "content_length": "1752686"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "adblock-pro",
-      "source_name": "AdBlock Pro",
-      "repository": "https://github.com/Ccmra404/AdBlock-Pro",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T07:57:22Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-27T14:40:16Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adblock2-jp",
-      "source_name": "AdGuard Japanese filter Plus",
-      "repository": "https://github.com/Yuki2718/adblock2",
-      "url": "https://yuki2718.github.io/adblock2/japanese/jpf-plus.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"6b2ff39b-9819\"",
-        "last_modified": "Sat, 26 Dec 2026 17:04:27 GMT",
-        "content_length": "38937"
-      },
-      "new": {
-        "etag": "\"6b2ff39d-9819\"",
-        "last_modified": "Sat, 26 Dec 2026 17:04:29 GMT",
-        "content_length": "38937"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "abpindo",
-      "source_name": "ABPindo",
-      "repository": "https://github.com/ABPindo/indonesianadblockrules",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-25T22:05:17Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T02:01:25Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "abpindo",
-      "source_name": "ABPindo",
-      "repository": "https://github.com/ABPindo/indonesianadblockrules",
-      "url": "https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"7de428f65551a5b28f95d3a4dbe47f0965e9b8aba53b08cca355ab153b672714\"",
-        "last_modified": null,
-        "content_length": "320873"
-      },
-      "new": {
-        "etag": "\"3bbbc5c8863b19bb776cba99b257d620d3819071bfe116632e838232c2c0f81f\"",
-        "last_modified": null,
-        "content_length": "320506"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "abpindo",
-      "source_name": "ABPindo",
-      "repository": "https://github.com/ABPindo/indonesianadblockrules",
-      "url": "https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/abpindo_annoyances.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"89ccf11762d7e15ac46de834e94339294d0c503a5325dbfd755580c18d2c866e\"",
-        "last_modified": null,
-        "content_length": "7978"
-      },
-      "new": {
-        "etag": "\"21fbef28a866711aa85e5e4f8de21eca6c4080b9d32653e05a378455f12716a5\"",
-        "last_modified": null,
-        "content_length": "7978"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "router-adbyby-adrules",
-      "source_name": "Router adbyby AdRules",
-      "repository": "https://github.com/HDYOU/router-adbyby-AdRules",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T06:19:48Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T07:14:09Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "router-adbyby-adrules",
-      "source_name": "Router adbyby AdRules",
-      "repository": "https://github.com/HDYOU/router-adbyby-AdRules",
-      "url": "https://raw.githubusercontent.com/HDYOU/router-adbyby-AdRules/main/AdRules-ad-hosts.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"2c50b641ce36fd3ab3739f31c14447b17d53b8df035301936eb7c3e71ef4d415\"",
-        "last_modified": null,
-        "content_length": "6917788"
-      },
-      "new": {
-        "etag": "\"d5ec990d6318ed4a8ad08700511e84070ddde3fd242b85bc30e25a4ba1b476c7\"",
-        "last_modified": null,
-        "content_length": "6950566"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "router-adbyby-adrules",
-      "source_name": "Router adbyby AdRules",
-      "repository": "https://github.com/HDYOU/router-adbyby-AdRules",
-      "url": "https://raw.githubusercontent.com/HDYOU/router-adbyby-AdRules/main/AdRules-ad-dnsmasq.conf",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"0f40fcd877445c72c748eaacd61d420bcbc0da49bd1d761d3f533718e39e1c3e\"",
-        "last_modified": null,
-        "content_length": "7148423"
-      },
-      "new": {
-        "etag": "\"27768eff8c70372eaa37ba59ca8d99708a8b2e2b09c0028dca85a371174fd4e5\"",
-        "last_modified": null,
-        "content_length": "7182277"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "adguardhome-rules-5whys",
-      "source_name": "AdGuardHome-rules（5whys）",
-      "repository": "https://github.com/5whys-adblock/AdGuardHome-rules",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T08:48:12Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T07:44:33Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adguardhome-rules-5whys",
-      "source_name": "AdGuardHome-rules（5whys）",
-      "repository": "https://github.com/5whys-adblock/AdGuardHome-rules",
-      "url": "https://raw.githubusercontent.com/5whys-adblock/AdGuardHome-rules/main/rules/output_medium.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"7edf3eb6236bfa423079a3cf95519a07560f2ea3f99ae6eb67621fe8cfeb1215\"",
-        "last_modified": null,
-        "content_length": "8283217"
-      },
-      "new": {
-        "etag": "\"1c9ff7fa81497386dec4bc2a24280d71799b87e9d756c538109c7a4f7b4e93b4\"",
-        "last_modified": null,
-        "content_length": "8322236"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "adguardhome-rules-5whys",
-      "source_name": "AdGuardHome-rules（5whys）",
-      "repository": "https://github.com/5whys-adblock/AdGuardHome-rules",
-      "url": "https://raw.githubusercontent.com/5whys-adblock/AdGuardHome-rules/main/rules/output_full.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"450131462a1923e631375b7aec7fc11ba2608ff038dc6ddadd183f334b3974c0\"",
-        "last_modified": null,
-        "content_length": "12963541"
-      },
-      "new": {
-        "etag": "\"ce494d6c4b8e7c158f562fc522cc1fa2410578c0d5c71dfcca21981d79ac9bff\"",
-        "last_modified": null,
-        "content_length": "13038746"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "abpvn",
-      "source_name": "ABPVN",
-      "repository": "https://github.com/abpvn/abpvn",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-26T15:11:03Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T01:49:56Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "abpvn",
-      "source_name": "ABPVN",
-      "repository": "https://github.com/abpvn/abpvn",
-      "url": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"84d5b96bf2e361ec02f3336eeb8f6fbc69c254d5fb8856e0266b436177f25db4\"",
-        "last_modified": null,
-        "content_length": "46317"
-      },
-      "new": {
-        "etag": "\"61a63a2f2ce483bd1c8b1c6da2a98a6cb9267392645cb5c2992b9473a1b17004\"",
-        "last_modified": null,
-        "content_length": "46239"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "abpvn",
-      "source_name": "ABPVN",
-      "repository": "https://github.com/abpvn/abpvn",
-      "url": "https://raw.githubusercontent.com/abpvn/abpvn/master/filter/abpvn_adguard.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"71f08c5137982f350f80656ac745b2e81cc2c67012c4be6c4f008441873e65d4\"",
-        "last_modified": null,
-        "content_length": "55017"
-      },
-      "new": {
-        "etag": "\"7e4ed52f531b1b641f8cee84dfea9026f9109e1bbc67b82e5092330e93c47cc0\"",
-        "last_modified": null,
-        "content_length": "54939"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "frellwits",
-      "source_name": "Frellwit's Swedish Filter",
-      "repository": "https://github.com/lassekongo83/Frellwits-filter-lists",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T04:53:48Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T06:13:41Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "frellwits",
-      "source_name": "Frellwit's Swedish Filter",
-      "repository": "https://github.com/lassekongo83/Frellwits-filter-lists",
-      "url": "https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Filter.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"60b5065492ce735e22828134d2abf7e27c5dcabaa035f74b44d30ce09adfdfc7\"",
-        "last_modified": null,
-        "content_length": "235471"
-      },
-      "new": {
-        "etag": "\"04b7c7ae3031d8c64cdc1661a4a05b82659a0b9be8f415c285061fc218ac7ccf\"",
-        "last_modified": null,
-        "content_length": "235505"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "repository_push",
-      "source_id": "ruadlist",
-      "source_name": "RU AdList",
-      "repository": "https://github.com/easylist/ruadlist",
-      "summary": "上游仓库最近推送时间发生变化",
-      "old": {
-        "pushed_at": "2026-12-27T08:50:43Z"
-      },
-      "new": {
-        "pushed_at": "2026-12-28T09:04:33Z"
-      }
-    },
-    {
-      "at": "2026-12-28T09:51:56.204983+00:00",
-      "type": "endpoint_headers",
-      "source_id": "ruadlist",
-      "source_name": "RU AdList",
-      "repository": "https://github.com/easylist/ruadlist",
-      "url": "https://easylist-downloads.adblockplus.org/ruadlist.txt",
-      "summary": "订阅入口响应头发生变化（可能有上游更新）",
-      "old": {
-        "etag": "\"8b988a51de024425281811115b7e4d18:1798361735.203431\"",
-        "last_modified": "Sun, 27 Dec 2026 08:52:05 GMT",
-        "content_length": "1114269"
-      },
-      "new": {
-        "etag": "\"4ba6b25473df066b7377332c1297e5d1:1798451194.691915\"",
-        "last_modified": "Mon, 28 Dec 2026 09:42:06 GMT",
-        "content_length": "1115000"
       }
     }
   ]
