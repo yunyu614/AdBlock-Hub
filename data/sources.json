@@ -208,7 +208,7 @@
     "subscription_urls": [
       {
         "label": "Pro（Adblock / AdGuard 格式）",
-        "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/pro.txt",
+        "url": "https://hagezi-mirror.dnsbunker.org/adblock/pro.txt",
         "format": "adguard",
         "format_label": "AdGuard / Adblock 语法",
         "rule_count": 240122,
@@ -216,7 +216,7 @@
       },
       {
         "label": "Light（Adblock / AdGuard 格式）",
-        "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt",
+        "url": "https://hagezi-mirror.dnsbunker.org/adblock/light.txt",
         "format": "adguard",
         "format_label": "AdGuard / Adblock 语法",
         "rule_count": 103641,
@@ -224,7 +224,7 @@
       },
       {
         "label": "Ultimate（Adblock / AdGuard 格式）",
-        "url": "https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/ultimate.txt",
+        "url": "https://hagezi-mirror.dnsbunker.org/adblock/ultimate.txt",
         "format": "adguard",
         "format_label": "AdGuard / Adblock 语法",
         "rule_count": 293263,
@@ -237,7 +237,7 @@
       "AdGuard / Adblock 语法"
     ],
     "max_rules": 293263,
-    "notes": "",
+    "notes": "上游 GitHub 账号 2026-12-31 被暂停（作者称第 4 次，已申诉），原 GitHub 订阅入口返回 404；已切换到作者官方构建镜像 hagezi-mirror.dnsbunker.org，作者表示账号恢复后也可继续使用该镜像。",
     "review": {
       "license_status": "declared",
       "license_label": "GPL-3.0",
@@ -246,9 +246,9 @@
       "evidence_note": "许可证依据 GitHub 识别到的仓库 LICENSE 文件（GPL-3.0）。仓库许可证不自动覆盖其整合的第三方规则，再分发前请分别核对各上游。"
     },
     "verified_from": "上游仓库或官方 CDN 的规则文件",
-    "verified_at": "2026-12-24",
+    "verified_at": "2027-01-01",
     "verification_status": "verified",
-    "verification_note": "订阅地址已实测返回 HTTP 200，并确认文件内含规则内容；条数为验证当日的近似统计。",
+    "verification_note": "2026-12-31 入口检测发现原 GitHub 入口 404（上游账号被暂停）；2027-01-01 核对作者官方镜像说明后切换订阅入口至官方构建镜像。条数为此前验证的近似统计。",
     "subcategory": "DNS 域名拦截",
     "region": "global",
     "region_label": "国际通用",
