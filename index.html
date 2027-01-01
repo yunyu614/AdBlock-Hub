@@ -36,12 +36,12 @@
       <div class="hero-grid">
         <div>
           <h1>去广告规则与工具精选工作台</h1>
-          <p class="hero-sub">剔除失效、停更与低相关小语种规则，只保留高活跃、低误杀的中文与全球主力规则；支持线路测速、场景一键配单、AdGuard Home / Mihomo / Sing-box 多格式导出。</p>
+          <p class="hero-sub">保留高活跃、低误杀的中文与全球主力规则，并补全各国地区清单与常用工具；支持线路测速、场景一键配单、AdGuard Home / Mihomo / Sing-box 多格式导出。许可证待核验的条目只作档案记录，不提供复制或下载入口。</p>
         </div>
         <div class="hero-metrics">
           <div class="metric-box"><div class="metric-val" id="metric-total">-</div><div class="metric-lbl">精选规则与工具</div></div>
           <div class="metric-box"><div class="metric-val" id="metric-cats">-</div><div class="metric-lbl">清晰分类</div></div>
-          <div class="metric-box"><div class="metric-val" id="metric-active">-</div><div class="metric-lbl">近期活跃率</div></div>
+          <div class="metric-box"><div class="metric-val" id="metric-active">-</div><div class="metric-lbl">近 180 天活跃率</div></div>
         </div>
       </div>
     </section>
@@ -59,8 +59,16 @@
             <option value="Hosts">Hosts / Root</option>
             <option value="uBlock">uBlock Origin / 浏览器</option>
           </select>
+          <select id="region-select" class="select" aria-label="按地区筛选">
+            <option value="ALL">全部地区</option>
+            <option value="cn">中文 / 国内优先</option>
+            <option value="global">国际通用</option>
+            <option value="regional">特定地区规则</option>
+          </select>
+          <label class="check-label" for="only-usable"><input id="only-usable" type="checkbox" /> 只看可用</label>
           <select id="sort-select" class="select" aria-label="排序方式">
             <option value="stars">按 GitHub Stars 排序</option>
+            <option value="rank">按收录排名排序</option>
             <option value="updated">按最近更新时间排序</option>
             <option value="name">按名称排序</option>
           </select>
@@ -128,7 +136,7 @@
       <div class="table-wrap">
         <table>
           <thead>
-            <tr><th>名称</th><th>分类</th><th>状态</th><th>Stars</th><th>最近更新</th><th>上游</th></tr>
+            <tr><th>名称</th><th>分类</th><th>状态</th><th>入口检测</th><th>Stars</th><th>最近更新</th><th>上游</th></tr>
           </thead>
           <tbody id="status-tbody"></tbody>
         </table>
@@ -141,8 +149,10 @@
         <h2>3 分钟避坑与选型指南</h2>
         <p><strong>1. DNS / Hosts 与浏览器扩展的区别：</strong>DNS 规则（AdGuard Home、Hosts、Mihomo）在域名层拦截，省电且覆盖全系统 App，但无法做网页元素隐藏；浏览器扩展（uBlock Origin）可以精准清除页面空白占位。</p>
         <p><strong>2. 中文环境黄金搭配：</strong>1 条中文主力规则（如 <strong>AWAvenue 秋风广告规则</strong> 或 <strong>Anti-AD</strong>）+ 1 条全球主力规则（如 <strong>HaGeZi PRO</strong> 或 <strong>OISD</strong>）即可覆盖 95% 以上广告且极少误杀。</p>
-        <p><strong>3. Android Root 用户建议：</strong>优先使用 <strong>bindhosts</strong> 或 <strong>Omnix Systemless Hosts</strong>，避免老旧的 Magisk-only 废弃模块。</p>
+        <p><strong>3. Android Root 用户建议：</strong>优先使用 <strong>bindhosts</strong> 或 <strong>Systemless Hosts（KernelSU 版）</strong>，避免老旧的 Magisk-only 废弃模块。</p>
         <p><strong>4. 国内拉取缓慢怎么办：</strong>点击页面右上角「镜像线路」，切换至 <strong>jsDelivr CDN</strong> 或 <strong>GHProxy 加速</strong>，全站复制和导出配置会自动替换为加速地址。</p>
+        <p><strong>5. 关于待核验条目：</strong>许可证或传播限制尚未确认的条目只作档案记录，页面不提供复制 / 下载入口，也不计入可用数；可在「健康巡检」中查看入口检测结果。</p>
+        <p><strong>6. 关于地区清单：</strong>各国语言过滤表按「特定地区规则」标注并以较低权重排序，可按地区筛选或勾选「只看可用」快速定位主力规则。</p>
       </div>
     </section>
   </main>

@@ -6,6 +6,7 @@ import json
 import os
 import re
 import time
+from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -68,43 +69,38 @@ def check(url):
         with urlopen(request, timeout=18) as response:
             return {"ok": 200 <= response.status < 400, "method": "HEAD",
                     "http_status": response.status, "final_url": response.geturl(),
-                    "content_type": response.headers.get("Content-Type", "")}
+                    "content_type": response.headers.get("Content-Type", ""),
+                    "etag": response.headers.get("ETag"),
+                    "last_modified": response.headers.get("Last-Modified"),
+                    "content_length": response.headers.get("Content-Length")}
     except HTTPError as error:
+        headers = error.headers or {}
         return {"ok": False, "method": "HEAD", "http_status": error.code,
-                "error": str(error), "availability": "unknown" if error.code in {405, 501} else "failed"}
+                "error": str(error), "availability": "unknown" if error.code in {405, 501} else "failed",
+                "etag": headers.get("ETag"),
+                "last_modified": headers.get("Last-Modified"),
+                "content_length": headers.get("Content-Length")}
     except (URLError, TimeoutError, OSError) as error:
         return {"ok": False, "method": "HEAD", "availability": "unknown", "error": str(error)}
 
 
-def check_endpoint_metadata(url, previous=None):
-    """Read response headers only; never download or store rule content."""
-    request = Request(url, headers={"User-Agent": "AdBlock-Hub-Header-Monitor/1.0"}, method="HEAD")
+def endpoint_metadata_from_check(current, previous=None):
+    """Derive header-change metadata from the same HEAD response; never downloads content."""
     tracked = ("etag", "last_modified", "content_length")
-    try:
-        with urlopen(request, timeout=18) as response:
-            current = {"ok": True, "http_status": response.status,
-                       "etag": response.headers.get("ETag"),
-                       "last_modified": response.headers.get("Last-Modified"),
-                       "content_length": response.headers.get("Content-Length"),
-                       "checked_at": datetime.now(timezone.utc).isoformat()}
-    except HTTPError as error:
-        headers = error.headers or {}
-        current = {"ok": False, "http_status": error.code,
-                   "etag": headers.get("ETag"), "last_modified": headers.get("Last-Modified"),
-                   "content_length": headers.get("Content-Length"), "error": str(error),
-                   "checked_at": datetime.now(timezone.utc).isoformat()}
-    except (URLError, TimeoutError, OSError) as error:
-        return {"ok": False, "available": False, "change_state": "unavailable",
-                "error": str(error), "checked_at": datetime.now(timezone.utc).isoformat()}
-    if not any(current.get(key) for key in tracked):
-        current.update({"available": False, "changed": None, "change_state": "unavailable"})
+    metadata = {"ok": bool(current.get("ok")), "http_status": current.get("http_status"),
+                "etag": current.get("etag"), "last_modified": current.get("last_modified"),
+                "content_length": current.get("content_length"),
+                "error": current.get("error"),
+                "checked_at": datetime.now(timezone.utc).isoformat()}
+    if not any(metadata.get(key) for key in tracked):
+        metadata.update({"available": False, "changed": None, "change_state": "unavailable"})
     elif not previous or not any(previous.get(key) for key in tracked):
-        current.update({"available": True, "changed": None, "change_state": "baseline"})
-    elif any(current.get(key) and previous.get(key) and current[key] != previous[key] for key in tracked):
-        current.update({"available": True, "changed": True, "change_state": "changed"})
+        metadata.update({"available": True, "changed": None, "change_state": "baseline"})
+    elif any(metadata.get(key) and previous.get(key) and metadata[key] != previous[key] for key in tracked):
+        metadata.update({"available": True, "changed": True, "change_state": "changed"})
     else:
-        current.update({"available": True, "changed": False, "change_state": "unchanged"})
-    return current
+        metadata.update({"available": True, "changed": False, "change_state": "unchanged"})
+    return metadata
 
 
 DYNAMIC_BADGES = {"特定地区规则", "更新较少", "已停更", "持续维护", "许可证待核验", "1000+ Star", "5000+ Star"}
@@ -175,6 +171,42 @@ def sync_catalog_metadata(sources, results, now=None):
     sources[:] = ordered
 
 
+def check_source(source, old_source, previous, checked_at):
+    """Fetch repository metadata and entry checks for one source."""
+    repo_metadata = check_repository_metadata(source["repository"], old_source.get("repo_metadata"))
+    time.sleep(0.15)
+    urls = [{"label": "repository", "type": "repository", "url": source["repository"]}]
+    urls += [{"label": item["label"], "type": "subscription", "url": item["url"]} for item in source["subscription_urls"]]
+    urls += [{"label": item["label"], "type": "download", "url": item["url"]} for item in source["download_urls"]]
+    checks = []
+    for item in urls:
+        current = {**item, **check(item["url"])}
+        old = previous.get((source["id"], item["url"]), {})
+        if item["type"] in {"subscription", "download"}:
+            current["endpoint_metadata"] = endpoint_metadata_from_check(current, old.get("endpoint_metadata"))
+        if current["ok"]:
+            current["failure_streak"] = 0
+            current["first_failed_at"] = None
+            current["last_success_at"] = checked_at
+        elif current.get("availability") == "unknown":
+            current["failure_streak"] = int(old.get("failure_streak", 0))
+            current["first_failed_at"] = old.get("first_failed_at")
+            current["last_success_at"] = old.get("last_success_at")
+        else:
+            current["failure_streak"] = int(old.get("failure_streak", 0)) + 1
+            current["first_failed_at"] = old.get("first_failed_at") or checked_at
+            current["last_success_at"] = old.get("last_success_at")
+        current["checked_at"] = checked_at
+        checks.append(current)
+        time.sleep(0.15)
+    entry_checks = [c for c in checks if c["type"] in {"subscription", "download"}]
+    return {"id": source["id"], "declared_status": source["status"],
+            "repo_metadata": repo_metadata, "checks": checks,
+            "repository_checks_ok": all(c["ok"] for c in checks if c["type"] == "repository"),
+            "subscription_checks_ok": all(c["ok"] for c in entry_checks) if entry_checks else None,
+            "all_checks_ok": all(c["ok"] for c in checks)}
+
+
 def main():
     sources = load_sources()
     previous, old_by_id = {}, {}
@@ -189,42 +221,15 @@ def main():
         except (OSError, json.JSONDecodeError):
             pass
     checked_at = datetime.now(timezone.utc).isoformat()
-    results = []
-    for source in sources:
-        old_source = old_by_id.get(source["id"], {})
-        repo_metadata = check_repository_metadata(source["repository"], old_source.get("repo_metadata"))
-        time.sleep(0.15)
-        urls = [{"label": "repository", "type": "repository", "url": source["repository"]}]
-        urls += [{"label": item["label"], "type": "subscription", "url": item["url"]} for item in source["subscription_urls"]]
-        urls += [{"label": item["label"], "type": "download", "url": item["url"]} for item in source["download_urls"]]
-        checks = []
-        for item in urls:
-            current = {**item, **check(item["url"])}
-            old = previous.get((source["id"], item["url"]), {})
-            if item["type"] in {"subscription", "download"}:
-                current["endpoint_metadata"] = check_endpoint_metadata(item["url"], old.get("endpoint_metadata"))
-                time.sleep(0.15)
-            if current["ok"]:
-                current["failure_streak"] = 0
-                current["first_failed_at"] = None
-                current["last_success_at"] = checked_at
-            elif current.get("availability") == "unknown":
-                current["failure_streak"] = int(old.get("failure_streak", 0))
-                current["first_failed_at"] = old.get("first_failed_at")
-                current["last_success_at"] = old.get("last_success_at")
-            else:
-                current["failure_streak"] = int(old.get("failure_streak", 0)) + 1
-                current["first_failed_at"] = old.get("first_failed_at") or checked_at
-                current["last_success_at"] = old.get("last_success_at")
-            current["checked_at"] = checked_at
-            checks.append(current)
-            time.sleep(0.15)
-        entry_checks = [c for c in checks if c["type"] in {"subscription", "download"}]
-        results.append({"id": source["id"], "declared_status": source["status"],
-                        "repo_metadata": repo_metadata, "checks": checks,
-                        "repository_checks_ok": all(c["ok"] for c in checks if c["type"] == "repository"),
-                        "subscription_checks_ok": all(c["ok"] for c in entry_checks) if entry_checks else None,
-                        "all_checks_ok": all(c["ok"] for c in checks)})
+    workers = max(1, int(os.environ.get("CHECK_SOURCES_WORKERS", "8")))
+    with ThreadPoolExecutor(max_workers=workers) as pool:
+        futures = [pool.submit(check_source, source, old_by_id.get(source["id"], {}), previous, checked_at)
+                   for source in sources]
+        results = []
+        for index, future in enumerate(futures, 1):
+            results.append(future.result())
+            if index % 25 == 0 or index == len(futures):
+                print(f"Progress: {index}/{len(futures)} sources checked", flush=True)
     sync_catalog_metadata(sources, results)
     history = {"events": []}
     if HISTORY.exists():

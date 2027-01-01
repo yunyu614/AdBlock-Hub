@@ -171,22 +171,6 @@
       ]
     },
     {
-      "full_name": "Ultimate-Hosts-Blacklist/Ultimate.Hosts.Blacklist",
-      "repository": "https://github.com/Ultimate-Hosts-Blacklist/Ultimate.Hosts.Blacklist",
-      "description": "The Ultimate Unified Hosts file for protecting your network, computer, smartphones and Wi-Fi devices against millions of bad web sites. Protect your children and family from gaining access to bad web sites and protect your devices and pc from being infected with Malware or Ransomware.",
-      "stars": 1664,
-      "pushed_at": "2026-12-24T00:20:07Z",
-      "language": "Shell",
-      "audit_decision": "exclude",
-      "audit_label": "未找到可验证的规则入口",
-      "audit_reason": "未在仓库中找到可直接订阅的 hosts / domains 文件路径（实测返回 HTTP 404），暂不收录。",
-      "audit_checked_at": "2026-12-24",
-      "discovery_sources": [
-        "GitHub 搜索",
-        "上游 README 引用"
-      ]
-    },
-    {
       "full_name": "chr233/PureNGA",
       "repository": "https://github.com/chr233/PureNGA",
       "description": "NGA 去广告Xposed模块 支持 Lspatch",
@@ -281,21 +265,6 @@
       ]
     },
     {
-      "full_name": "List-KR/List-KR",
-      "repository": "https://github.com/List-KR/List-KR",
-      "description": "规则订阅",
-      "stars": 254,
-      "pushed_at": "2026-12-24T05:38:53Z",
-      "audit_decision": "exclude",
-      "audit_label": "未通过验证",
-      "audit_reason": "规则由仓库内多个分片组成，未找到可直接订阅的合并入口（实测返回 HTTP 404），暂不收录。",
-      "audit_checked_at": "2026-12-24",
-      "discovery_sources": [
-        "GitHub 搜索",
-        "人工验证"
-      ]
-    },
-    {
       "full_name": "Sinfonietta/hostfiles",
       "repository": "https://github.com/Sinfonietta/hostfiles",
       "description": "A collection of category-specific host files",
@@ -309,21 +278,6 @@
       "discovery_sources": [
         "GitHub 搜索",
         "上游 README 引用"
-      ]
-    },
-    {
-      "full_name": "hufilter/hufilter",
-      "repository": "https://github.com/hufilter/hufilter",
-      "description": "规则订阅",
-      "stars": 142,
-      "pushed_at": "2026-11-25T18:15:24Z",
-      "audit_decision": "exclude",
-      "audit_label": "未通过验证",
-      "audit_reason": "未在仓库中找到可直接订阅的规则文件路径（实测返回 HTTP 404），暂不收录。",
-      "audit_checked_at": "2026-12-24",
-      "discovery_sources": [
-        "GitHub 搜索",
-        "人工验证"
       ]
     },
     {
@@ -365,21 +319,6 @@
       "audit_decision": "exclude",
       "audit_label": "未通过验证",
       "audit_reason": "README 给出的 all.txt 实测返回 HTTP 404，且仓库自 2024-07 起无推送，未找到可验证的规则入口。",
-      "audit_checked_at": "2026-12-24",
-      "discovery_sources": [
-        "GitHub 搜索",
-        "人工验证"
-      ]
-    },
-    {
-      "full_name": "easylist/EasyListHebrew",
-      "repository": "https://github.com/easylist/EasyListHebrew",
-      "description": "规则订阅",
-      "stars": 89,
-      "pushed_at": "2026-12-20T16:46:35Z",
-      "audit_decision": "exclude",
-      "audit_label": "未通过验证",
-      "audit_reason": "官方下载地址实测返回 HTTP 404，未找到可直接订阅的合并入口，暂不收录。",
       "audit_checked_at": "2026-12-24",
       "discovery_sources": [
         "GitHub 搜索",
@@ -467,8 +406,13 @@
     }
   ],
   "audit": {
-    "checked_at": "2026-12-24T11:10:51.470775+00:00",
-    "promoted_count": 163,
+    "checked_at": "2027-01-02T04:00:00+00:00",
+    "promoted_count": 159,
+    "promoted_repos": [
+      "easylist/easylisthebrew",
+      "hufilter/hufilter",
+      "list-kr/list-kr"
+    ],
     "note": "验证记录：已检查但未进入正式目录的项目及原因。"
   }
 }

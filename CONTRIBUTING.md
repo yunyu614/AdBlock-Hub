@@ -22,7 +22,12 @@
 | `download_urls` | 模块下载地址列表，指向上游 GitHub Release |
 | `verification_status` | `verified` 或 `needs_review` |
 | `verified_at` | 验证日期，格式 `YYYY-MM-DD` |
-| `review` | 许可证状态与风险提示 |
+| `category` / `subcategory` | 六类分类之一及子分类 |
+| `region` / `sort_weight` | `cn`、`global` 权重 1.0；`regional` 权重 0.2 |
+| `tools` | 适用工具列表 |
+| `notes` | 注意事项，字符串或字符串列表 |
+| `review` | 许可证状态、标签、风险提示与依据 |
+| `recommendation_status` | 可选，仅主力推荐条目填写 `recommended` |
 
 状态允许值：`listed`、`needs_review`、`archived`、`restricted`、`broken`。
 
@@ -41,7 +46,11 @@
 python scripts/validate_data.py
 python scripts/check_links.py
 python -m unittest discover -s tests -v
+node tests/test_catalog_model.js
+node --check assets/hub.js
 ```
+
+新增或修改条目后，请运行 `python scripts/check_sources.py`（需要 `GITHUB_TOKEN`）刷新 `status/status.json`、`status/history.json` 以及目录中的 Star、最近推送、活跃度与排名。
 
 ## 作者移除请求
 
